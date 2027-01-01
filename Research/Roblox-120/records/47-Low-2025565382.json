@@ -1,0 +1,122 @@
+{
+  "record": {
+    "pair": 47,
+    "group": "Low",
+    "title": "Untamed Animals",
+    "ccu": 2,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "Pet Care",
+    "visits": 38072630,
+    "favorites": 205630,
+    "favoritesPer1k": 5.401,
+    "up": 28284,
+    "down": 13174,
+    "approvalPct": 68.223,
+    "serverCap": 30,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2020-09-21T10:47:19.963Z",
+    "ageDays": 2292.9773,
+    "updatedUTC": "2024-01-16T09:49:59.973Z",
+    "updateDays": 1081.0171,
+    "updated7d": 0,
+    "updated30d": 0,
+    "titleChars": 15,
+    "descChars": 564,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 3,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:03+00:00",
+    "passes": 2,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 299,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:03+00:00",
+    "copyingAllowed": false,
+    "creator": "Untamed Planet",
+    "universeId": 2025565382,
+    "placeId": 5716123942,
+    "snapshotUTC": "2027-01-01T10:14:41+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "learning-and-explore",
+    "gameUrl": "https://www.roblox.com/games/5716123942",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=2025565382",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=2025565382",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/2025565382/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/2025565382/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124675844,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124675845,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124675849,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:03+00:00",
+    "pass": [
+      {
+        "id": 15908794,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 13511971,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 54367994,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 12323501,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 12320341,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 12320335,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 12320274,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:03+00:00"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "record": {
+    "pair": 41,
+    "group": "Low",
+    "title": "[⛄] Death in the Box",
+    "ccu": 900,
+    "genre": "Survival",
+    "subgenre": "",
+    "visits": 319099920,
+    "favorites": 963493,
+    "favoritesPer1k": 3.019,
+    "up": 184919,
+    "down": 21678,
+    "approvalPct": 89.507,
+    "serverCap": 50,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2023-08-25T14:58:04.987Z",
+    "ageDays": 1224.8028,
+    "updatedUTC": "2026-12-25T21:22:29.419Z",
+    "updateDays": 6.5359,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 20,
+    "descChars": 575,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 10,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:49+00:00",
+    "passes": 5,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 79,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:50+00:00",
+    "copyingAllowed": false,
+    "creator": "ARK-ADE",
+    "universeId": 5026122481,
+    "placeId": 14564651437,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "trending-in-survival",
+    "gameUrl": "https://www.roblox.com/games/14564651437",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=5026122481",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=5026122481",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/5026122481/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/5026122481/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2422412538136430,
+        "enabled": true,
+        "recent": 15899,
+        "rate": 0.177
+      },
+      {
+        "id": 2387898495771010,
+        "enabled": true,
+        "recent": 4430,
+        "rate": 0.049
+      },
+      {
+        "id": 1379847802349536,
+        "enabled": true,
+        "recent": 5870,
+        "rate": 0.065
+      },
+      {
+        "id": 833395965663810,
+        "enabled": true,
+        "recent": 8299,
+        "rate": 0.092
+      },
+      {
+        "id": 2796490392806889,
+        "enabled": true,
+        "recent": 1853,
+        "rate": 0.021
+      },
+      {
+        "id": 1854866786031168,
+        "enabled": true,
+        "recent": 2951,
+        "rate": 0.033
+      },
+      {
+        "id": 1859066163584660,
+        "enabled": true,
+        "recent": 1618,
+        "rate": 0.018
+      },
+      {
+        "id": 168668640174719,
+        "enabled": true,
+        "recent": 1093,
+        "rate": 0.012
+      },
+      {
+        "id": 4218764520621016,
+        "enabled": true,
+        "recent": 119,
+        "rate": 0.001
+      },
+      {
+        "id": 1743959279328261,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:49+00:00",
+    "pass": [
+      {
+        "id": 922820594,
+        "sale": true,
+        "price": 179
+      },
+      {
+        "id": 1040778221,
+        "sale": true,
+        "price": 179
+      },
+      {
+        "id": 886118388,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 885878575,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1857096371,
+        "sale": true,
+        "price": 79
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:50+00:00"
+  }
+}

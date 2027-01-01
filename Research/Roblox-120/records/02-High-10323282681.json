@@ -1,0 +1,113 @@
+{
+  "record": {
+    "pair": 2,
+    "group": "High",
+    "title": "[🩺] Roburbia [HOSPITAL UPDATE]",
+    "ccu": 82462,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "Life",
+    "visits": 156446155,
+    "favorites": 1166904,
+    "favoritesPer1k": 7.459,
+    "up": 142177,
+    "down": 12028,
+    "approvalPct": 92.2,
+    "serverCap": 8,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2026-06-14T01:20:15.988Z",
+    "ageDays": 201.3707,
+    "updatedUTC": "2026-12-31T06:21:57.435Z",
+    "updateDays": 1.1612,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 30,
+    "descChars": 854,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:23+00:00",
+    "passes": 9,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:24+00:00",
+    "copyingAllowed": false,
+    "creator": "Lúmen Studio",
+    "universeId": 10323282681,
+    "placeId": 88188124447968,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-playing-now | top-earning | most-popular | trending-in-roleplay-and-avatar-sim",
+    "gameUrl": "https://www.roblox.com/games/88188124447968",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10323282681",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10323282681",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10323282681/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10323282681/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:23+00:00",
+    "pass": [
+      {
+        "id": 2052971492,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2037225070,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2075546793,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2052209487,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2075396819,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2052833436,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2055533404,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2052647446,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2062643050,
+        "sale": true,
+        "price": 99
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:24+00:00"
+  }
+}

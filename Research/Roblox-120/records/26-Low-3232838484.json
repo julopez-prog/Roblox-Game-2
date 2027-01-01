@@ -1,0 +1,149 @@
+{
+  "record": {
+    "pair": 26,
+    "group": "Low",
+    "title": "🎶 [V2.5] RH Dance Studio",
+    "ccu": 278,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "",
+    "visits": 95105244,
+    "favorites": 140856,
+    "favoritesPer1k": 1.481,
+    "up": 48432,
+    "down": 4082,
+    "approvalPct": 92.227,
+    "serverCap": 50,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2022-01-05T04:44:26.62Z",
+    "ageDays": 1822.229,
+    "updatedUTC": "2026-12-31T17:39:31.207Z",
+    "updateDays": 0.6907,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 24,
+    "descChars": 514,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 5,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:17+00:00",
+    "passes": 9,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 50,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:17+00:00",
+    "copyingAllowed": false,
+    "creator": "RH Studios",
+    "universeId": 3232838484,
+    "placeId": 8457392226,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "trending-music-experiences",
+    "gameUrl": "https://www.roblox.com/games/8457392226",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=3232838484",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=3232838484",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/3232838484/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/3232838484/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2614167218336572,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 227783648814607,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3071355487687956,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3761991279963929,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1297312231540753,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:17+00:00",
+    "pass": [
+      {
+        "id": 985156066,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 984901977,
+        "sale": true,
+        "price": 100
+      },
+      {
+        "id": 985946044,
+        "sale": true,
+        "price": 50
+      },
+      {
+        "id": 985694215,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 986221374,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 986136047,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 987061308,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 986221390,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 987215206,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 1251445452,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:17+00:00"
+  }
+}

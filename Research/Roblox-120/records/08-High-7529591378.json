@@ -1,0 +1,145 @@
+{
+  "record": {
+    "pair": 8,
+    "group": "High",
+    "title": "[CHRISTMAS!] Practical Basketball",
+    "ccu": 25973,
+    "genre": "Sports & Racing",
+    "subgenre": "Sports",
+    "visits": 244567026,
+    "favorites": 248146,
+    "favoritesPer1k": 1.015,
+    "up": 204231,
+    "down": 17274,
+    "approvalPct": 92.202,
+    "serverCap": 50,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2025-04-12T21:12:12.84Z",
+    "ageDays": 628.5429,
+    "updatedUTC": "2026-12-20T02:24:02.726Z",
+    "updateDays": 12.3264,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 33,
+    "descChars": 765,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 1,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:36+00:00",
+    "passes": 11,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 190,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:37+00:00",
+    "copyingAllowed": false,
+    "creator": "Practical's Games",
+    "universeId": 7529591378,
+    "placeId": 80681221431821,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-playing-now | top-revisited | top-earning | most-popular | trending-in-sports-and-racing",
+    "gameUrl": "https://www.roblox.com/games/80681221431821",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=7529591378",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=7529591378",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/7529591378/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/7529591378/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2436898876936442,
+        "enabled": true,
+        "recent": 76838,
+        "rate": 0.119
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:36+00:00",
+    "pass": [
+      {
+        "id": 2062774369,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 1927998364,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1927146348,
+        "sale": true,
+        "price": 450
+      },
+      {
+        "id": 1930548253,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2053038160,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 1927398371,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2132216862,
+        "sale": true,
+        "price": 899
+      },
+      {
+        "id": 1930560253,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 2075313085,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2075589029,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 1928484384,
+        "sale": true,
+        "price": 190
+      },
+      {
+        "id": 1928034916,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1928088341,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1929246355,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:37+00:00"
+  }
+}

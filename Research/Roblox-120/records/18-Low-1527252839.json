@@ -1,0 +1,238 @@
+{
+  "record": {
+    "pair": 18,
+    "group": "Low",
+    "title": "Ben 10 Super Hero Time",
+    "ccu": 281,
+    "genre": "Action",
+    "subgenre": "Battlegrounds & Fighting",
+    "visits": 611138700,
+    "favorites": 3056864,
+    "favoritesPer1k": 5.002,
+    "up": 84177,
+    "down": 23782,
+    "approvalPct": 77.971,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2020-01-29T10:42:13.84Z",
+    "ageDays": 2528.9805,
+    "updatedUTC": "2026-12-22T17:04:01.327Z",
+    "updateDays": 9.7153,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 22,
+    "descChars": 804,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:59+00:00",
+    "passes": 7,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:59+00:00",
+    "copyingAllowed": false,
+    "creator": "Cartoon Network Games",
+    "universeId": 1527252839,
+    "placeId": 4640354700,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/4640354700",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=1527252839",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=1527252839",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/1527252839/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/1527252839/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:59+00:00",
+    "pass": [
+      {
+        "id": 1940184452,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 762193278,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 764470372,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 762117283,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1941156452,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 764439346,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 761563251,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1986440608,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1986968398,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1520191017,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 941862531,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 908982493,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 899697598,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 899645852,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 899853247,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 892246698,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 887721393,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 881350277,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 839668837,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 819365817,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 793914050,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 788885642,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 775759657,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 763884449,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 761944356,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 755357576,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 745540613,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 739096287,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 738072311,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 730836935,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 730924894,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 722037661,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 720838364,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 717153773,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:59+00:00"
+  }
+}

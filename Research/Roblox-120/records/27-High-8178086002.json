@@ -1,0 +1,117 @@
+{
+  "record": {
+    "pair": 27,
+    "group": "High",
+    "title": "[🎄] Lethal Ape Experience",
+    "ccu": 20293,
+    "genre": "Survival",
+    "subgenre": "",
+    "visits": 283548407,
+    "favorites": 599963,
+    "favoritesPer1k": 2.116,
+    "up": 170768,
+    "down": 11796,
+    "approvalPct": 93.539,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2025-07-16T21:10:22.727Z",
+    "ageDays": 533.5443,
+    "updatedUTC": "2026-12-29T01:05:04.611Z",
+    "updateDays": 3.3813,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 25,
+    "descChars": 512,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 3,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:18+00:00",
+    "passes": 6,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 49,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:18+00:00",
+    "copyingAllowed": false,
+    "creator": "Breet Studios",
+    "universeId": 8178086002,
+    "placeId": 117713779364528,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-playing-now",
+    "gameUrl": "https://www.roblox.com/games/117713779364528",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=8178086002",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=8178086002",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/8178086002/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/8178086002/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1948743841355716,
+        "enabled": true,
+        "recent": 254313,
+        "rate": 0.413
+      },
+      {
+        "id": 266681778681517,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2262202452370110,
+        "enabled": true,
+        "recent": 2344,
+        "rate": 0.004
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:18+00:00",
+    "pass": [
+      {
+        "id": 1954157496,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 1642225301,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 1642345183,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1642343127,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1933881906,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1641873518,
+        "sale": true,
+        "price": 49
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:18+00:00"
+  }
+}

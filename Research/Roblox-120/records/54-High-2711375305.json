@@ -1,0 +1,98 @@
+{
+  "record": {
+    "pair": 54,
+    "group": "High",
+    "title": "Catalog Avatar Creator",
+    "ccu": 60897,
+    "genre": "Shopping",
+    "subgenre": "Avatar Shopping",
+    "visits": 8632089105,
+    "favorites": 6598425,
+    "favoritesPer1k": 0.764,
+    "up": 3207704,
+    "down": 218499,
+    "approvalPct": 93.623,
+    "serverCap": 24,
+    "groupOwned": 0,
+    "verified": 1,
+    "createdUTC": "2021-07-03T18:17:43.59Z",
+    "ageDays": 2007.6641,
+    "updatedUTC": "2026-12-23T05:14:11.634Z",
+    "updateDays": 9.2082,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 22,
+    "descChars": 581,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 5,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:17+00:00",
+    "passes": 0,
+    "hasPasses": 0,
+    "tenPasses": 0,
+    "minPrice": null,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:17+00:00",
+    "copyingAllowed": false,
+    "creator": "Muneeb",
+    "universeId": 2711375305,
+    "placeId": 7041939546,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "top-playing-now | top-revisited | most-popular | trending-in-shopping | more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/7041939546",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=2711375305",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=2711375305",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/2711375305/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/2711375305/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124780104,
+        "enabled": true,
+        "recent": 304815,
+        "rate": 0.142
+      },
+      {
+        "id": 1520320724807671,
+        "enabled": true,
+        "recent": 77808,
+        "rate": 0.036
+      },
+      {
+        "id": 2104534840135707,
+        "enabled": true,
+        "recent": 172158,
+        "rate": 0.08
+      },
+      {
+        "id": 2433839723444287,
+        "enabled": true,
+        "recent": 6413,
+        "rate": 0.003
+      },
+      {
+        "id": 2652480957871268,
+        "enabled": true,
+        "recent": 491,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:17+00:00",
+    "pass": [],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:17+00:00"
+  }
+}

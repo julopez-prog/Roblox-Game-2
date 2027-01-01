@@ -1,0 +1,248 @@
+{
+  "record": {
+    "pair": 10,
+    "group": "Low",
+    "title": "Project Creedbreaker - Daybreak Imperative",
+    "ccu": 436,
+    "genre": "Shooter",
+    "subgenre": "PvE Shooter",
+    "visits": 5306536,
+    "favorites": 42104,
+    "favoritesPer1k": 7.934,
+    "up": 13047,
+    "down": 1232,
+    "approvalPct": 91.372,
+    "serverCap": 6,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2024-12-12T00:46:45.947Z",
+    "ageDays": 750.394,
+    "updatedUTC": "2026-12-31T16:11:16.884Z",
+    "updateDays": 0.752,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 42,
+    "descChars": 897,
+    "brackets": 0,
+    "shortTitle": 0,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 1,
+    "badges": 30,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:42+00:00",
+    "passes": 0,
+    "hasPasses": 0,
+    "tenPasses": 0,
+    "minPrice": null,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:42+00:00",
+    "copyingAllowed": false,
+    "creator": "F/L",
+    "universeId": 6907570572,
+    "placeId": 80978813011227,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-revisited",
+    "gameUrl": "https://www.roblox.com/games/80978813011227",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=6907570572",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=6907570572",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/6907570572/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/6907570572/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1119481878730608,
+        "enabled": true,
+        "recent": 1324,
+        "rate": 0.232
+      },
+      {
+        "id": 692101785093646,
+        "enabled": true,
+        "recent": 534,
+        "rate": 0.094
+      },
+      {
+        "id": 4104249697245117,
+        "enabled": true,
+        "recent": 54,
+        "rate": 0.009
+      },
+      {
+        "id": 3519111659283208,
+        "enabled": true,
+        "recent": 505,
+        "rate": 0.088
+      },
+      {
+        "id": 2433499920070254,
+        "enabled": true,
+        "recent": 33,
+        "rate": 0.006
+      },
+      {
+        "id": 2120403488296893,
+        "enabled": true,
+        "recent": 205,
+        "rate": 0.036
+      },
+      {
+        "id": 2839267908136833,
+        "enabled": true,
+        "recent": 6,
+        "rate": 0.001
+      },
+      {
+        "id": 2046208316562173,
+        "enabled": true,
+        "recent": 158,
+        "rate": 0.028
+      },
+      {
+        "id": 4147934354455349,
+        "enabled": true,
+        "recent": 7,
+        "rate": 0.001
+      },
+      {
+        "id": 2051155856267304,
+        "enabled": true,
+        "recent": 75,
+        "rate": 0.013
+      },
+      {
+        "id": 692033710937076,
+        "enabled": true,
+        "recent": 5,
+        "rate": 0.001
+      },
+      {
+        "id": 3341589047587229,
+        "enabled": true,
+        "recent": 7,
+        "rate": 0.001
+      },
+      {
+        "id": 312371585104103,
+        "enabled": true,
+        "recent": 6,
+        "rate": 0.001
+      },
+      {
+        "id": 714049653315535,
+        "enabled": true,
+        "recent": 2,
+        "rate": 0.0
+      },
+      {
+        "id": 2641972210370820,
+        "enabled": true,
+        "recent": 14,
+        "rate": 0.002
+      },
+      {
+        "id": 2946584203016905,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4437082632986525,
+        "enabled": true,
+        "recent": 11,
+        "rate": 0.002
+      },
+      {
+        "id": 4352161651318479,
+        "enabled": true,
+        "recent": 4,
+        "rate": 0.001
+      },
+      {
+        "id": 642112612948599,
+        "enabled": true,
+        "recent": 69,
+        "rate": 0.012
+      },
+      {
+        "id": 813412402065547,
+        "enabled": true,
+        "recent": 39,
+        "rate": 0.007
+      },
+      {
+        "id": 3815004576364745,
+        "enabled": true,
+        "recent": 2,
+        "rate": 0.0
+      },
+      {
+        "id": 592426890649923,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2901278832314644,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4047279605318364,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4300683603051263,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4422083407663795,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2520741670836539,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3540730162489578,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1368451006717678,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3377676119848774,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:42+00:00",
+    "pass": [],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:42+00:00"
+  }
+}

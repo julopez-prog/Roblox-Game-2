@@ -1,0 +1,160 @@
+{
+  "record": {
+    "pair": 52,
+    "group": "Low",
+    "title": "Bobsled Ride Down a Mountainside",
+    "ccu": 887,
+    "genre": "Obby & Platformer",
+    "subgenre": "Runner",
+    "visits": 134274290,
+    "favorites": 349398,
+    "favoritesPer1k": 2.602,
+    "up": 607886,
+    "down": 17064,
+    "approvalPct": 97.27,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2025-12-04T04:02:36.28Z",
+    "ageDays": 393.258,
+    "updatedUTC": "2026-12-22T21:29:12.238Z",
+    "updateDays": 9.5312,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 32,
+    "descChars": 321,
+    "brackets": 0,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 6,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:13+00:00",
+    "passes": 11,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 49,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:14+00:00",
+    "copyingAllowed": false,
+    "creator": "North Pole Drift Club",
+    "universeId": 9294646427,
+    "placeId": 72317248326994,
+    "snapshotUTC": "2027-01-01T10:14:06+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "top-rated",
+    "gameUrl": "https://www.roblox.com/games/72317248326994",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=9294646427",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=9294646427",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/9294646427/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/9294646427/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2211397893685953,
+        "enabled": true,
+        "recent": 24727,
+        "rate": 0.482
+      },
+      {
+        "id": 2251173572069226,
+        "enabled": true,
+        "recent": 12788,
+        "rate": 0.249
+      },
+      {
+        "id": 1178559603640984,
+        "enabled": true,
+        "recent": 820,
+        "rate": 0.016
+      },
+      {
+        "id": 2356938802634601,
+        "enabled": true,
+        "recent": 779,
+        "rate": 0.015
+      },
+      {
+        "id": 3781036565658137,
+        "enabled": true,
+        "recent": 14319,
+        "rate": 0.279
+      },
+      {
+        "id": 3392353844479224,
+        "enabled": true,
+        "recent": 5214,
+        "rate": 0.102
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:13+00:00",
+    "pass": [
+      {
+        "id": 1615181283,
+        "sale": true,
+        "price": 175
+      },
+      {
+        "id": 1615423417,
+        "sale": true,
+        "price": 375
+      },
+      {
+        "id": 1616417245,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1615795250,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 1867958766,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1615727419,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1616283222,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1616726860,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 1867279408,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1615649380,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1616281085,
+        "sale": true,
+        "price": 99
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:14+00:00"
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "record": {
+    "pair": 42,
+    "group": "Low",
+    "title": "[🎆] Steal TIME for SWORDS",
+    "ccu": 217,
+    "genre": "Action",
+    "subgenre": "Battlegrounds & Fighting",
+    "visits": 14077056,
+    "favorites": 78880,
+    "favoritesPer1k": 5.603,
+    "up": 20854,
+    "down": 3553,
+    "approvalPct": 85.443,
+    "serverCap": 36,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2023-08-31T23:21:07.127Z",
+    "ageDays": 1218.4534,
+    "updatedUTC": "2026-12-31T18:07:15.406Z",
+    "updateDays": 0.6714,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 25,
+    "descChars": 429,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 4,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:52+00:00",
+    "passes": 50,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 39,
+    "passesMore": 1,
+    "passesUTC": "2027-01-01T10:16:52+00:00",
+    "copyingAllowed": false,
+    "creator": "ICEEDX",
+    "universeId": 5048990623,
+    "placeId": 14639856040,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/14639856040",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=5048990623",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=5048990623",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/5048990623/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/5048990623/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 3705639692179667,
+        "enabled": true,
+        "recent": 4959,
+        "rate": 0.853
+      },
+      {
+        "id": 4045984892491802,
+        "enabled": true,
+        "recent": 5246,
+        "rate": 0.902
+      },
+      {
+        "id": 1885975955820696,
+        "enabled": true,
+        "recent": 29,
+        "rate": 0.005
+      },
+      {
+        "id": 3801654007310687,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:52+00:00",
+    "pass": [
+      {
+        "id": 918073916,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1927357967,
+        "sale": true,
+        "price": 159
+      },
+      {
+        "id": 1596776014,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1919204769,
+        "sale": true,
+        "price": 159
+      },
+      {
+        "id": 1009798736,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 1042247717,
+        "sale": true,
+        "price": 39
+      },
+      {
+        "id": 1596490207,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1061291724,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 1069147247,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1108343255,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 1009808764,
+        "sale": true,
+        "price": 699
+      },
+      {
+        "id": 836740243,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2092758429,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 957415326,
+        "sale": true,
+        "price": 179
+      },
+      {
+        "id": 2074396686,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2089763361,
+        "sale": true,
+        "price": 1799
+      },
+      {
+        "id": 1290513443,
+        "sale": true,
+        "price": 1799
+      },
+      {
+        "id": 1042479047,
+        "sale": true,
+        "price": 899
+      },
+      {
+        "id": 1940581668,
+        "sale": true,
+        "price": 159
+      },
+      {
+        "id": 1225400406,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 1015438457,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2089526719,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2126911318,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 1021402135,
+        "sale": true,
+        "price": 279
+      },
+      {
+        "id": 1021616038,
+        "sale": true,
+        "price": 1299
+      },
+      {
+        "id": 733695050,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1021756598,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2075422735,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 1329715845,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1060943585,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1042527282,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1017949037,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1060313028,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1015478385,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1631670076,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1021570076,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1042453318,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1015552250,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1015306433,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1629792102,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1631982143,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1629846228,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1021705743,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1918425961,
+        "sale": true,
+        "price": 1555
+      },
+      {
+        "id": 1919061868,
+        "sale": true,
+        "price": 1750
+      },
+      {
+        "id": 1656591572,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 1036078440,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1035154162,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1021685840,
+        "sale": true,
+        "price": 3999
+      },
+      {
+        "id": 899009002,
+        "sale": true,
+        "price": 1400
+      },
+      {
+        "id": 1686530263,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1684358063,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1632080275,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1630270354,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1577618310,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1576858183,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1567555019,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1567632853,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1541032025,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1530887902,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1530092938,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1530108957,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1451887060,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1451840794,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1439676939,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1435632883,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1330241459,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1267780695,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1255622684,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1208335705,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1208357774,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1198396761,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1198720747,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1198150690,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1197294877,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1181354546,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1169267141,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1168893051,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1096506167,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1084578154,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1085371579,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1084278191,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1086591438,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1078093607,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1078432308,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1077934042,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1078157407,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1075265853,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1075415667,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1076005001,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1069059168,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1068133586,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1068501425,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1049061738,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1049790601,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1042622750,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1028444013,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1028531563,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1029436663,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1022064316,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": true,
+    "passTime": "2027-01-01T10:16:52+00:00"
+  }
+}

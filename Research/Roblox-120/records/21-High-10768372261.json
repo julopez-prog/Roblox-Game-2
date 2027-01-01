@@ -1,0 +1,177 @@
+{
+  "record": {
+    "pair": 21,
+    "group": "High",
+    "title": "Patrol Sim",
+    "ccu": 18205,
+    "genre": "Simulation",
+    "subgenre": "",
+    "visits": 69271537,
+    "favorites": 255531,
+    "favoritesPer1k": 3.689,
+    "up": 84870,
+    "down": 5114,
+    "approvalPct": 94.317,
+    "serverCap": 12,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2026-09-27T20:19:28.75Z",
+    "ageDays": 95.5796,
+    "updatedUTC": "2027-01-01T05:29:26.702Z",
+    "updateDays": 0.1977,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 10,
+    "descChars": 493,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 0,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 13,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:05+00:00",
+    "passes": 5,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 399,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:05+00:00",
+    "copyingAllowed": false,
+    "creator": "Blackbox Express",
+    "universeId": 10768372261,
+    "placeId": 99890824883215,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-earning | most-popular | trending-in-simulation",
+    "gameUrl": "https://www.roblox.com/games/99890824883215",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10768372261",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10768372261",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10768372261/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10768372261/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1776454099193954,
+        "enabled": true,
+        "recent": 240123,
+        "rate": 0.444
+      },
+      {
+        "id": 45532584964305,
+        "enabled": true,
+        "recent": 21561,
+        "rate": 0.04
+      },
+      {
+        "id": 591262296116596,
+        "enabled": true,
+        "recent": 386,
+        "rate": 0.001
+      },
+      {
+        "id": 1256154244659621,
+        "enabled": true,
+        "recent": 123568,
+        "rate": 0.229
+      },
+      {
+        "id": 1348809789641902,
+        "enabled": true,
+        "recent": 4468,
+        "rate": 0.008
+      },
+      {
+        "id": 4269461277904996,
+        "enabled": true,
+        "recent": 5549,
+        "rate": 0.01
+      },
+      {
+        "id": 1585272227818093,
+        "enabled": true,
+        "recent": 20207,
+        "rate": 0.037
+      },
+      {
+        "id": 850544072702670,
+        "enabled": true,
+        "recent": 17376,
+        "rate": 0.032
+      },
+      {
+        "id": 2913905349655320,
+        "enabled": true,
+        "recent": 6442,
+        "rate": 0.012
+      },
+      {
+        "id": 2687398145733120,
+        "enabled": true,
+        "recent": 356,
+        "rate": 0.001
+      },
+      {
+        "id": 209133928079886,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3588869892976720,
+        "enabled": true,
+        "recent": 37868,
+        "rate": 0.07
+      },
+      {
+        "id": 2857648194527400,
+        "enabled": true,
+        "recent": 2525,
+        "rate": 0.005
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:05+00:00",
+    "pass": [
+      {
+        "id": 2133057492,
+        "sale": true,
+        "price": 1699
+      },
+      {
+        "id": 2099380306,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 2116682043,
+        "sale": true,
+        "price": 1799
+      },
+      {
+        "id": 2111202419,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2099065961,
+        "sale": true,
+        "price": 699
+      },
+      {
+        "id": 2100052299,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:05+00:00"
+  }
+}

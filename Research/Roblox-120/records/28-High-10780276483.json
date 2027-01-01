@@ -1,0 +1,188 @@
+{
+  "record": {
+    "pair": 28,
+    "group": "High",
+    "title": "Mouse Hide & Seek",
+    "ccu": 28769,
+    "genre": "Party & Casual",
+    "subgenre": "Childhood Game",
+    "visits": 48232402,
+    "favorites": 3097040,
+    "favoritesPer1k": 64.211,
+    "up": 17759,
+    "down": 2767,
+    "approvalPct": 86.52,
+    "serverCap": 12,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-12-01T21:39:29.484Z",
+    "ageDays": 30.524,
+    "updatedUTC": "2026-12-30T19:08:52.176Z",
+    "updateDays": 1.6286,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 17,
+    "descChars": 324,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:20+00:00",
+    "passes": 24,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 9,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:20+00:00",
+    "copyingAllowed": false,
+    "creator": "KGGames x Cat & Mouse",
+    "universeId": 10780276483,
+    "placeId": 94916318916766,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-playing-now | trending-in-party-and-casual",
+    "gameUrl": "https://www.roblox.com/games/94916318916766",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10780276483",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10780276483",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10780276483/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10780276483/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:20+00:00",
+    "pass": [
+      {
+        "id": 2116308991,
+        "sale": true,
+        "price": 2999
+      },
+      {
+        "id": 2117065087,
+        "sale": true,
+        "price": 1999
+      },
+      {
+        "id": 2117304924,
+        "sale": true,
+        "price": 1999
+      },
+      {
+        "id": 2118264963,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 2116620978,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2117508956,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 2118438933,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2116579023,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 2117628971,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 2118162958,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 2132902806,
+        "sale": true,
+        "price": 19
+      },
+      {
+        "id": 2116950989,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2116488958,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2117797001,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2127890273,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2117802932,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2117659013,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2117238912,
+        "sale": true,
+        "price": 39
+      },
+      {
+        "id": 2118385035,
+        "sale": true,
+        "price": 19
+      },
+      {
+        "id": 2117418995,
+        "sale": true,
+        "price": 29
+      },
+      {
+        "id": 2117592992,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2116788985,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2117448934,
+        "sale": true,
+        "price": 19
+      },
+      {
+        "id": 2117274974,
+        "sale": true,
+        "price": 9
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:20+00:00"
+  }
+}

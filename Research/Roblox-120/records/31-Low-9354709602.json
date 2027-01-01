@@ -1,0 +1,214 @@
+{
+  "record": {
+    "pair": 31,
+    "group": "Low",
+    "title": "[💫X2] Waste Time⏳[Incremental]",
+    "ccu": 307,
+    "genre": "Simulation",
+    "subgenre": "Incremental Simulator",
+    "visits": 62281412,
+    "favorites": 868373,
+    "favoritesPer1k": 13.943,
+    "up": 298788,
+    "down": 6352,
+    "approvalPct": 97.918,
+    "serverCap": 15,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2025-12-14T07:45:08.51Z",
+    "ageDays": 383.1035,
+    "updatedUTC": "2027-01-01T01:49:26.741Z",
+    "updateDays": 0.3505,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 30,
+    "descChars": 184,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 10,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:27+00:00",
+    "passes": 16,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 49,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:28+00:00",
+    "copyingAllowed": false,
+    "creator": "No time at all",
+    "universeId": 9354709602,
+    "placeId": 129548273770183,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-rated",
+    "gameUrl": "https://www.roblox.com/games/129548273770183",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=9354709602",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=9354709602",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/9354709602/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/9354709602/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 3011264934817243,
+        "enabled": true,
+        "recent": 7218,
+        "rate": 1.0
+      },
+      {
+        "id": 4389214020690186,
+        "enabled": true,
+        "recent": 6801,
+        "rate": 0.956
+      },
+      {
+        "id": 386511815588989,
+        "enabled": true,
+        "recent": 2941,
+        "rate": 0.414
+      },
+      {
+        "id": 3023645704028510,
+        "enabled": true,
+        "recent": 567,
+        "rate": 0.08
+      },
+      {
+        "id": 205394477795207,
+        "enabled": true,
+        "recent": 546,
+        "rate": 0.077
+      },
+      {
+        "id": 1413835535459889,
+        "enabled": true,
+        "recent": 25,
+        "rate": 0.004
+      },
+      {
+        "id": 2646258694825501,
+        "enabled": true,
+        "recent": 25,
+        "rate": 0.004
+      },
+      {
+        "id": 2013016467697824,
+        "enabled": true,
+        "recent": 13,
+        "rate": 0.002
+      },
+      {
+        "id": 204186112608028,
+        "enabled": true,
+        "recent": 6,
+        "rate": 0.001
+      },
+      {
+        "id": 2336434261743491,
+        "enabled": true,
+        "recent": 5,
+        "rate": 0.001
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:27+00:00",
+    "pass": [
+      {
+        "id": 1839825748,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1840731705,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 1840467710,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1839993545,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1841067675,
+        "sale": true,
+        "price": 129
+      },
+      {
+        "id": 1821252988,
+        "sale": true,
+        "price": 129
+      },
+      {
+        "id": 1821296855,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1785842938,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1785854856,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1786216784,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1667577290,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1661488185,
+        "sale": true,
+        "price": 699
+      },
+      {
+        "id": 1662025931,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1662208080,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1663517832,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 1633791412,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1655203836,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:28+00:00"
+  }
+}

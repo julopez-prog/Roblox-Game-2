@@ -1,0 +1,138 @@
+{
+  "record": {
+    "pair": 7,
+    "group": "High",
+    "title": "[🏡 HUGE UPDATE] Raise a Baby 🍼 Family RP",
+    "ccu": 17096,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "Life",
+    "visits": 52578823,
+    "favorites": 760613,
+    "favoritesPer1k": 14.466,
+    "up": 39597,
+    "down": 6956,
+    "approvalPct": 85.058,
+    "serverCap": 16,
+    "groupOwned": 0,
+    "verified": 1,
+    "createdUTC": "2026-11-01T03:57:50.703Z",
+    "ageDays": 61.2613,
+    "updatedUTC": "2027-01-01T00:21:23.969Z",
+    "updateDays": 0.4116,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 40,
+    "descChars": 769,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:34+00:00",
+    "passes": 12,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 75,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:34+00:00",
+    "copyingAllowed": false,
+    "creator": "lj_dude",
+    "universeId": 10774112978,
+    "placeId": 107890611652175,
+    "snapshotUTC": "2027-01-01T10:14:06+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "fun-with-friends | top-earning | most-popular | trending-in-roleplay-and-avatar-sim",
+    "gameUrl": "https://www.roblox.com/games/107890611652175",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10774112978",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10774112978",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10774112978/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10774112978/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:34+00:00",
+    "pass": [
+      {
+        "id": 2076010468,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2089697130,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2068651853,
+        "sale": true,
+        "price": 150
+      },
+      {
+        "id": 2066545845,
+        "sale": true,
+        "price": 125
+      },
+      {
+        "id": 2103964759,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2089235277,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2088572507,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2094172602,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2088713230,
+        "sale": true,
+        "price": 75
+      },
+      {
+        "id": 2133172877,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 2092996598,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2133440365,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2066791844,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2067763815,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:34+00:00"
+  }
+}

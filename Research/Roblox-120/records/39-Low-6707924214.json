@@ -1,0 +1,138 @@
+{
+  "record": {
+    "pair": 39,
+    "group": "Low",
+    "title": "[X20] Horse Race 🐎 [WEEKEND]",
+    "ccu": 643,
+    "genre": "Simulation",
+    "subgenre": "Incremental Simulator",
+    "visits": 187106767,
+    "favorites": 3565213,
+    "favoritesPer1k": 19.054,
+    "up": 372531,
+    "down": 8813,
+    "approvalPct": 97.689,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2024-10-23T03:08:47.867Z",
+    "ageDays": 800.2953,
+    "updatedUTC": "2026-03-20T06:57:41.594Z",
+    "updateDays": 287.1364,
+    "updated7d": 0,
+    "updated30d": 0,
+    "titleChars": 28,
+    "descChars": 575,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:45+00:00",
+    "passes": 14,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 39,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:45+00:00",
+    "copyingAllowed": false,
+    "creator": "500Miles",
+    "universeId": 6707924214,
+    "placeId": 93787311916283,
+    "snapshotUTC": "2027-01-01T10:14:04+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-rated",
+    "gameUrl": "https://www.roblox.com/games/93787311916283",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=6707924214",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=6707924214",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/6707924214/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/6707924214/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:45+00:00",
+    "pass": [
+      {
+        "id": 950505642,
+        "sale": true,
+        "price": 1749
+      },
+      {
+        "id": 950713508,
+        "sale": true,
+        "price": 174
+      },
+      {
+        "id": 950859394,
+        "sale": true,
+        "price": 349
+      },
+      {
+        "id": 950278010,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 950439674,
+        "sale": true,
+        "price": 1299
+      },
+      {
+        "id": 950329719,
+        "sale": true,
+        "price": 279
+      },
+      {
+        "id": 950401771,
+        "sale": true,
+        "price": 379
+      },
+      {
+        "id": 950521602,
+        "sale": true,
+        "price": 559
+      },
+      {
+        "id": 1003542584,
+        "sale": true,
+        "price": 39
+      },
+      {
+        "id": 950274078,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 950733585,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 950739490,
+        "sale": true,
+        "price": 174
+      },
+      {
+        "id": 950317865,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1068083629,
+        "sale": true,
+        "price": 169
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:45+00:00"
+  }
+}

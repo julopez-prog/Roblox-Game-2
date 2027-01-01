@@ -1,0 +1,496 @@
+[
+  {
+    "targetId": "2",
+    "barId": "QA-1",
+    "parodySafeMode": true,
+    "intensityTier": 3,
+    "durationMs": 3455,
+    "text": "You smell like poo, and you will cry boohoo.",
+    "audioCues": [
+      {
+        "bus": "TRANSIENT",
+        "tMs": 240,
+        "sfxId": "squelch",
+        "preLapMs": 0
+      },
+      {
+        "bus": "TRANSIENT",
+        "tMs": 1865,
+        "sfxId": "sob",
+        "preLapMs": 0
+      },
+      {
+        "bus": "BED",
+        "tMs": 2115,
+        "sfxId": "crowd",
+        "preLapMs": 110
+      }
+    ],
+    "cameraTrack": [
+      {
+        "dutchDeg": 4,
+        "tMs": 240,
+        "shakeAmp": 0.8,
+        "fov": 41
+      },
+      {
+        "dutchDeg": -4,
+        "tMs": 1865,
+        "shakeAmp": 0.8,
+        "fov": 41
+      }
+    ],
+    "speakerId": "1",
+    "barType": "scheme",
+    "parodyMappings": [],
+    "beats": [
+      {
+        "hitstopMs": 83,
+        "durationMs": 1625,
+        "vfxPresets": [
+          "smell",
+          "speedlines",
+          "smell"
+        ],
+        "cutMs": 0,
+        "startMs": 0,
+        "audioBedOverride": "squelch",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "You smell like poo",
+        "impactFrames": 2
+      },
+      {
+        "hitstopMs": 83,
+        "durationMs": 1830,
+        "vfxPresets": [
+          "cry",
+          "speedlines",
+          "cry"
+        ],
+        "cutMs": 1200,
+        "startMs": 1625,
+        "audioBedOverride": "sob",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "and you will cry boohoo",
+        "cutawayScene": "NEWS_BROADCAST",
+        "impactFrames": 2
+      }
+    ]
+  },
+  {
+    "targetId": "2",
+    "barId": "QA-2",
+    "parodySafeMode": true,
+    "intensityTier": 5,
+    "durationMs": 5330,
+    "text": "You are so fat, you eat WcBurgir 24/7.",
+    "audioCues": [
+      {
+        "bus": "TRANSIENT",
+        "tMs": 240,
+        "sfxId": "sub",
+        "preLapMs": 0
+      },
+      {
+        "bus": "TRANSIENT",
+        "tMs": 1390,
+        "sfxId": "crunch",
+        "preLapMs": 0
+      },
+      {
+        "bus": "TRANSIENT",
+        "tMs": 2540,
+        "sfxId": "tick",
+        "preLapMs": 0
+      },
+      {
+        "bus": "BED",
+        "tMs": 2790,
+        "sfxId": "tick",
+        "preLapMs": 110
+      }
+    ],
+    "cameraTrack": [
+      {
+        "dutchDeg": 4,
+        "tMs": 240,
+        "shakeAmp": 1.55,
+        "fov": 34
+      },
+      {
+        "dutchDeg": -4,
+        "tMs": 1390,
+        "shakeAmp": 1.55,
+        "fov": 34
+      },
+      {
+        "dutchDeg": 4,
+        "tMs": 2540,
+        "shakeAmp": 1.55,
+        "fov": 34
+      }
+    ],
+    "speakerId": "1",
+    "barType": "haymaker",
+    "parodyMappings": [
+      {
+        "meshVariantId": "tilted_carton",
+        "sourceTerm": "McDonald's",
+        "disclaimerTag": "PARODY_SAFE",
+        "parodyName": "WcBurgir",
+        "paletteOverride": [
+          "#FEA334",
+          "#53277D",
+          "#FFF2BF"
+        ]
+      }
+    ],
+    "beats": [
+      {
+        "hitstopMs": 167,
+        "durationMs": 1150,
+        "vfxPresets": [
+          "heavy",
+          "speedlines",
+          "heavy"
+        ],
+        "cutMs": 0,
+        "startMs": 0,
+        "audioBedOverride": "sub",
+        "reverse": false,
+        "rigMorphs": [
+          {
+            "scale": [
+              2.4,
+              2.4,
+              2.4
+            ],
+            "bone": "Torso"
+          }
+        ],
+        "clause": "You are so fat",
+        "impactFrames": 3
+      },
+      {
+        "hitstopMs": 167,
+        "durationMs": 1150,
+        "vfxPresets": [
+          "food",
+          "speedlines",
+          "food"
+        ],
+        "cutMs": 0,
+        "startMs": 1150,
+        "audioBedOverride": "crunch",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "you eat WcBurgir",
+        "impactFrames": 3
+      },
+      {
+        "hitstopMs": 167,
+        "durationMs": 3030,
+        "vfxPresets": [
+          "room",
+          "speedlines",
+          "room"
+        ],
+        "cutMs": 2400,
+        "startMs": 2300,
+        "audioBedOverride": "tick",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "24/7",
+        "cutawayScene": "LIVING_ROOM_TIMELAPSE",
+        "impactFrames": 3
+      }
+    ]
+  },
+  {
+    "targetId": "2",
+    "barId": "QA-3",
+    "parodySafeMode": true,
+    "intensityTier": 2,
+    "durationMs": 3250,
+    "text": "Your aim is laggy like dial-up in 2004.",
+    "audioCues": [
+      {
+        "bus": "TRANSIENT",
+        "tMs": 240,
+        "sfxId": "modem",
+        "preLapMs": 0
+      },
+      {
+        "bus": "TRANSIENT",
+        "tMs": 1865,
+        "sfxId": "laugh",
+        "preLapMs": 0
+      }
+    ],
+    "cameraTrack": [
+      {
+        "dutchDeg": 4,
+        "tMs": 240,
+        "shakeAmp": 0.5,
+        "fov": 44
+      },
+      {
+        "dutchDeg": -4,
+        "tMs": 1865,
+        "shakeAmp": 0.5,
+        "fov": 44
+      }
+    ],
+    "speakerId": "1",
+    "barType": "punchline",
+    "parodyMappings": [],
+    "beats": [
+      {
+        "hitstopMs": 67,
+        "durationMs": 1625,
+        "vfxPresets": [
+          "lag",
+          "speedlines",
+          "lag"
+        ],
+        "cutMs": 0,
+        "startMs": 0,
+        "audioBedOverride": "modem",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "Your aim is laggy",
+        "impactFrames": 1
+      },
+      {
+        "hitstopMs": 67,
+        "durationMs": 1625,
+        "vfxPresets": [
+          "pixel",
+          "speedlines",
+          "pixel"
+        ],
+        "cutMs": 0,
+        "startMs": 1625,
+        "audioBedOverride": "laugh",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "like dial-up in 2004",
+        "impactFrames": 1
+      }
+    ]
+  },
+  {
+    "targetId": "2",
+    "barId": "QA-4",
+    "parodySafeMode": true,
+    "intensityTier": 4,
+    "durationMs": 4055,
+    "text": "You said I'm broke? Look at your own chain!",
+    "audioCues": [
+      {
+        "bus": "TRANSIENT",
+        "tMs": 240,
+        "sfxId": "scratch",
+        "preLapMs": 0
+      },
+      {
+        "bus": "TRANSIENT",
+        "tMs": 1865,
+        "sfxId": "shatter",
+        "preLapMs": 0
+      },
+      {
+        "bus": "BED",
+        "tMs": 2115,
+        "sfxId": "crowd",
+        "preLapMs": 110
+      }
+    ],
+    "cameraTrack": [
+      {
+        "dutchDeg": 4,
+        "tMs": 240,
+        "shakeAmp": 1.15,
+        "fov": 38
+      },
+      {
+        "dutchDeg": -4,
+        "tMs": 1865,
+        "shakeAmp": 1.15,
+        "fov": 38
+      }
+    ],
+    "speakerId": "1",
+    "barType": "rebuttal",
+    "parodyMappings": [],
+    "beats": [
+      {
+        "hitstopMs": 117,
+        "durationMs": 1625,
+        "vfxPresets": [
+          "broke",
+          "speedlines",
+          "broke"
+        ],
+        "cutMs": 0,
+        "startMs": 0,
+        "audioBedOverride": "scratch",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "You said I'm broke",
+        "impactFrames": 2
+      },
+      {
+        "hitstopMs": 117,
+        "durationMs": 2430,
+        "vfxPresets": [
+          "broke",
+          "speedlines",
+          "reverse"
+        ],
+        "cutMs": 1800,
+        "startMs": 1625,
+        "audioBedOverride": "shatter",
+        "reverse": true,
+        "rigMorphs": [],
+        "clause": "Look at your own chain",
+        "cutawayScene": "NEWS_BROADCAST",
+        "impactFrames": 2
+      }
+    ]
+  },
+  {
+    "targetId": "2",
+    "barId": "QA-5",
+    "parodySafeMode": true,
+    "intensityTier": 3,
+    "durationMs": 3455,
+    "text": "I'm the king of the board, checkmate every move.",
+    "audioCues": [
+      {
+        "bus": "TRANSIENT",
+        "tMs": 240,
+        "sfxId": "stone",
+        "preLapMs": 0
+      },
+      {
+        "bus": "TRANSIENT",
+        "tMs": 1865,
+        "sfxId": "brass",
+        "preLapMs": 0
+      },
+      {
+        "bus": "BED",
+        "tMs": 2115,
+        "sfxId": "crowd",
+        "preLapMs": 110
+      }
+    ],
+    "cameraTrack": [
+      {
+        "dutchDeg": 4,
+        "tMs": 240,
+        "shakeAmp": 0.8,
+        "fov": 41
+      },
+      {
+        "dutchDeg": -4,
+        "tMs": 1865,
+        "shakeAmp": 0.8,
+        "fov": 41
+      }
+    ],
+    "speakerId": "1",
+    "barType": "scheme",
+    "parodyMappings": [],
+    "beats": [
+      {
+        "hitstopMs": 83,
+        "durationMs": 1625,
+        "vfxPresets": [
+          "board",
+          "speedlines",
+          "board"
+        ],
+        "cutMs": 0,
+        "startMs": 0,
+        "audioBedOverride": "stone",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "I'm the king of the board",
+        "impactFrames": 2
+      },
+      {
+        "hitstopMs": 83,
+        "durationMs": 1830,
+        "vfxPresets": [
+          "chess",
+          "speedlines",
+          "chess"
+        ],
+        "cutMs": 1200,
+        "startMs": 1625,
+        "audioBedOverride": "brass",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "checkmate every move",
+        "cutawayScene": "NEWS_BROADCAST",
+        "impactFrames": 2
+      }
+    ]
+  },
+  {
+    "targetId": "2",
+    "barId": "QA-6",
+    "parodySafeMode": true,
+    "intensityTier": 4,
+    "durationMs": 3250,
+    "text": "Your career ended before Round 1 even started.",
+    "audioCues": [
+      {
+        "bus": "TRANSIENT",
+        "tMs": 240,
+        "sfxId": "organ",
+        "preLapMs": 0
+      },
+      {
+        "bus": "BED",
+        "tMs": 490,
+        "sfxId": "crowd",
+        "preLapMs": 110
+      }
+    ],
+    "cameraTrack": [
+      {
+        "dutchDeg": 4,
+        "tMs": 240,
+        "shakeAmp": 1.15,
+        "fov": 38
+      }
+    ],
+    "speakerId": "1",
+    "barType": "personal",
+    "parodyMappings": [],
+    "beats": [
+      {
+        "hitstopMs": 117,
+        "durationMs": 3250,
+        "vfxPresets": [
+          "ghost",
+          "speedlines",
+          "ghost"
+        ],
+        "cutMs": 1800,
+        "startMs": 0,
+        "audioBedOverride": "organ",
+        "reverse": false,
+        "rigMorphs": [],
+        "clause": "Your career ended before Round 1 even started",
+        "cutawayScene": "NEWS_BROADCAST",
+        "impactFrames": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,142 @@
+"""Run the actual StageManager source on the Luau CLI with mock Roblox services."""
+from pathlib import Path
+from tempfile import NamedTemporaryFile
+import sys, subprocess
+
+root = Path(__file__).resolve().parent
+module = (root.parent / "src/server/StageManager.luau").read_text(encoding="utf-8")
+setup = r"""
+local function signal()
+    return {Connect=function(self,f) self.callback=f end}
+end
+local Players={PlayerAdded=signal(),PlayerRemoving=signal(),GetPlayers=function() return {} end}
+local Run={Heartbeat=signal()}
+local game={ReplicatedStorage={BarBreak={Rules="../src/shared/Rules",Topics="../src/shared/Topics",Timeline="../src/shared/Timeline"}}}
+function game:GetService(k) return ({Players=Players,RunService=Run})[k] end
+local script={Parent={TopicRoastGenerator="../src/server/TopicRoastGenerator",AIJudgeService="../src/server/AIJudgeService"}}
+local now=100
+local workspace={GetServerTimeNow=function() return now end}
+local Enum={PlayerPresence={Connected=true}}
+local task={spawn=function(f) f() end}
+local Vector3={}
+local CFrame={new=function(v) return v end}
+local mt={}
+function Vector3.new(x,y,z) return setmetatable({x=x,y=y,z=z},mt) end
+function mt.__add(a,b) return Vector3.new(a.x+b.x,a.y+b.y,a.z+b.z) end
+function mt.__sub(a,b) return {Magnitude=math.sqrt((a.x-b.x)^2+(a.y-b.y)^2+(a.z-b.z)^2)} end
+Vector3.zero=Vector3.new(0,0,0)
+local function player(n)
+    local root=setmetatable({},{
+        __newindex=function(t,k,v) if k=="CFrame" then rawset(t,"Position",v) else rawset(t,k,v) end end})
+    local p={Parent=true,Name="Tester"..n,DisplayName="Tester"..n,UserId=n,Presence=true,CharacterRemoving=signal(),
+        Character={FindFirstChild=function() return root end}}
+    Players[n]=p
+    return p
+end
+function Players:GetPlayerByUserId(id) return self[id] end
+local Manager=(function()
+"""
+test = r"""
+end)()
+local R=require("../src/shared/Rules")
+R.useAI=false
+local rem={OnServerEvent=signal()}
+local states,choices,counts,last,seenAt,owners={},{},{},{},{},{}
+function rem:FireAllClients(_,rows) last=rows end
+function rem:FireClient(p,event,d)
+    if event=="State" then
+        states[p]=d
+        if d.phase=="Vote" then seenAt[p]=now end
+        if d.phase=="Result" and p==owners[1] then
+            assert(math.abs(now-seenAt[p]-15)<.11)
+        end
+    elseif event=="Bar" then
+        local s=states[p]
+        assert(d.side==(if s.turn%2==1 then s.first else 3-s.first))
+        counts[p]=(counts[p] or 0)+1
+    elseif event=="Choices" then choices[p]=d
+    elseif event=="Exit" then states[p]=nil end
+end
+Manager.start(rem)
+local send=rem.OnServerEvent.callback
+local function advance()
+    now+=.05
+    Run.Heartbeat.callback(.05)
+end
+local function join(p,i,mode)
+    send(p,"Join",i,{mode=mode,kind=1,style=1,entry=1,level=3,city=1,crew=1})
+end
+local rival=player(20)
+for i=1,4 do
+    owners[i]=player(i)
+    join(owners[i],i,if i==1 then "duel" else "bot")
+end
+assert(last[1].phase=="Queue")
+join(rival,1,"duel")
+for i=1,4 do assert(last[i].phase=="Walkout") end
+join(rival,2,"watch")
+assert(states[rival].i==1)
+local denied=player(21)
+join(denied,4,"watch")
+assert(not states[denied])
+local watchers={}
+for i,v in ipairs(R.venues) do
+    watchers[i]={}
+    for k=1,v.cap+1 do
+        local p=player(i*100+k)
+        if i==4 then send(owners[4],"Invite",p.UserId) end
+        join(p,i,"watch")
+        if k<=v.cap then assert(states[p].side==0) table.insert(watchers[i],p)
+        else assert(not states[p]) end
+    end
+    assert(last[i].count==v.cap)
+end
+-- Return 3 stages to empty audiences. Keep one long-term spectator on stage 1.
+for i,list in ipairs(watchers) do
+    for j,p in ipairs(list) do if i~=1 or j~=1 then send(p,"Leave") end end
+end
+local spectator=watchers[1][1]
+local late=player(900)
+local voted=false
+local results={}
+local lastDrops={}
+for _=1,2000 do
+    advance()
+    for _,p in ipairs({owners[1],rival,owners[2],owners[3],owners[4]}) do
+        local s=states[p]
+        if not s then continue end
+        if s.phase=="Drop" then lastDrops[s.i]=s.deadline end
+        if s.phase=="Pick" and s.active==s.side and now-s.started>.6 then
+            if s.i==1 and s.turn==6 and not states[late] then join(late,1,"watch") end
+            send(p,"Topic",2,1)
+            local line=choices[p][1]
+            send(p,"Fire",1,"forged text")
+            assert(states[p].phase=="Pick")
+            send(p,"Fire",1,line.text)
+            assert(states[p].phase=="Drop")
+        elseif s.phase=="Vote" and not voted then
+            assert(states[spectator].eligible and not states[late].eligible)
+            send(spectator,"Vote",1)
+            send(spectator,"Vote",2)
+            send(late,"Vote",2)
+            send(owners[1],"Vote",2)
+            voted=true
+        elseif s.phase=="Result" and not results[s.i] then
+            results[s.i]=s.result
+            if s.i~=1 then assert(now-lastDrops[s.i]<1.5 and s.result.judge) end
+        end
+    end
+    if results[1] and results[2] and results[3] and results[4] then break end
+end
+assert(voted and results[1].votes[1]==1 and results[1].votes[2]==0 and results[1].winner==1)
+for i=1,4 do assert(results[i] and counts[owners[i]]==6) end
+assert(counts[rival]==6 and counts[spectator]==6 and counts[late]==1)
+print("PASS four concurrent stages, caps 24/30/60/4, private dojo, six turns per venue, ballot and judge timing, invalid and duplicate submissions")
+"""
+with NamedTemporaryFile(mode="w", dir=root, suffix=".luau", encoding="utf-8", delete=False) as f:
+    f.write(setup + module + "\n" + test)
+try:
+    subprocess.run([sys.argv[1] if len(sys.argv)>1 else "luau", f.name],check=True)
+finally:
+    Path(f.name).unlink()
+

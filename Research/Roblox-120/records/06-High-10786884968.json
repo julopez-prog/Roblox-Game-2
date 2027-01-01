@@ -1,0 +1,128 @@
+{
+  "record": {
+    "pair": 6,
+    "group": "High",
+    "title": "Phonk Chess[New Pieces!]",
+    "ccu": 65795,
+    "genre": "Strategy",
+    "subgenre": "Board & Card Games",
+    "visits": 29165956,
+    "favorites": 69086,
+    "favoritesPer1k": 2.369,
+    "up": 22080,
+    "down": 11864,
+    "approvalPct": 65.048,
+    "serverCap": 50,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-12-13T16:31:59.923Z",
+    "ageDays": 18.7376,
+    "updatedUTC": "2027-01-01T03:49:43.396Z",
+    "updateDays": 0.267,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 24,
+    "descChars": 495,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 0,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:32+00:00",
+    "passes": 10,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 29,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:32+00:00",
+    "copyingAllowed": false,
+    "creator": "Phonk Chess",
+    "universeId": 10786884968,
+    "placeId": 98440368952605,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-trending | up-and-coming | top-playing-now | trending-in-strategy",
+    "gameUrl": "https://www.roblox.com/games/98440368952605",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10786884968",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10786884968",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10786884968/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10786884968/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:32+00:00",
+    "pass": [
+      {
+        "id": 2133538989,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2132039063,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2123842867,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2133055622,
+        "sale": true,
+        "price": 699
+      },
+      {
+        "id": 2130811023,
+        "sale": true,
+        "price": 70
+      },
+      {
+        "id": 2125591146,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2123813035,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2132111582,
+        "sale": true,
+        "price": 29
+      },
+      {
+        "id": 2126844477,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2123992845,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2125621178,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2124022881,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:32+00:00"
+  }
+}

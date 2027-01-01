@@ -1,0 +1,158 @@
+{
+  "record": {
+    "pair": 15,
+    "group": "Low",
+    "title": "[🎅] GUNFIGHT",
+    "ccu": 691,
+    "genre": "Shooter",
+    "subgenre": "Deathmatch Shooter",
+    "visits": 4382007,
+    "favorites": 23757,
+    "favoritesPer1k": 5.421,
+    "up": 5361,
+    "down": 1099,
+    "approvalPct": 82.988,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-03-09T16:30:43.797Z",
+    "ageDays": 297.7385,
+    "updatedUTC": "2026-12-29T21:11:36.966Z",
+    "updateDays": 2.5434,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 12,
+    "descChars": 744,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 15,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:52+00:00",
+    "passes": 0,
+    "hasPasses": 0,
+    "tenPasses": 0,
+    "minPrice": null,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:53+00:00",
+    "copyingAllowed": false,
+    "creator": "ALWAYSDYING INTERACTIVE",
+    "universeId": 9859558736,
+    "placeId": 78246366006885,
+    "snapshotUTC": "2027-01-01T10:14:06+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "trending-in-shooter | more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/78246366006885",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=9859558736",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=9859558736",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/9859558736/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/9859558736/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 611866985016400,
+        "enabled": true,
+        "recent": 27955,
+        "rate": 0.428
+      },
+      {
+        "id": 1834811394246578,
+        "enabled": true,
+        "recent": 13834,
+        "rate": 0.212
+      },
+      {
+        "id": 1192356317230015,
+        "enabled": true,
+        "recent": 2157,
+        "rate": 0.033
+      },
+      {
+        "id": 3771641905420780,
+        "enabled": true,
+        "recent": 43,
+        "rate": 0.001
+      },
+      {
+        "id": 2600790537265871,
+        "enabled": true,
+        "recent": 24094,
+        "rate": 0.368
+      },
+      {
+        "id": 936391950050771,
+        "enabled": true,
+        "recent": 5903,
+        "rate": 0.09
+      },
+      {
+        "id": 2230314339979759,
+        "enabled": true,
+        "recent": 12382,
+        "rate": 0.189
+      },
+      {
+        "id": 328103730136653,
+        "enabled": true,
+        "recent": 139,
+        "rate": 0.002
+      },
+      {
+        "id": 2236680547929146,
+        "enabled": true,
+        "recent": 9016,
+        "rate": 0.138
+      },
+      {
+        "id": 2906367056021114,
+        "enabled": true,
+        "recent": 4710,
+        "rate": 0.072
+      },
+      {
+        "id": 162598441393974,
+        "enabled": true,
+        "recent": 8766,
+        "rate": 0.134
+      },
+      {
+        "id": 596202528415617,
+        "enabled": true,
+        "recent": 2037,
+        "rate": 0.031
+      },
+      {
+        "id": 555657150156281,
+        "enabled": true,
+        "recent": 21113,
+        "rate": 0.323
+      },
+      {
+        "id": 71191486346483,
+        "enabled": true,
+        "recent": 2583,
+        "rate": 0.04
+      },
+      {
+        "id": 3901635133786539,
+        "enabled": true,
+        "recent": 762,
+        "rate": 0.012
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:52+00:00",
+    "pass": [],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:53+00:00"
+  }
+}

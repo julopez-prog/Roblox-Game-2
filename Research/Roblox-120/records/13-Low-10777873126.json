@@ -1,0 +1,104 @@
+{
+  "record": {
+    "pair": 13,
+    "group": "Low",
+    "title": "HELIOS",
+    "ccu": 909,
+    "genre": "Survival",
+    "subgenre": "Escape",
+    "visits": 2703744,
+    "favorites": 118788,
+    "favoritesPer1k": 43.935,
+    "up": 4990,
+    "down": 1181,
+    "approvalPct": 80.862,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-11-19T17:07:39.798Z",
+    "ageDays": 42.7128,
+    "updatedUTC": "2026-12-31T16:08:40.71Z",
+    "updateDays": 0.7538,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 6,
+    "descChars": 385,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 5,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:48+00:00",
+    "passes": 1,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 199,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:49+00:00",
+    "copyingAllowed": false,
+    "creator": "Nereus.",
+    "universeId": 10777873126,
+    "placeId": 88071281611576,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-trending | fun-with-friends | trending-in-survival",
+    "gameUrl": "https://www.roblox.com/games/88071281611576",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10777873126",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10777873126",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10777873126/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10777873126/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 713671183428632,
+        "enabled": true,
+        "recent": 606,
+        "rate": 0.014
+      },
+      {
+        "id": 4361890137077498,
+        "enabled": true,
+        "recent": 144,
+        "rate": 0.003
+      },
+      {
+        "id": 937159056162816,
+        "enabled": true,
+        "recent": 8,
+        "rate": 0.0
+      },
+      {
+        "id": 1734177891228158,
+        "enabled": true,
+        "recent": 59,
+        "rate": 0.001
+      },
+      {
+        "id": 2664473701575610,
+        "enabled": true,
+        "recent": 36,
+        "rate": 0.001
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:48+00:00",
+    "pass": [
+      {
+        "id": 2093902161,
+        "sale": true,
+        "price": 199
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:49+00:00"
+  }
+}

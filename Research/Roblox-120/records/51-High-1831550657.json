@@ -1,0 +1,361 @@
+{
+  "record": {
+    "pair": 51,
+    "group": "High",
+    "title": "🎁 Creatures of Sonaria 🎄 Survive Kaiju Animals",
+    "ccu": 18037,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "Animal Sim",
+    "visits": 2368877924,
+    "favorites": 11806355,
+    "favoritesPer1k": 4.984,
+    "up": 1451606,
+    "down": 122333,
+    "approvalPct": 92.228,
+    "serverCap": 75,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2020-06-25T17:33:51.58Z",
+    "ageDays": 2380.695,
+    "updatedUTC": "2027-01-01T01:09:16.052Z",
+    "updateDays": 0.3787,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 46,
+    "descChars": 743,
+    "brackets": 0,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 47,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:10+00:00",
+    "passes": 0,
+    "hasPasses": 0,
+    "tenPasses": 0,
+    "minPrice": null,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:11+00:00",
+    "copyingAllowed": false,
+    "creator": "Sonar Studios",
+    "universeId": 1831550657,
+    "placeId": 5233782396,
+    "snapshotUTC": "2027-01-01T10:14:39+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "top-revisited | top-earning | trending-in-roleplay-and-avatar-sim",
+    "gameUrl": "https://www.roblox.com/games/5233782396",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=1831550657",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=1831550657",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/1831550657/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/1831550657/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 4042541964192030,
+        "enabled": true,
+        "recent": 58470,
+        "rate": 0.16
+      },
+      {
+        "id": 1228563364267512,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2770511869090536,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1811039430555896,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3319526724023374,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1396949369002819,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3680746251142394,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 936756695389467,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3086210890314188,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 409006216588343,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 894733167687033,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4323482634110973,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2653575293258595,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2470107596993963,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3260751634114528,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1365014430910710,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4135848726720838,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1342436313329184,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 90884767978344,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3078297039018317,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1675841494057005,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 956526096696823,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 8003417492984,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2998142934210494,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1596996370838262,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4462319084474111,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4346068251661631,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1654242147814853,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2566270751122609,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2960167874826659,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1888520945881505,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1734098717984624,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1040006371199126,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 55658403086320,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2661459542444321,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2153215846,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2149100257,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2148143991,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2147584013,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2147582505,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2145610041,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2143625119,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2140726547,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2129936623,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2129022315,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124686302,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124660417,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:10+00:00",
+    "pass": [
+      {
+        "id": 216724088,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 13040269,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:11+00:00"
+  }
+}

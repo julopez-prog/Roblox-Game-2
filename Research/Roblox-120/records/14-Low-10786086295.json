@@ -1,0 +1,148 @@
+{
+  "record": {
+    "pair": 14,
+    "group": "Low",
+    "title": "Sorority Empire [🎆UPD]",
+    "ccu": 504,
+    "genre": "Simulation",
+    "subgenre": "",
+    "visits": 217716,
+    "favorites": 10335,
+    "favoritesPer1k": 47.47,
+    "up": 1188,
+    "down": 92,
+    "approvalPct": 92.812,
+    "serverCap": 6,
+    "groupOwned": 0,
+    "verified": 0,
+    "createdUTC": "2026-12-12T19:39:37.2Z",
+    "ageDays": 19.6073,
+    "updatedUTC": "2027-01-01T05:45:03.099Z",
+    "updateDays": 0.1868,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 22,
+    "descChars": 755,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 0,
+    "tenMillion": 0,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:50+00:00",
+    "passes": 14,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 19,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:51+00:00",
+    "copyingAllowed": false,
+    "creator": "zrbxn",
+    "universeId": 10786086295,
+    "placeId": 112501649990614,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "up-and-coming",
+    "gameUrl": "https://www.roblox.com/games/112501649990614",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10786086295",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10786086295",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10786086295/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10786086295/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:50+00:00",
+    "pass": [
+      {
+        "id": 2130609182,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2130660438,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2129864203,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2121414775,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2121144361,
+        "sale": true,
+        "price": 50
+      },
+      {
+        "id": 2132295249,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2134951411,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2120376398,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2122038481,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2129185700,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2133843729,
+        "sale": true,
+        "price": 19
+      },
+      {
+        "id": 2121078543,
+        "sale": true,
+        "price": 25
+      },
+      {
+        "id": 2120616409,
+        "sale": true,
+        "price": 30
+      },
+      {
+        "id": 2132376883,
+        "sale": true,
+        "price": 19
+      },
+      {
+        "id": 2136171216,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2135287944,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:51+00:00"
+  }
+}

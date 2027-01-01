@@ -1,0 +1,223 @@
+{
+  "record": {
+    "pair": 34,
+    "group": "High",
+    "title": "The Strongest Battlegrounds",
+    "ccu": 86957,
+    "genre": "Action",
+    "subgenre": "Battlegrounds & Fighting",
+    "visits": 20009449589,
+    "favorites": 7997030,
+    "favoritesPer1k": 0.4,
+    "up": 5450463,
+    "down": 1059122,
+    "approvalPct": 83.73,
+    "serverCap": 15,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2022-08-02T09:26:24.09Z",
+    "ageDays": 1613.0331,
+    "updatedUTC": "2026-12-31T21:01:47.354Z",
+    "updateDays": 0.5502,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 27,
+    "descChars": 501,
+    "brackets": 0,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 19,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:33+00:00",
+    "passes": 7,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:33+00:00",
+    "copyingAllowed": false,
+    "creator": "Yielding Arts",
+    "universeId": 3808081382,
+    "placeId": 10449761463,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-playing-now | top-revisited | top-earning | most-popular | trending-in-action",
+    "gameUrl": "https://www.roblox.com/games/10449761463",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=3808081382",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=3808081382",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/3808081382/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/3808081382/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 3057416426456972,
+        "enabled": true,
+        "recent": 111281,
+        "rate": 0.036
+      },
+      {
+        "id": 3114670201603542,
+        "enabled": true,
+        "recent": 52035,
+        "rate": 0.017
+      },
+      {
+        "id": 3006399776257311,
+        "enabled": true,
+        "recent": 17295,
+        "rate": 0.006
+      },
+      {
+        "id": 268490457371003,
+        "enabled": true,
+        "recent": 4616,
+        "rate": 0.002
+      },
+      {
+        "id": 341084106898320,
+        "enabled": true,
+        "recent": 766,
+        "rate": 0.0
+      },
+      {
+        "id": 2724124286915993,
+        "enabled": true,
+        "recent": 3,
+        "rate": 0.0
+      },
+      {
+        "id": 1257999597959356,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 319321796394348,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4305855160591585,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 720271115543121,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3715633964463952,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 510425049285198,
+        "enabled": true,
+        "recent": 7036,
+        "rate": 0.002
+      },
+      {
+        "id": 1263657648675015,
+        "enabled": true,
+        "recent": 8184,
+        "rate": 0.003
+      },
+      {
+        "id": 3767755962550706,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2573431843999459,
+        "enabled": true,
+        "recent": 43155,
+        "rate": 0.014
+      },
+      {
+        "id": 2770144600386951,
+        "enabled": true,
+        "recent": 58274,
+        "rate": 0.019
+      },
+      {
+        "id": 3272807355221424,
+        "enabled": true,
+        "recent": 6428,
+        "rate": 0.002
+      },
+      {
+        "id": 308270158133254,
+        "enabled": true,
+        "recent": 128,
+        "rate": 0.0
+      },
+      {
+        "id": 1999369003893837,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:33+00:00",
+    "pass": [
+      {
+        "id": 128278127,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 136459121,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 267162259,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 267169928,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 229966673,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 810906533,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 793925178,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 128671417,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:33+00:00"
+  }
+}

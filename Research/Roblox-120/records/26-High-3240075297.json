@@ -1,0 +1,133 @@
+{
+  "record": {
+    "pair": 26,
+    "group": "High",
+    "title": "Berry Avenue 🏠 RP",
+    "ccu": 25821,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "Life",
+    "visits": 9190713469,
+    "favorites": 3851722,
+    "favoritesPer1k": 0.419,
+    "up": 1188419,
+    "down": 192374,
+    "approvalPct": 86.068,
+    "serverCap": 31,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2022-01-07T23:54:58.843Z",
+    "ageDays": 1819.4299,
+    "updatedUTC": "2026-12-23T20:42:37.899Z",
+    "updateDays": 8.5635,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 17,
+    "descChars": 370,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:15+00:00",
+    "passes": 11,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 149,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:16+00:00",
+    "copyingAllowed": false,
+    "creator": "Amberry Games",
+    "universeId": 3240075297,
+    "placeId": 8481844229,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-playing-now | trending-in-roleplay-and-avatar-sim",
+    "gameUrl": "https://www.roblox.com/games/8481844229",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=3240075297",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=3240075297",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/3240075297/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/3240075297/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:15+00:00",
+    "pass": [
+      {
+        "id": 2132724908,
+        "sale": true,
+        "price": 600
+      },
+      {
+        "id": 42672575,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 45774088,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 2070038541,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 1745822271,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 1046713861,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 767023742,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 88338152,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 153302350,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 106019892,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 45756102,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 716062592,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 66260797,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:16+00:00"
+  }
+}

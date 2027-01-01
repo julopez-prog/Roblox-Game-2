@@ -1,0 +1,101 @@
+{
+  "record": {
+    "pair": 40,
+    "group": "Low",
+    "title": "Mini Cities 2",
+    "ccu": 138,
+    "genre": "Simulation",
+    "subgenre": "Tycoon",
+    "visits": 33659810,
+    "favorites": 146140,
+    "favoritesPer1k": 4.342,
+    "up": 55616,
+    "down": 8555,
+    "approvalPct": 86.668,
+    "serverCap": 6,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2023-12-01T22:09:56.64Z",
+    "ageDays": 1126.5029,
+    "updatedUTC": "2026-12-26T02:42:07.252Z",
+    "updateDays": 6.3139,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 13,
+    "descChars": 557,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 2,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:47+00:00",
+    "passes": 3,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 349,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:48+00:00",
+    "copyingAllowed": false,
+    "creator": "DestroyerCam Fan Club",
+    "universeId": 5354625397,
+    "placeId": 15516236993,
+    "snapshotUTC": "2027-01-01T10:14:06+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "learning-and-explore",
+    "gameUrl": "https://www.roblox.com/games/15516236993",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=5354625397",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=5354625397",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/5354625397/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/5354625397/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 3008711966056945,
+        "enabled": true,
+        "recent": 1474,
+        "rate": 0.49
+      },
+      {
+        "id": 3856571273940565,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:47+00:00",
+    "pass": [
+      {
+        "id": 671890473,
+        "sale": true,
+        "price": 349
+      },
+      {
+        "id": 671881456,
+        "sale": true,
+        "price": 749
+      },
+      {
+        "id": 671734642,
+        "sale": true,
+        "price": 449
+      },
+      {
+        "id": 1783841780,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:48+00:00"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "record": {
+    "pair": 4,
+    "group": "Low",
+    "title": "[RANKED + MAPS] Paintball League",
+    "ccu": 596,
+    "genre": "Shooter",
+    "subgenre": "Deathmatch Shooter",
+    "visits": 2535265,
+    "favorites": 10110,
+    "favoritesPer1k": 3.988,
+    "up": 1775,
+    "down": 611,
+    "approvalPct": 74.392,
+    "serverCap": 10,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-12-05T14:52:27.439Z",
+    "ageDays": 26.8067,
+    "updatedUTC": "2027-01-01T04:01:06.352Z",
+    "updateDays": 0.2591,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 32,
+    "descChars": 638,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 5,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:29+00:00",
+    "passes": 4,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 149,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:29+00:00",
+    "copyingAllowed": false,
+    "creator": "Uncster Studios",
+    "universeId": 10781454618,
+    "placeId": 96726234096931,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-trending | trending-in-shooter",
+    "gameUrl": "https://www.roblox.com/games/96726234096931",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10781454618",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10781454618",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10781454618/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10781454618/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1920824729780980,
+        "enabled": true,
+        "recent": 69941,
+        "rate": 1.0
+      },
+      {
+        "id": 1469458065193885,
+        "enabled": true,
+        "recent": 51044,
+        "rate": 0.864
+      },
+      {
+        "id": 2938062975913363,
+        "enabled": true,
+        "recent": 25580,
+        "rate": 0.433
+      },
+      {
+        "id": 3338226603968941,
+        "enabled": true,
+        "recent": 29829,
+        "rate": 0.505
+      },
+      {
+        "id": 479132897538357,
+        "enabled": true,
+        "recent": 37561,
+        "rate": 0.636
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:29+00:00",
+    "pass": [
+      {
+        "id": 2117004335,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2120716529,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2117970343,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2133931758,
+        "sale": true,
+        "price": 149
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:29+00:00"
+  }
+}

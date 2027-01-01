@@ -1,0 +1,245 @@
+{
+  "record": {
+    "pair": 5,
+    "group": "Low",
+    "title": "[🔥 BEERUS] Dragon Blox",
+    "ccu": 392,
+    "genre": "RPG",
+    "subgenre": "Action RPG",
+    "visits": 615822579,
+    "favorites": 1278551,
+    "favoritesPer1k": 2.076,
+    "up": 471842,
+    "down": 46191,
+    "approvalPct": 91.083,
+    "serverCap": 14,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2019-05-14T03:45:02.663Z",
+    "ageDays": 2789.2702,
+    "updatedUTC": "2026-12-26T09:10:59.301Z",
+    "updateDays": 6.0438,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 22,
+    "descChars": 252,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 11,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 1,
+    "badgeUTC": "2027-01-01T10:15:31+00:00",
+    "passes": 18,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 25,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:31+00:00",
+    "copyingAllowed": false,
+    "creator": "G RBLX Games",
+    "universeId": 1147304238,
+    "placeId": 3177438863,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/3177438863",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=1147304238",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=1147304238",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/1147304238/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/1147304238/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124717371,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124721415,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124755411,
+        "enabled": true,
+        "recent": 4124,
+        "rate": 0.452
+      },
+      {
+        "id": 2124872270,
+        "enabled": true,
+        "recent": 505,
+        "rate": 0.055
+      },
+      {
+        "id": 2124872382,
+        "enabled": true,
+        "recent": 32,
+        "rate": 0.004
+      },
+      {
+        "id": 2124909633,
+        "enabled": true,
+        "recent": 13,
+        "rate": 0.001
+      },
+      {
+        "id": 2124909634,
+        "enabled": true,
+        "recent": 7,
+        "rate": 0.001
+      },
+      {
+        "id": 2124909638,
+        "enabled": true,
+        "recent": 120,
+        "rate": 0.013
+      },
+      {
+        "id": 2124909639,
+        "enabled": true,
+        "recent": 45,
+        "rate": 0.005
+      },
+      {
+        "id": 2124909640,
+        "enabled": true,
+        "recent": 14,
+        "rate": 0.002
+      },
+      {
+        "id": 2124909641,
+        "enabled": true,
+        "recent": 10,
+        "rate": 0.001
+      }
+    ],
+    "moreBadge": true,
+    "badgeTime": "2027-01-01T10:15:31+00:00",
+    "pass": [
+      {
+        "id": 6458426,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 6396034,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 6396033,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 24371226,
+        "sale": true,
+        "price": 150
+      },
+      {
+        "id": 6396037,
+        "sale": true,
+        "price": 500
+      },
+      {
+        "id": 930724378,
+        "sale": true,
+        "price": 750
+      },
+      {
+        "id": 7164949,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 18229631,
+        "sale": true,
+        "price": 150
+      },
+      {
+        "id": 17944361,
+        "sale": true,
+        "price": 150
+      },
+      {
+        "id": 7164940,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 18292133,
+        "sale": true,
+        "price": 100
+      },
+      {
+        "id": 6458437,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 155070420,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 17723255,
+        "sale": true,
+        "price": 100
+      },
+      {
+        "id": 155069089,
+        "sale": true,
+        "price": 650
+      },
+      {
+        "id": 1932606540,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 155070230,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 6396032,
+        "sale": true,
+        "price": 25
+      },
+      {
+        "id": 24369072,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 8010707,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 7164946,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 6396036,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:31+00:00"
+  }
+}

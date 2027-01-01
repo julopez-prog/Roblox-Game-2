@@ -1,0 +1,218 @@
+{
+  "record": {
+    "pair": 59,
+    "group": "Low",
+    "title": "[Missiles] Rise of Nations",
+    "ccu": 571,
+    "genre": "Strategy",
+    "subgenre": "",
+    "visits": 316462475,
+    "favorites": 656929,
+    "favoritesPer1k": 2.076,
+    "up": 270098,
+    "down": 39627,
+    "approvalPct": 87.206,
+    "serverCap": 700,
+    "groupOwned": 0,
+    "verified": 1,
+    "createdUTC": "2018-11-14T22:28:00.827Z",
+    "ageDays": 2969.4904,
+    "updatedUTC": "2026-12-14T03:44:12.833Z",
+    "updateDays": 18.2708,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 26,
+    "descChars": 201,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:29+00:00",
+    "passes": 30,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 26,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:29+00:00",
+    "copyingAllowed": false,
+    "creator": "Hyperant",
+    "universeId": 918677693,
+    "placeId": 2569453732,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "trending-in-strategy",
+    "gameUrl": "https://www.roblox.com/games/2569453732",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=918677693",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=918677693",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/918677693/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/918677693/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:29+00:00",
+    "pass": [
+      {
+        "id": 2113275200,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 156165425,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1509326534,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1346778973,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1086394342,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1854333184,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 633861006,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 168475296,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1910987067,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1911131024,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 168475165,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1086236582,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1085939209,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 13506806,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 163065069,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 154995627,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 646213769,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 154995357,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 193474946,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 154995987,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 163444435,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 193475107,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 633626008,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 193474808,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 193474565,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 629636938,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 163065348,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 154995902,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 6249473,
+        "sale": true,
+        "price": 26
+      },
+      {
+        "id": 154995720,
+        "sale": true,
+        "price": 250
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:29+00:00"
+  }
+}

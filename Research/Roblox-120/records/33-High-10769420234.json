@@ -1,0 +1,125 @@
+{
+  "record": {
+    "pair": 33,
+    "group": "High",
+    "title": "MOUSE",
+    "ccu": 10493,
+    "genre": "Puzzle",
+    "subgenre": "Escape Room",
+    "visits": 131973483,
+    "favorites": 364379,
+    "favoritesPer1k": 2.761,
+    "up": 65355,
+    "down": 11005,
+    "approvalPct": 85.588,
+    "serverCap": 22,
+    "groupOwned": 0,
+    "verified": 1,
+    "createdUTC": "2026-10-04T23:09:15.107Z",
+    "ageDays": 88.4617,
+    "updatedUTC": "2026-12-31T18:30:02.878Z",
+    "updateDays": 0.6556,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 5,
+    "descChars": 556,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 6,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:31+00:00",
+    "passes": 4,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 69,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:31+00:00",
+    "copyingAllowed": false,
+    "creator": "Myriagone",
+    "universeId": 10769420234,
+    "placeId": 81688312343760,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "fun-with-friends",
+    "gameUrl": "https://www.roblox.com/games/81688312343760",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10769420234",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10769420234",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10769420234/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10769420234/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 366174302408219,
+        "enabled": true,
+        "recent": 66348,
+        "rate": 0.097
+      },
+      {
+        "id": 4258796068877187,
+        "enabled": true,
+        "recent": 17046,
+        "rate": 0.025
+      },
+      {
+        "id": 549004765485602,
+        "enabled": true,
+        "recent": 398,
+        "rate": 0.001
+      },
+      {
+        "id": 3730544638195693,
+        "enabled": true,
+        "recent": 1373,
+        "rate": 0.002
+      },
+      {
+        "id": 448978293228506,
+        "enabled": true,
+        "recent": 22432,
+        "rate": 0.033
+      },
+      {
+        "id": 2142966054317983,
+        "enabled": true,
+        "recent": 1299,
+        "rate": 0.002
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:31+00:00",
+    "pass": [
+      {
+        "id": 2108324417,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2053283657,
+        "sale": true,
+        "price": 159
+      },
+      {
+        "id": 2017016262,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 2013062476,
+        "sale": true,
+        "price": 69
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:31+00:00"
+  }
+}

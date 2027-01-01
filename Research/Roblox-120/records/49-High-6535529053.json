@@ -1,0 +1,118 @@
+{
+  "record": {
+    "pair": 49,
+    "group": "High",
+    "title": "[RELEASE] Meme Defense",
+    "ccu": 19507,
+    "genre": "Strategy",
+    "subgenre": "",
+    "visits": 10589379,
+    "favorites": 246012,
+    "favoritesPer1k": 23.232,
+    "up": 25396,
+    "down": 1499,
+    "approvalPct": 94.426,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2024-09-10T03:32:56.853Z",
+    "ageDays": 843.2785,
+    "updatedUTC": "2027-01-01T09:03:54.734Z",
+    "updateDays": 0.0487,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 22,
+    "descChars": 575,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:06+00:00",
+    "passes": 4,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 299,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:06+00:00",
+    "copyingAllowed": false,
+    "creator": "Wunderkind Studio",
+    "universeId": 6535529053,
+    "placeId": 84239731451245,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-trending | top-playing-now | top-earning | most-popular",
+    "gameUrl": "https://www.roblox.com/games/84239731451245",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=6535529053",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=6535529053",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/6535529053/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/6535529053/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:06+00:00",
+    "pass": [
+      {
+        "id": 1008928016,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2109078746,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1009072005,
+        "sale": true,
+        "price": 1299
+      },
+      {
+        "id": 1009370047,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2129935948,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1351875219,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1351533226,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1346881755,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1241477050,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 927491800,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:06+00:00"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "record": {
+    "pair": 38,
+    "group": "High",
+    "title": "3008 [2.75]",
+    "ccu": 16471,
+    "genre": "Survival",
+    "subgenre": "1 vs All",
+    "visits": 3386724964,
+    "favorites": 5916356,
+    "favoritesPer1k": 1.747,
+    "up": 2031233,
+    "down": 181959,
+    "approvalPct": 91.778,
+    "serverCap": 16,
+    "groupOwned": 0,
+    "verified": 1,
+    "createdUTC": "2019-01-20T15:38:59.747Z",
+    "ageDays": 2902.7744,
+    "updatedUTC": "2026-12-16T01:35:38.381Z",
+    "updateDays": 16.3601,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 11,
+    "descChars": 203,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 5,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:42+00:00",
+    "passes": 3,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 8,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:42+00:00",
+    "copyingAllowed": false,
+    "creator": "uglyburger0",
+    "universeId": 1000233041,
+    "placeId": 2768379856,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "fun-with-friends | trending-in-survival",
+    "gameUrl": "https://www.roblox.com/games/2768379856",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=1000233041",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=1000233041",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/1000233041/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/1000233041/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124725995,
+        "enabled": true,
+        "recent": 406,
+        "rate": 0.002
+      },
+      {
+        "id": 2124725997,
+        "enabled": true,
+        "recent": 17,
+        "rate": 0.0
+      },
+      {
+        "id": 2124638038,
+        "enabled": true,
+        "recent": 204,
+        "rate": 0.001
+      },
+      {
+        "id": 2124725993,
+        "enabled": true,
+        "recent": 22,
+        "rate": 0.0
+      },
+      {
+        "id": 2124725994,
+        "enabled": true,
+        "recent": 87,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:42+00:00",
+    "pass": [
+      {
+        "id": 5861830,
+        "sale": true,
+        "price": 8
+      },
+      {
+        "id": 17562709,
+        "sale": true,
+        "price": 12
+      },
+      {
+        "id": 6597737,
+        "sale": true,
+        "price": 8
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:42+00:00"
+  }
+}

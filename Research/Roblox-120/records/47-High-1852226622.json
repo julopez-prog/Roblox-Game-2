@@ -1,0 +1,113 @@
+{
+  "record": {
+    "pair": 47,
+    "group": "High",
+    "title": "Gacha Online ❄️ RP",
+    "ccu": 11415,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "Morph Roleplay",
+    "visits": 3062460395,
+    "favorites": 2804758,
+    "favoritesPer1k": 0.916,
+    "up": 745485,
+    "down": 200443,
+    "approvalPct": 78.81,
+    "serverCap": 45,
+    "groupOwned": 0,
+    "verified": 1,
+    "createdUTC": "2020-07-05T00:52:01.23Z",
+    "ageDays": 2371.3904,
+    "updatedUTC": "2026-12-30T16:17:11.559Z",
+    "updateDays": 1.7479,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 18,
+    "descChars": 991,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:01+00:00",
+    "passes": 9,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 10,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:02+00:00",
+    "copyingAllowed": false,
+    "creator": "SnowdustDev",
+    "universeId": 1852226622,
+    "placeId": 5289509545,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/5289509545",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=1852226622",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=1852226622",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/1852226622/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/1852226622/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:01+00:00",
+    "pass": [
+      {
+        "id": 2117594656,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 2118050525,
+        "sale": true,
+        "price": 800
+      },
+      {
+        "id": 1956120306,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 2109215198,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1955179513,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 1954945526,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 1172589705,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 1963062497,
+        "sale": true,
+        "price": 10
+      },
+      {
+        "id": 1963050452,
+        "sale": true,
+        "price": 200
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:02+00:00"
+  }
+}

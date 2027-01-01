@@ -1,0 +1,181 @@
+{
+  "record": {
+    "pair": 19,
+    "group": "Low",
+    "title": "[🎄] Be Quiet!",
+    "ccu": 775,
+    "genre": "Survival",
+    "subgenre": "1 vs All",
+    "visits": 912842,
+    "favorites": 13113,
+    "favoritesPer1k": 14.365,
+    "up": 1445,
+    "down": 669,
+    "approvalPct": 68.354,
+    "serverCap": 10,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-12-02T16:39:35.626Z",
+    "ageDays": 29.7323,
+    "updatedUTC": "2026-12-28T23:45:59.423Z",
+    "updateDays": 3.4362,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 13,
+    "descChars": 550,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 0,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 17,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:01+00:00",
+    "passes": 2,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 299,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:02+00:00",
+    "copyingAllowed": false,
+    "creator": "67 Studio Games",
+    "universeId": 10780508582,
+    "placeId": 91763008388769,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-trending | up-and-coming | trending-in-survival",
+    "gameUrl": "https://www.roblox.com/games/91763008388769",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10780508582",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10780508582",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10780508582/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10780508582/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2556629458904258,
+        "enabled": true,
+        "recent": 85345,
+        "rate": 1.0
+      },
+      {
+        "id": 2807304350998175,
+        "enabled": true,
+        "recent": 85336,
+        "rate": 1.0
+      },
+      {
+        "id": 544813932982707,
+        "enabled": true,
+        "recent": 3061,
+        "rate": 0.098
+      },
+      {
+        "id": 543714234461460,
+        "enabled": true,
+        "recent": 36330,
+        "rate": 1.0
+      },
+      {
+        "id": 3491492846378681,
+        "enabled": true,
+        "recent": 27561,
+        "rate": 0.882
+      },
+      {
+        "id": 3623197035971399,
+        "enabled": true,
+        "recent": 1244,
+        "rate": 0.04
+      },
+      {
+        "id": 2211995131055689,
+        "enabled": true,
+        "recent": 14912,
+        "rate": 0.477
+      },
+      {
+        "id": 1059574755896139,
+        "enabled": true,
+        "recent": 2025,
+        "rate": 0.065
+      },
+      {
+        "id": 3170653931353973,
+        "enabled": true,
+        "recent": 18780,
+        "rate": 0.601
+      },
+      {
+        "id": 4393411274763101,
+        "enabled": true,
+        "recent": 528,
+        "rate": 0.017
+      },
+      {
+        "id": 3329686251577800,
+        "enabled": true,
+        "recent": 2275,
+        "rate": 0.073
+      },
+      {
+        "id": 1871344736214817,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 621358835310155,
+        "enabled": true,
+        "recent": 62,
+        "rate": 0.002
+      },
+      {
+        "id": 146283349867875,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 1482944523191039,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3763374488570796,
+        "enabled": true,
+        "recent": 3,
+        "rate": 0.0
+      },
+      {
+        "id": 1382022245306722,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:01+00:00",
+    "pass": [
+      {
+        "id": 2128716852,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 2122073964,
+        "sale": true,
+        "price": 299
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:02+00:00"
+  }
+}

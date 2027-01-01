@@ -1,0 +1,198 @@
+{
+  "record": {
+    "pair": 29,
+    "group": "High",
+    "title": "[🔨] Block Building Sandbox [PLOTS]",
+    "ccu": 28987,
+    "genre": "Simulation",
+    "subgenre": "Sandbox",
+    "visits": 57293337,
+    "favorites": 4032625,
+    "favoritesPer1k": 70.386,
+    "up": 4885,
+    "down": 2244,
+    "approvalPct": 68.523,
+    "serverCap": 12,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-11-13T18:49:44.38Z",
+    "ageDays": 48.6419,
+    "updatedUTC": "2026-12-27T13:42:34.832Z",
+    "updateDays": 4.8552,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 34,
+    "descChars": 485,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:22+00:00",
+    "passes": 25,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 15,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:22+00:00",
+    "copyingAllowed": false,
+    "creator": "1 CCU Building Games",
+    "universeId": 10776404377,
+    "placeId": 80185241599008,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-playing-now",
+    "gameUrl": "https://www.roblox.com/games/80185241599008",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10776404377",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10776404377",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10776404377/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10776404377/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:22+00:00",
+    "pass": [
+      {
+        "id": 2122173855,
+        "sale": true,
+        "price": 379
+      },
+      {
+        "id": 2087966643,
+        "sale": true,
+        "price": 64
+      },
+      {
+        "id": 2088638636,
+        "sale": true,
+        "price": 1179
+      },
+      {
+        "id": 2088956651,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2088302626,
+        "sale": true,
+        "price": 20
+      },
+      {
+        "id": 2098772176,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2089520626,
+        "sale": true,
+        "price": 45
+      },
+      {
+        "id": 2089088615,
+        "sale": true,
+        "price": 40
+      },
+      {
+        "id": 2089124635,
+        "sale": true,
+        "price": 40
+      },
+      {
+        "id": 2088680606,
+        "sale": true,
+        "price": 35
+      },
+      {
+        "id": 2087900652,
+        "sale": true,
+        "price": 35
+      },
+      {
+        "id": 2089658904,
+        "sale": true,
+        "price": 15
+      },
+      {
+        "id": 2087828669,
+        "sale": true,
+        "price": 35
+      },
+      {
+        "id": 2121096304,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2122007969,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2088272631,
+        "sale": true,
+        "price": 25
+      },
+      {
+        "id": 2098430262,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2120821572,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2101789540,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2089964648,
+        "sale": true,
+        "price": 35
+      },
+      {
+        "id": 2089580640,
+        "sale": true,
+        "price": 85
+      },
+      {
+        "id": 2087882645,
+        "sale": true,
+        "price": 45
+      },
+      {
+        "id": 2088602650,
+        "sale": true,
+        "price": 55
+      },
+      {
+        "id": 2089886626,
+        "sale": true,
+        "price": 65
+      },
+      {
+        "id": 2089178617,
+        "sale": true,
+        "price": 75
+      },
+      {
+        "id": 2099912306,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:22+00:00"
+  }
+}

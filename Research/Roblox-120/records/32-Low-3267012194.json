@@ -1,0 +1,240 @@
+{
+  "record": {
+    "pair": 32,
+    "group": "Low",
+    "title": "LOCOfficial!",
+    "ccu": 592,
+    "genre": "Strategy",
+    "subgenre": "Board & Card Games",
+    "visits": 334249224,
+    "favorites": 1099672,
+    "favoritesPer1k": 3.29,
+    "up": 269833,
+    "down": 40872,
+    "approvalPct": 86.845,
+    "serverCap": 70,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2022-01-17T23:01:42.923Z",
+    "ageDays": 1809.4669,
+    "updatedUTC": "2026-11-09T11:56:51.803Z",
+    "updateDays": 52.9286,
+    "updated7d": 0,
+    "updated30d": 0,
+    "titleChars": 12,
+    "descChars": 602,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 26,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:29+00:00",
+    "passes": 1,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 399,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:30+00:00",
+    "copyingAllowed": false,
+    "creator": "Rawblocky",
+    "universeId": 3267012194,
+    "placeId": 8571687919,
+    "snapshotUTC": "2027-01-01T10:14:04+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "trending-in-strategy",
+    "gameUrl": "https://www.roblox.com/games/8571687919",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=3267012194",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=3267012194",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/3267012194/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/3267012194/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124913139,
+        "enabled": true,
+        "recent": 7122,
+        "rate": 0.323
+      },
+      {
+        "id": 2124913140,
+        "enabled": true,
+        "recent": 3505,
+        "rate": 0.159
+      },
+      {
+        "id": 2130672284,
+        "enabled": true,
+        "recent": 4698,
+        "rate": 0.213
+      },
+      {
+        "id": 2130672250,
+        "enabled": true,
+        "recent": 332,
+        "rate": 0.015
+      },
+      {
+        "id": 2130672459,
+        "enabled": true,
+        "recent": 1083,
+        "rate": 0.049
+      },
+      {
+        "id": 2124913142,
+        "enabled": true,
+        "recent": 1862,
+        "rate": 0.084
+      },
+      {
+        "id": 2124913143,
+        "enabled": true,
+        "recent": 3695,
+        "rate": 0.167
+      },
+      {
+        "id": 2124913148,
+        "enabled": true,
+        "recent": 757,
+        "rate": 0.034
+      },
+      {
+        "id": 2124913141,
+        "enabled": true,
+        "recent": 5472,
+        "rate": 0.248
+      },
+      {
+        "id": 2130672310,
+        "enabled": true,
+        "recent": 1696,
+        "rate": 0.077
+      },
+      {
+        "id": 2130672297,
+        "enabled": true,
+        "recent": 1780,
+        "rate": 0.081
+      },
+      {
+        "id": 2124913144,
+        "enabled": true,
+        "recent": 5397,
+        "rate": 0.244
+      },
+      {
+        "id": 2124913145,
+        "enabled": true,
+        "recent": 5430,
+        "rate": 0.246
+      },
+      {
+        "id": 2124913146,
+        "enabled": true,
+        "recent": 115,
+        "rate": 0.005
+      },
+      {
+        "id": 2130672328,
+        "enabled": true,
+        "recent": 273,
+        "rate": 0.012
+      },
+      {
+        "id": 2130672476,
+        "enabled": true,
+        "recent": 839,
+        "rate": 0.038
+      },
+      {
+        "id": 2124913138,
+        "enabled": true,
+        "recent": 513,
+        "rate": 0.023
+      },
+      {
+        "id": 2124913147,
+        "enabled": true,
+        "recent": 4005,
+        "rate": 0.181
+      },
+      {
+        "id": 2130672501,
+        "enabled": true,
+        "recent": 186,
+        "rate": 0.008
+      },
+      {
+        "id": 2130672488,
+        "enabled": true,
+        "recent": 791,
+        "rate": 0.036
+      },
+      {
+        "id": 2130672343,
+        "enabled": true,
+        "recent": 1456,
+        "rate": 0.066
+      },
+      {
+        "id": 2124913136,
+        "enabled": true,
+        "recent": 17641,
+        "rate": 0.799
+      },
+      {
+        "id": 2124913137,
+        "enabled": true,
+        "recent": 15346,
+        "rate": 0.695
+      },
+      {
+        "id": 2126113215,
+        "enabled": true,
+        "recent": 176,
+        "rate": 0.008
+      },
+      {
+        "id": 2126113220,
+        "enabled": true,
+        "recent": 207,
+        "rate": 0.009
+      },
+      {
+        "id": 2128525951,
+        "enabled": true,
+        "recent": 163,
+        "rate": 0.007
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:29+00:00",
+    "pass": [
+      {
+        "id": 28005026,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 135509585,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 134235372,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:30+00:00"
+  }
+}

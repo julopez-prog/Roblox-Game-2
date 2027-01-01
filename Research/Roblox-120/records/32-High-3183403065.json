@@ -1,0 +1,145 @@
+{
+  "record": {
+    "pair": 32,
+    "group": "High",
+    "title": "[❄️DUNGEON🪷] Anime Adventures",
+    "ccu": 58459,
+    "genre": "Strategy",
+    "subgenre": "Tower Defense",
+    "visits": 2825316523,
+    "favorites": 2585288,
+    "favoritesPer1k": 0.915,
+    "up": 786731,
+    "down": 68121,
+    "approvalPct": 92.031,
+    "serverCap": 30,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2021-12-21T03:03:44.073Z",
+    "ageDays": 1837.2988,
+    "updatedUTC": "2027-01-01T09:04:16.76Z",
+    "updateDays": 0.0485,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 29,
+    "descChars": 477,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 0,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 1,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:28+00:00",
+    "passes": 5,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:29+00:00",
+    "copyingAllowed": false,
+    "creator": "Gomu",
+    "universeId": 3183403065,
+    "placeId": 8304191830,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-playing-now | top-revisited | top-earning | trending-in-strategy",
+    "gameUrl": "https://www.roblox.com/games/8304191830",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=3183403065",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=3183403065",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/3183403065/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/3183403065/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 4244887231710040,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:28+00:00",
+    "pass": [
+      {
+        "id": 55373046,
+        "sale": true,
+        "price": 1299
+      },
+      {
+        "id": 55372677,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 55373124,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 99127218,
+        "sale": true,
+        "price": 699
+      },
+      {
+        "id": 55373224,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 55372950,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 55372773,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 39879165,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 38309769,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 38309513,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 38309228,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 38308885,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 38308131,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 38279923,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:29+00:00"
+  }
+}

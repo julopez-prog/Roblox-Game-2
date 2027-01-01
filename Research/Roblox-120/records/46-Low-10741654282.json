@@ -1,0 +1,112 @@
+{
+  "record": {
+    "pair": 46,
+    "group": "Low",
+    "title": "Build and Kill Zombies",
+    "ccu": 302,
+    "genre": "Simulation",
+    "subgenre": "Sandbox",
+    "visits": 65214370,
+    "favorites": 1354498,
+    "favoritesPer1k": 20.77,
+    "up": 298955,
+    "down": 6328,
+    "approvalPct": 97.927,
+    "serverCap": 5,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2026-08-19T17:39:39.912Z",
+    "ageDays": 134.6906,
+    "updatedUTC": "2026-12-02T17:56:39.214Z",
+    "updateDays": 29.6788,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 22,
+    "descChars": 180,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 3,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:00+00:00",
+    "passes": 5,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:01+00:00",
+    "copyingAllowed": false,
+    "creator": "Zombie Car Crusher",
+    "universeId": 10741654282,
+    "placeId": 105011592530400,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-rated",
+    "gameUrl": "https://www.roblox.com/games/105011592530400",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10741654282",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10741654282",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10741654282/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10741654282/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1277835857045252,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4204968110267653,
+        "enabled": true,
+        "recent": 4255,
+        "rate": 0.708
+      },
+      {
+        "id": 1091825320056581,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:00+00:00",
+    "pass": [
+      {
+        "id": 1955545635,
+        "sale": true,
+        "price": 265
+      },
+      {
+        "id": 1955857559,
+        "sale": true,
+        "price": 175
+      },
+      {
+        "id": 1955893584,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1953364002,
+        "sale": true,
+        "price": 179
+      },
+      {
+        "id": 1985522806,
+        "sale": true,
+        "price": 99
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:01+00:00"
+  }
+}

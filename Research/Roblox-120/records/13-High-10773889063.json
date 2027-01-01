@@ -1,0 +1,118 @@
+{
+  "record": {
+    "pair": 13,
+    "group": "High",
+    "title": "Dead Road: RV Escape 🚐",
+    "ccu": 19694,
+    "genre": "Survival",
+    "subgenre": "Escape",
+    "visits": 18869853,
+    "favorites": 82968,
+    "favoritesPer1k": 4.397,
+    "up": 12871,
+    "down": 625,
+    "approvalPct": 95.369,
+    "serverCap": 16,
+    "groupOwned": 0,
+    "verified": 0,
+    "createdUTC": "2026-10-30T22:00:06.805Z",
+    "ageDays": 62.5097,
+    "updatedUTC": "2026-12-29T21:59:51.997Z",
+    "updateDays": 2.5099,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 22,
+    "descChars": 971,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:47+00:00",
+    "passes": 9,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 79,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:48+00:00",
+    "copyingAllowed": false,
+    "creator": "ShadY_4761",
+    "universeId": 10773889063,
+    "placeId": 125813586722043,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-playing-now",
+    "gameUrl": "https://www.roblox.com/games/125813586722043",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10773889063",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10773889063",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10773889063/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10773889063/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:47+00:00",
+    "pass": [
+      {
+        "id": 2132831142,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2093172597,
+        "sale": true,
+        "price": 449
+      },
+      {
+        "id": 2096118583,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2094156615,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2092776553,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2092926563,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2093778645,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2096970406,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2092728603,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2129716056,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:48+00:00"
+  }
+}

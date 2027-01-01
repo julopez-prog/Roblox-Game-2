@@ -1,0 +1,207 @@
+{
+  "record": {
+    "pair": 9,
+    "group": "Low",
+    "title": "[🦃] Kaiju Paradise",
+    "ccu": 261,
+    "genre": "Survival",
+    "subgenre": "",
+    "visits": 309767928,
+    "favorites": 669099,
+    "favoritesPer1k": 2.16,
+    "up": 256586,
+    "down": 78707,
+    "approvalPct": 76.526,
+    "serverCap": 46,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2021-02-28T10:30:25.16Z",
+    "ageDays": 2132.9887,
+    "updatedUTC": "2026-12-29T03:22:13.983Z",
+    "updateDays": 3.286,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 18,
+    "descChars": 493,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 18,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:40+00:00",
+    "passes": 5,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 15,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:40+00:00",
+    "copyingAllowed": false,
+    "creator": "LAMINAX CO.",
+    "universeId": 2408700413,
+    "placeId": 6456351776,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-revisited",
+    "gameUrl": "https://www.roblox.com/games/6456351776",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=2408700413",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=2408700413",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/2408700413/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/2408700413/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124718982,
+        "enabled": true,
+        "recent": 11,
+        "rate": 0.001
+      },
+      {
+        "id": 2124722965,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2124744052,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124744055,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2124744067,
+        "enabled": true,
+        "recent": 14,
+        "rate": 0.002
+      },
+      {
+        "id": 2124744068,
+        "enabled": true,
+        "recent": 11,
+        "rate": 0.001
+      },
+      {
+        "id": 2124744069,
+        "enabled": true,
+        "recent": 3,
+        "rate": 0.0
+      },
+      {
+        "id": 2124744070,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124728652,
+        "enabled": true,
+        "recent": 42,
+        "rate": 0.005
+      },
+      {
+        "id": 4131078417333271,
+        "enabled": true,
+        "recent": 122,
+        "rate": 0.015
+      },
+      {
+        "id": 2357687509751920,
+        "enabled": true,
+        "recent": 114,
+        "rate": 0.014
+      },
+      {
+        "id": 366037525098809,
+        "enabled": true,
+        "recent": 76,
+        "rate": 0.009
+      },
+      {
+        "id": 2885872845753687,
+        "enabled": true,
+        "recent": 6,
+        "rate": 0.001
+      },
+      {
+        "id": 1774987575568850,
+        "enabled": true,
+        "recent": 148,
+        "rate": 0.018
+      },
+      {
+        "id": 3489153139885819,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3374071235327834,
+        "enabled": true,
+        "recent": 12,
+        "rate": 0.001
+      },
+      {
+        "id": 4124580126929942,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1023866078794123,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:40+00:00",
+    "pass": [
+      {
+        "id": 16020120,
+        "sale": true,
+        "price": 2500
+      },
+      {
+        "id": 16020110,
+        "sale": true,
+        "price": 1000
+      },
+      {
+        "id": 16020092,
+        "sale": true,
+        "price": 150
+      },
+      {
+        "id": 16020045,
+        "sale": true,
+        "price": 15
+      },
+      {
+        "id": 16020079,
+        "sale": true,
+        "price": 50
+      },
+      {
+        "id": 26036973,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:40+00:00"
+  }
+}

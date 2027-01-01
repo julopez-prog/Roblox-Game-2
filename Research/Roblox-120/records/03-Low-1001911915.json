@@ -1,0 +1,112 @@
+{
+  "record": {
+    "pair": 3,
+    "group": "Low",
+    "title": "[UPD❄️] Farming and Friends",
+    "ccu": 409,
+    "genre": "Simulation",
+    "subgenre": "Tycoon",
+    "visits": 248866370,
+    "favorites": 694365,
+    "favoritesPer1k": 2.79,
+    "up": 277732,
+    "down": 36150,
+    "approvalPct": 88.483,
+    "serverCap": 8,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2019-01-21T21:25:27.42Z",
+    "ageDays": 2901.5338,
+    "updatedUTC": "2026-12-30T21:47:39.64Z",
+    "updateDays": 1.5184,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 27,
+    "descChars": 694,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 0,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 3,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:26+00:00",
+    "passes": 2,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 225,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:27+00:00",
+    "copyingAllowed": false,
+    "creator": "Dunn Games",
+    "universeId": 1001911915,
+    "placeId": 2772610559,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/2772610559",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=1001911915",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=1001911915",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/1001911915/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/1001911915/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124500831,
+        "enabled": true,
+        "recent": 2233,
+        "rate": 0.193
+      },
+      {
+        "id": 2124512379,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 3137865530592298,
+        "enabled": true,
+        "recent": 401,
+        "rate": 0.035
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:26+00:00",
+    "pass": [
+      {
+        "id": 10553655,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 26234062,
+        "sale": true,
+        "price": 225
+      },
+      {
+        "id": 2018360254,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 25580871,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 8414041,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:27+00:00"
+  }
+}

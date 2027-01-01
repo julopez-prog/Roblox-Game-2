@@ -1,0 +1,189 @@
+{
+  "record": {
+    "pair": 16,
+    "group": "Low",
+    "title": "[NIGHTS 4 - 5] FNAF: Off The Clock",
+    "ccu": 681,
+    "genre": "Survival",
+    "subgenre": "Escape",
+    "visits": 267186,
+    "favorites": 13857,
+    "favoritesPer1k": 51.863,
+    "up": 1303,
+    "down": 126,
+    "approvalPct": 91.183,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-09-16T01:55:17.862Z",
+    "ageDays": 107.3464,
+    "updatedUTC": "2027-01-01T10:12:03.346Z",
+    "updateDays": 0.0014,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 34,
+    "descChars": 720,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 0,
+    "tenMillion": 0,
+    "approval90": 1,
+    "badges": 15,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:55+00:00",
+    "passes": 6,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 49,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:55+00:00",
+    "copyingAllowed": false,
+    "creator": "canned water drinkers.",
+    "universeId": 10766636602,
+    "placeId": 123729269977133,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "trending-in-survival",
+    "gameUrl": "https://www.roblox.com/games/123729269977133",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10766636602",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10766636602",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10766636602/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10766636602/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 4025475122777201,
+        "enabled": true,
+        "recent": 18441,
+        "rate": 0.681
+      },
+      {
+        "id": 3298019177385490,
+        "enabled": true,
+        "recent": 11277,
+        "rate": 0.416
+      },
+      {
+        "id": 1591684205052081,
+        "enabled": true,
+        "recent": 8347,
+        "rate": 0.308
+      },
+      {
+        "id": 2920519626974688,
+        "enabled": true,
+        "recent": 7614,
+        "rate": 0.281
+      },
+      {
+        "id": 1841776475063396,
+        "enabled": true,
+        "recent": 6506,
+        "rate": 0.24
+      },
+      {
+        "id": 1827530538640971,
+        "enabled": true,
+        "recent": 52504,
+        "rate": 1.0
+      },
+      {
+        "id": 2598007954018350,
+        "enabled": true,
+        "recent": 9043,
+        "rate": 0.334
+      },
+      {
+        "id": 1441687021134442,
+        "enabled": true,
+        "recent": 98,
+        "rate": 0.004
+      },
+      {
+        "id": 3492141170290674,
+        "enabled": true,
+        "recent": 4,
+        "rate": 0.0
+      },
+      {
+        "id": 4353807817548537,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3715430579477828,
+        "enabled": true,
+        "recent": 6536,
+        "rate": 0.241
+      },
+      {
+        "id": 2086264468665806,
+        "enabled": true,
+        "recent": 704,
+        "rate": 0.026
+      },
+      {
+        "id": 2364962251014136,
+        "enabled": true,
+        "recent": 55,
+        "rate": 0.002
+      },
+      {
+        "id": 1740215849300737,
+        "enabled": true,
+        "recent": 202,
+        "rate": 0.007
+      },
+      {
+        "id": 4303029560581345,
+        "enabled": true,
+        "recent": 87,
+        "rate": 0.003
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:55+00:00",
+    "pass": [
+      {
+        "id": 2133765198,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2133633554,
+        "sale": true,
+        "price": 899
+      },
+      {
+        "id": 2134120481,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2133872469,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2120656487,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2121622670,
+        "sale": true,
+        "price": 299
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:55+00:00"
+  }
+}

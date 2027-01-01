@@ -1,0 +1,119 @@
+{
+  "record": {
+    "pair": 45,
+    "group": "Low",
+    "title": "Where Am I? 🗺️ [Alpha]",
+    "ccu": 11,
+    "genre": "Party & Casual",
+    "subgenre": "Quiz",
+    "visits": 17559575,
+    "favorites": 45613,
+    "favoritesPer1k": 2.598,
+    "up": 5774,
+    "down": 2353,
+    "approvalPct": 71.047,
+    "serverCap": 50,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2024-12-19T00:41:15.16Z",
+    "ageDays": 743.3978,
+    "updatedUTC": "2026-12-25T03:09:06.394Z",
+    "updateDays": 7.2951,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 22,
+    "descChars": 639,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 5,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:58+00:00",
+    "passes": 4,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 69,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:59+00:00",
+    "copyingAllowed": false,
+    "creator": "CULTURE-SHOCK",
+    "universeId": 6938969105,
+    "placeId": 123243055683524,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "learning-and-explore",
+    "gameUrl": "https://www.roblox.com/games/123243055683524",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=6938969105",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=6938969105",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/6938969105/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/6938969105/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 326808692477892,
+        "enabled": true,
+        "recent": 1855,
+        "rate": 1.0
+      },
+      {
+        "id": 3035291935593056,
+        "enabled": true,
+        "recent": 14,
+        "rate": 0.016
+      },
+      {
+        "id": 4383452193628476,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3475031583620774,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4367373162287380,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:58+00:00",
+    "pass": [
+      {
+        "id": 1269480544,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 1151311770,
+        "sale": true,
+        "price": 239
+      },
+      {
+        "id": 1145000884,
+        "sale": true,
+        "price": 549
+      },
+      {
+        "id": 1147142416,
+        "sale": true,
+        "price": 259
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:59+00:00"
+  }
+}

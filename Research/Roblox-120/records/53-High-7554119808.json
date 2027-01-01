@@ -1,0 +1,142 @@
+{
+  "record": {
+    "pair": 53,
+    "group": "High",
+    "title": "🛍️ My Avatar!",
+    "ccu": 18296,
+    "genre": "Shopping",
+    "subgenre": "Avatar Shopping",
+    "visits": 604752503,
+    "favorites": 6785689,
+    "favoritesPer1k": 11.221,
+    "up": 209903,
+    "down": 19992,
+    "approvalPct": 91.304,
+    "serverCap": 28,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2025-04-17T15:46:01.82Z",
+    "ageDays": 623.7695,
+    "updatedUTC": "2027-01-01T02:53:49.067Z",
+    "updateDays": 0.3057,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 13,
+    "descChars": 511,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 8,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:15+00:00",
+    "passes": 1,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 79,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:15+00:00",
+    "copyingAllowed": false,
+    "creator": "THINK DIFFERENT.",
+    "universeId": 7554119808,
+    "placeId": 75387700043737,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "top-playing-now | trending-in-shopping",
+    "gameUrl": "https://www.roblox.com/games/75387700043737",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=7554119808",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=7554119808",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/7554119808/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/7554119808/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2952400060598305,
+        "enabled": true,
+        "recent": 236160,
+        "rate": 0.353
+      },
+      {
+        "id": 65823078796519,
+        "enabled": true,
+        "recent": 3150,
+        "rate": 0.005
+      },
+      {
+        "id": 2603771083974635,
+        "enabled": true,
+        "recent": 1098,
+        "rate": 0.002
+      },
+      {
+        "id": 1887848274215096,
+        "enabled": true,
+        "recent": 189,
+        "rate": 0.0
+      },
+      {
+        "id": 274889978295466,
+        "enabled": true,
+        "recent": 7,
+        "rate": 0.0
+      },
+      {
+        "id": 4049885434004998,
+        "enabled": true,
+        "recent": 294,
+        "rate": 0.0
+      },
+      {
+        "id": 3574722237143510,
+        "enabled": true,
+        "recent": 220,
+        "rate": 0.0
+      },
+      {
+        "id": 4098163192875996,
+        "enabled": true,
+        "recent": 6,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:15+00:00",
+    "pass": [
+      {
+        "id": 2094218913,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 1841260049,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1686983485,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1687163405,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1482730251,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:15+00:00"
+  }
+}

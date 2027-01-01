@@ -1,0 +1,133 @@
+{
+  "record": {
+    "pair": 20,
+    "group": "High",
+    "title": "[🎄] 🧈 Stack A Butter Squishy [ASMR]",
+    "ccu": 10934,
+    "genre": "Simulation",
+    "subgenre": "Incremental Simulator",
+    "visits": 115549294,
+    "favorites": 2225240,
+    "favoritesPer1k": 19.258,
+    "up": 47486,
+    "down": 5245,
+    "approvalPct": 90.053,
+    "serverCap": 6,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2026-08-06T01:31:53.18Z",
+    "ageDays": 148.3626,
+    "updatedUTC": "2026-12-31T01:20:16.847Z",
+    "updateDays": 1.3707,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 35,
+    "descChars": 426,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:02+00:00",
+    "passes": 8,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 120,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:03+00:00",
+    "copyingAllowed": false,
+    "creator": "Team Lychee!",
+    "universeId": 10638886777,
+    "placeId": 80959592833753,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "trending-in-simulation",
+    "gameUrl": "https://www.roblox.com/games/80959592833753",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10638886777",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10638886777",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10638886777/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10638886777/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:02+00:00",
+    "pass": [
+      {
+        "id": 2037824796,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2040566271,
+        "sale": true,
+        "price": 349
+      },
+      {
+        "id": 2089046959,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 2040614280,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2134060282,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2095745211,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2037608885,
+        "sale": true,
+        "price": 120
+      },
+      {
+        "id": 2036078894,
+        "sale": true,
+        "price": 280
+      },
+      {
+        "id": 2093079602,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2074874836,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2040560368,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2040806356,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1947693118,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:03+00:00"
+  }
+}

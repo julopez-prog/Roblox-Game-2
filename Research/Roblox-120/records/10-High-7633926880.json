@@ -1,0 +1,141 @@
+{
+  "record": {
+    "pair": 10,
+    "group": "High",
+    "title": "[❄️] BloxStrike",
+    "ccu": 16061,
+    "genre": "Shooter",
+    "subgenre": "Deathmatch Shooter",
+    "visits": 404567269,
+    "favorites": 1686129,
+    "favoritesPer1k": 4.168,
+    "up": 734159,
+    "down": 42863,
+    "approvalPct": 94.484,
+    "serverCap": 14,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2025-05-02T20:39:54.717Z",
+    "ageDays": 608.5654,
+    "updatedUTC": "2026-12-29T10:52:07.567Z",
+    "updateDays": 2.9736,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 15,
+    "descChars": 815,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 2,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:41+00:00",
+    "passes": 10,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 79,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:41+00:00",
+    "copyingAllowed": false,
+    "creator": "BloxStrike",
+    "universeId": 7633926880,
+    "placeId": 114234929420007,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-earning | trending-in-shooter",
+    "gameUrl": "https://www.roblox.com/games/114234929420007",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=7633926880",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=7633926880",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/7633926880/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/7633926880/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2316629238627489,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3322265420611878,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:41+00:00",
+    "pass": [
+      {
+        "id": 1819900809,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 1826267025,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 1828937564,
+        "sale": true,
+        "price": 179
+      },
+      {
+        "id": 1828853604,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 1826499048,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 1827234915,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 1826875547,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 1826497619,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 1823898521,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 1826679554,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 1667852725,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1616058274,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:41+00:00"
+  }
+}

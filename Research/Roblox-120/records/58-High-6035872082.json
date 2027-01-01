@@ -1,0 +1,132 @@
+{
+  "record": {
+    "pair": 58,
+    "group": "High",
+    "title": "RIVALS",
+    "ccu": 209234,
+    "genre": "Shooter",
+    "subgenre": "Deathmatch Shooter",
+    "visits": 20218145283,
+    "favorites": 101900366,
+    "favoritesPer1k": 5.04,
+    "up": 11178264,
+    "down": 773893,
+    "approvalPct": 93.525,
+    "serverCap": 40,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2024-05-26T16:47:48.617Z",
+    "ageDays": 949.7266,
+    "updatedUTC": "2027-01-01T05:49:11.875Z",
+    "updateDays": 0.184,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 6,
+    "descChars": 810,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 3,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:26+00:00",
+    "passes": 8,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 59,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:26+00:00",
+    "copyingAllowed": false,
+    "creator": "Nosniy Games",
+    "universeId": 6035872082,
+    "placeId": 17625359962,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "top-playing-now | top-earning | most-popular | trending-in-shooter",
+    "gameUrl": "https://www.roblox.com/games/17625359962",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=6035872082",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=6035872082",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/6035872082/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/6035872082/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2904819966736756,
+        "enabled": true,
+        "recent": 718544,
+        "rate": 0.111
+      },
+      {
+        "id": 1330297521556384,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2461617012201191,
+        "enabled": true,
+        "recent": 622571,
+        "rate": 0.096
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:26+00:00",
+    "pass": [
+      {
+        "id": 977061826,
+        "sale": true,
+        "price": 975
+      },
+      {
+        "id": 838198043,
+        "sale": true,
+        "price": 1425
+      },
+      {
+        "id": 838203071,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 838160059,
+        "sale": true,
+        "price": 865
+      },
+      {
+        "id": 838087219,
+        "sale": true,
+        "price": 649
+      },
+      {
+        "id": 837904767,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 1162134376,
+        "sale": true,
+        "price": 95
+      },
+      {
+        "id": 839491390,
+        "sale": true,
+        "price": 59
+      },
+      {
+        "id": 938353691,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:26+00:00"
+  }
+}

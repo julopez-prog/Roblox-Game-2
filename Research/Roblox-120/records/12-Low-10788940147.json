@@ -1,0 +1,184 @@
+{
+  "record": {
+    "pair": 12,
+    "group": "Low",
+    "title": "The Gamemaker [BETA]",
+    "ccu": 405,
+    "genre": "Simulation",
+    "subgenre": "Sandbox",
+    "visits": 556397,
+    "favorites": 4892,
+    "favoritesPer1k": 8.792,
+    "up": 597,
+    "down": 162,
+    "approvalPct": 78.656,
+    "serverCap": 25,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-12-16T22:17:55.105Z",
+    "ageDays": 15.4974,
+    "updatedUTC": "2026-12-30T04:41:42.582Z",
+    "updateDays": 2.2308,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 20,
+    "descChars": 622,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 0,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 5,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:46+00:00",
+    "passes": 17,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:46+00:00",
+    "copyingAllowed": false,
+    "creator": "Rokky Studios",
+    "universeId": 10788940147,
+    "placeId": 125374348538363,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "up-and-coming",
+    "gameUrl": "https://www.roblox.com/games/125374348538363",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10788940147",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10788940147",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10788940147/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10788940147/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1634900596830626,
+        "enabled": true,
+        "recent": 33584,
+        "rate": 0.516
+      },
+      {
+        "id": 1499456520248563,
+        "enabled": true,
+        "recent": 478,
+        "rate": 0.007
+      },
+      {
+        "id": 2964272008085437,
+        "enabled": true,
+        "recent": 429,
+        "rate": 0.007
+      },
+      {
+        "id": 2511567140414727,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2958639906298612,
+        "enabled": true,
+        "recent": 85,
+        "rate": 0.001
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:46+00:00",
+    "pass": [
+      {
+        "id": 2132058748,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2129315501,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2128807481,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2129713354,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2130627530,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2129785399,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2132132259,
+        "sale": true,
+        "price": 129
+      },
+      {
+        "id": 2130242335,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2129942321,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2126869031,
+        "sale": true,
+        "price": 1856
+      },
+      {
+        "id": 2123540215,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2128324298,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2124194935,
+        "sale": true,
+        "price": 129
+      },
+      {
+        "id": 2128094332,
+        "sale": true,
+        "price": 129
+      },
+      {
+        "id": 2126595098,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2127192949,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2128244312,
+        "sale": true,
+        "price": 149
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:46+00:00"
+  }
+}

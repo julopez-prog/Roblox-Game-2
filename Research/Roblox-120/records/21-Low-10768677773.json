@@ -1,0 +1,140 @@
+{
+  "record": {
+    "pair": 21,
+    "group": "Low",
+    "title": "🎁MAP UPD | Carolina Leaners",
+    "ccu": 607,
+    "genre": "Simulation",
+    "subgenre": "Vehicle Sim",
+    "visits": 18369976,
+    "favorites": 54375,
+    "favoritesPer1k": 2.96,
+    "up": 38799,
+    "down": 1396,
+    "approvalPct": 96.527,
+    "serverCap": 16,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2026-09-30T02:41:17.944Z",
+    "ageDays": 93.3144,
+    "updatedUTC": "2027-01-01T07:17:59.73Z",
+    "updateDays": 0.1223,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 27,
+    "descChars": 627,
+    "brackets": 0,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 1,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:06+00:00",
+    "passes": 8,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 59,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:06+00:00",
+    "copyingAllowed": false,
+    "creator": "Official Carolina Leaners",
+    "universeId": 10768677773,
+    "placeId": 118580801709155,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-earning | trending-in-simulation",
+    "gameUrl": "https://www.roblox.com/games/118580801709155",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10768677773",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10768677773",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10768677773/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10768677773/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 4336400898372209,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:06+00:00",
+    "pass": [
+      {
+        "id": 2133278812,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 2040772434,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 2038319010,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2037142846,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2042150270,
+        "sale": true,
+        "price": 89
+      },
+      {
+        "id": 2037808926,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2038348916,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2040346478,
+        "sale": true,
+        "price": 59
+      },
+      {
+        "id": 2131682935,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2111119088,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2092703308,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2076086896,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2053655171,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:06+00:00"
+  }
+}

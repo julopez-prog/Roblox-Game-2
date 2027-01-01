@@ -1,0 +1,176 @@
+{
+  "record": {
+    "pair": 23,
+    "group": "Low",
+    "title": "[SLEIGH] Cursed Tank Simulator",
+    "ccu": 595,
+    "genre": "Action",
+    "subgenre": "",
+    "visits": 94519077,
+    "favorites": 187979,
+    "favoritesPer1k": 1.989,
+    "up": 62898,
+    "down": 18183,
+    "approvalPct": 77.574,
+    "serverCap": 1,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2021-04-04T02:41:53.62Z",
+    "ageDays": 2098.3141,
+    "updatedUTC": "2026-12-31T23:16:57.58Z",
+    "updateDays": 0.4564,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 30,
+    "descChars": 606,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 17,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:10+00:00",
+    "passes": 1,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 2499,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:11+00:00",
+    "copyingAllowed": false,
+    "creator": "tanmk",
+    "universeId": 2491559356,
+    "placeId": 6608498361,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/6608498361",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=2491559356",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=2491559356",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/2491559356/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/2491559356/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124807524,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124807529,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124860021,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2125784319,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2126692252,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2126976706,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2127726338,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2128342162,
+        "enabled": true,
+        "recent": 72,
+        "rate": 0.004
+      },
+      {
+        "id": 2128342169,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2134109582,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2144727503,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2150216171,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1241522925120779,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4182427027959123,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1392499464407618,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2019639397987591,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 484821113025278,
+        "enabled": true,
+        "recent": 2193,
+        "rate": 0.13
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:10+00:00",
+    "pass": [
+      {
+        "id": 21359067,
+        "sale": true,
+        "price": 2499
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:11+00:00"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "record": {
+    "pair": 56,
+    "group": "High",
+    "title": "Brookhaven 🎁RP",
+    "ccu": 369696,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "Life",
+    "visits": 91045783833,
+    "favorites": 31818370,
+    "favoritesPer1k": 0.349,
+    "up": 8945387,
+    "down": 1464368,
+    "approvalPct": 85.933,
+    "serverCap": 30,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2020-04-21T02:15:38.373Z",
+    "ageDays": 2446.3323,
+    "updatedUTC": "2026-12-30T21:10:58.217Z",
+    "updateDays": 1.5438,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 14,
+    "descChars": 889,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:21+00:00",
+    "passes": 19,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 35,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:22+00:00",
+    "copyingAllowed": false,
+    "creator": "Brookhaven by Voldex",
+    "universeId": 1686885941,
+    "placeId": 4924922222,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "top-playing-now | fun-with-friends | top-earning | most-popular | trending-in-roleplay-and-avatar-sim",
+    "gameUrl": "https://www.roblox.com/games/4924922222",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=1686885941",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=1686885941",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/1686885941/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/1686885941/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:21+00:00",
+    "pass": [
+      {
+        "id": 850049439,
+        "sale": true,
+        "price": 749
+      },
+      {
+        "id": 82773869,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 9066980,
+        "sale": true,
+        "price": 320
+      },
+      {
+        "id": 2123933793,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 15927395,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 1459820822,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 13405328,
+        "sale": true,
+        "price": 375
+      },
+      {
+        "id": 9066970,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 1904016251,
+        "sale": true,
+        "price": 699
+      },
+      {
+        "id": 1924902263,
+        "sale": true,
+        "price": 599
+      },
+      {
+        "id": 1899013193,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 48857519,
+        "sale": true,
+        "price": 375
+      },
+      {
+        "id": 9066988,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 667983868,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 19660651,
+        "sale": true,
+        "price": 180
+      },
+      {
+        "id": 25341106,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 9066924,
+        "sale": true,
+        "price": 35
+      },
+      {
+        "id": 10991687,
+        "sale": true,
+        "price": 85
+      },
+      {
+        "id": 10991517,
+        "sale": true,
+        "price": 40
+      },
+      {
+        "id": 1979475643,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1943743483,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1899900669,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1278514845,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1221383640,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 13489552,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:22+00:00"
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "record": {
+    "pair": 22,
+    "group": "Low",
+    "title": "Roblox Titanic",
+    "ccu": 272,
+    "genre": "Survival",
+    "subgenre": "",
+    "visits": 357708967,
+    "favorites": 1230269,
+    "favoritesPer1k": 3.439,
+    "up": 279092,
+    "down": 57678,
+    "approvalPct": 82.873,
+    "serverCap": 30,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2015-09-06T13:31:56.283Z",
+    "ageDays": 4134.8626,
+    "updatedUTC": "2026-12-02T06:16:34.195Z",
+    "updateDays": 30.165,
+    "updated7d": 0,
+    "updated30d": 0,
+    "titleChars": 14,
+    "descChars": 381,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 61,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:08+00:00",
+    "passes": 7,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 49,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:08+00:00",
+    "copyingAllowed": false,
+    "creator": "Virtual Valley Games",
+    "universeId": 114070244,
+    "placeId": 294790062,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "learning-and-explore",
+    "gameUrl": "https://www.roblox.com/games/294790062",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=114070244",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=114070244",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/114070244/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/114070244/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124462080,
+        "enabled": true,
+        "recent": 12778,
+        "rate": 1.0
+      },
+      {
+        "id": 2124512255,
+        "enabled": true,
+        "recent": 3057,
+        "rate": 0.249
+      },
+      {
+        "id": 2124512256,
+        "enabled": true,
+        "recent": 1435,
+        "rate": 0.117
+      },
+      {
+        "id": 2124427205,
+        "enabled": true,
+        "recent": 3012,
+        "rate": 0.245
+      },
+      {
+        "id": 2124427214,
+        "enabled": true,
+        "recent": 578,
+        "rate": 0.047
+      },
+      {
+        "id": 2124427208,
+        "enabled": true,
+        "recent": 835,
+        "rate": 0.068
+      },
+      {
+        "id": 2124427210,
+        "enabled": true,
+        "recent": 1674,
+        "rate": 0.136
+      },
+      {
+        "id": 2124512259,
+        "enabled": true,
+        "recent": 6713,
+        "rate": 0.546
+      },
+      {
+        "id": 2124512260,
+        "enabled": true,
+        "recent": 7260,
+        "rate": 0.591
+      },
+      {
+        "id": 2124427202,
+        "enabled": true,
+        "recent": 247,
+        "rate": 0.02
+      },
+      {
+        "id": 2124427203,
+        "enabled": true,
+        "recent": 457,
+        "rate": 0.037
+      },
+      {
+        "id": 2124427209,
+        "enabled": true,
+        "recent": 172,
+        "rate": 0.014
+      },
+      {
+        "id": 2124427211,
+        "enabled": true,
+        "recent": 618,
+        "rate": 0.05
+      },
+      {
+        "id": 2124427212,
+        "enabled": true,
+        "recent": 751,
+        "rate": 0.061
+      },
+      {
+        "id": 2124427213,
+        "enabled": true,
+        "recent": 19,
+        "rate": 0.002
+      },
+      {
+        "id": 2124427204,
+        "enabled": true,
+        "recent": 2412,
+        "rate": 0.196
+      },
+      {
+        "id": 2124427207,
+        "enabled": true,
+        "recent": 735,
+        "rate": 0.06
+      },
+      {
+        "id": 2124512246,
+        "enabled": true,
+        "recent": 69,
+        "rate": 0.006
+      },
+      {
+        "id": 2124512247,
+        "enabled": true,
+        "recent": 25,
+        "rate": 0.002
+      },
+      {
+        "id": 2124512248,
+        "enabled": true,
+        "recent": 17,
+        "rate": 0.001
+      },
+      {
+        "id": 2124512252,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2124512253,
+        "enabled": true,
+        "recent": 349,
+        "rate": 0.028
+      },
+      {
+        "id": 2124512254,
+        "enabled": true,
+        "recent": 1865,
+        "rate": 0.152
+      },
+      {
+        "id": 2124512257,
+        "enabled": true,
+        "recent": 1190,
+        "rate": 0.097
+      },
+      {
+        "id": 2124512258,
+        "enabled": true,
+        "recent": 157,
+        "rate": 0.013
+      },
+      {
+        "id": 2124512262,
+        "enabled": true,
+        "recent": 6,
+        "rate": 0.0
+      },
+      {
+        "id": 2124512263,
+        "enabled": true,
+        "recent": 2,
+        "rate": 0.0
+      },
+      {
+        "id": 2124868304,
+        "enabled": true,
+        "recent": 18,
+        "rate": 0.001
+      },
+      {
+        "id": 2124765812,
+        "enabled": true,
+        "recent": 124,
+        "rate": 0.01
+      },
+      {
+        "id": 2124765810,
+        "enabled": true,
+        "recent": 283,
+        "rate": 0.023
+      },
+      {
+        "id": 2124765813,
+        "enabled": true,
+        "recent": 67,
+        "rate": 0.005
+      },
+      {
+        "id": 2124868305,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787574,
+        "enabled": true,
+        "recent": 39,
+        "rate": 0.003
+      },
+      {
+        "id": 2124868308,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124868306,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 1492762747,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124530026,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124427268,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124427266,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787971,
+        "enabled": true,
+        "recent": 2,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787973,
+        "enabled": true,
+        "recent": 2,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787974,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787975,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787976,
+        "enabled": true,
+        "recent": 5,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787977,
+        "enabled": true,
+        "recent": 6,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787978,
+        "enabled": true,
+        "recent": 2,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787980,
+        "enabled": true,
+        "recent": 5,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787981,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2124787982,
+        "enabled": true,
+        "recent": 4,
+        "rate": 0.0
+      },
+      {
+        "id": 2124669655,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124459237,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124461286,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124461285,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124452187,
+        "enabled": true,
+        "recent": 35,
+        "rate": 0.003
+      },
+      {
+        "id": 2124463567,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2124722097,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2125900000,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2143756795,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 26479437874255,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4104363007575060,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1171338779866648,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:08+00:00",
+    "pass": [
+      {
+        "id": 1240412,
+        "sale": true,
+        "price": 699
+      },
+      {
+        "id": 1239908,
+        "sale": true,
+        "price": 229
+      },
+      {
+        "id": 13487110,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 4349176,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 6884390,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 1237375,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2163287,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 1237807,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1175566,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:08+00:00"
+  }
+}

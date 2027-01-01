@@ -1,0 +1,199 @@
+{
+  "record": {
+    "pair": 45,
+    "group": "High",
+    "title": "[❄️ MARBLES] Ink Game",
+    "ccu": 11190,
+    "genre": "Party & Casual",
+    "subgenre": "",
+    "visits": 3444103163,
+    "favorites": 22636528,
+    "favoritesPer1k": 6.573,
+    "up": 1279170,
+    "down": 336025,
+    "approvalPct": 79.196,
+    "serverCap": 100,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2024-12-31T03:07:28.08Z",
+    "ageDays": 731.2967,
+    "updatedUTC": "2026-12-31T17:51:50.515Z",
+    "updateDays": 0.6825,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 21,
+    "descChars": 439,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 15,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:57+00:00",
+    "passes": 7,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 199,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:58+00:00",
+    "copyingAllowed": false,
+    "creator": "games i think",
+    "universeId": 7008097940,
+    "placeId": 99567941238278,
+    "snapshotUTC": "2027-01-01T10:14:39+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-earning | trending-in-party-and-casual",
+    "gameUrl": "https://www.roblox.com/games/99567941238278",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=7008097940",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=7008097940",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/7008097940/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/7008097940/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 4187806127094668,
+        "enabled": true,
+        "recent": 80714,
+        "rate": 0.221
+      },
+      {
+        "id": 2094300579314700,
+        "enabled": true,
+        "recent": 7477,
+        "rate": 0.02
+      },
+      {
+        "id": 3617138737771070,
+        "enabled": true,
+        "recent": 7547,
+        "rate": 0.021
+      },
+      {
+        "id": 1312014459598846,
+        "enabled": true,
+        "recent": 53563,
+        "rate": 0.146
+      },
+      {
+        "id": 4203426762584758,
+        "enabled": true,
+        "recent": 46698,
+        "rate": 0.128
+      },
+      {
+        "id": 4307483715809527,
+        "enabled": true,
+        "recent": 11881,
+        "rate": 0.032
+      },
+      {
+        "id": 3274773295144305,
+        "enabled": true,
+        "recent": 24067,
+        "rate": 0.066
+      },
+      {
+        "id": 369485252164668,
+        "enabled": true,
+        "recent": 8892,
+        "rate": 0.024
+      },
+      {
+        "id": 2414400751160431,
+        "enabled": true,
+        "recent": 7976,
+        "rate": 0.022
+      },
+      {
+        "id": 1661805062230531,
+        "enabled": true,
+        "recent": 5012,
+        "rate": 0.014
+      },
+      {
+        "id": 3949918959647299,
+        "enabled": true,
+        "recent": 8890,
+        "rate": 0.024
+      },
+      {
+        "id": 3137308320562215,
+        "enabled": true,
+        "recent": 4141,
+        "rate": 0.011
+      },
+      {
+        "id": 715843345697470,
+        "enabled": true,
+        "recent": 1042,
+        "rate": 0.003
+      },
+      {
+        "id": 3668334320788942,
+        "enabled": true,
+        "recent": 449,
+        "rate": 0.001
+      },
+      {
+        "id": 3454381992585779,
+        "enabled": true,
+        "recent": 54751,
+        "rate": 0.15
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:57+00:00",
+    "pass": [
+      {
+        "id": 1409223385,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 1258681677,
+        "sale": true,
+        "price": 649
+      },
+      {
+        "id": 1283770384,
+        "sale": true,
+        "price": 649
+      },
+      {
+        "id": 1401728421,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 1297155277,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 1285465882,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 1403298846,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 1019876418,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:58+00:00"
+  }
+}

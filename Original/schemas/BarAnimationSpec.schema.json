@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BarAnimationSpec",
+  "type": "object",
+  "properties": {
+    "barId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "speakerId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "targetId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "barType": {
+      "enum": [
+        "punchline",
+        "entendre",
+        "scheme",
+        "nameflip",
+        "metaphor",
+        "personal",
+        "rebuttal",
+        "haymaker"
+      ]
+    },
+    "intensityTier": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "parodySafeMode": {
+      "const": true
+    },
+    "durationMs": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/BeatAction"
+      },
+      "minItems": 1
+    },
+    "parodyMappings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ParodyAssetRule"
+      },
+      "minItems": 0
+    },
+    "cameraTrack": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tMs": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fov": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 120
+          },
+          "shakeAmp": {
+            "type": "number",
+            "minimum": 0
+          },
+          "dutchDeg": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "tMs",
+          "fov",
+          "shakeAmp",
+          "dutchDeg"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "audioCues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tMs": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "bus": {
+            "enum": [
+              "BED",
+              "TRANSIENT"
+            ]
+          },
+          "sfxId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "preLapMs": {
+            "anyOf": [
+              {
+                "const": 0
+              },
+              {
+                "type": "integer",
+                "minimum": 80,
+                "maximum": 150
+              }
+            ]
+          }
+        },
+        "required": [
+          "tMs",
+          "bus",
+          "sfxId",
+          "preLapMs"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "barId",
+    "speakerId",
+    "targetId",
+    "text",
+    "barType",
+    "intensityTier",
+    "parodySafeMode",
+    "durationMs",
+    "beats",
+    "parodyMappings",
+    "cameraTrack",
+    "audioCues"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "ParodyAssetRule": {
+      "type": "object",
+      "properties": {
+        "sourceTerm": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parodyName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meshVariantId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "paletteOverride": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "disclaimerTag": {
+          "const": "PARODY_SAFE"
+        }
+      },
+      "required": [
+        "sourceTerm",
+        "parodyName",
+        "meshVariantId",
+        "paletteOverride",
+        "disclaimerTag"
+      ],
+      "additionalProperties": false
+    },
+    "BeatAction": {
+      "type": "object",
+      "properties": {
+        "startMs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "clause": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rigMorphs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "bone": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scale": {
+                "type": "array",
+                "items": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "blendshape": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "bone",
+              "scale"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "vfxPresets": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "reverse": {
+          "type": "boolean"
+        },
+        "impactFrames": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "hitstopMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 200
+        },
+        "cutawayScene": {
+          "enum": [
+            "LIVING_ROOM_TIMELAPSE",
+            "NEWS_BROADCAST",
+            null
+          ]
+        },
+        "cutMs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audioBedOverride": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "startMs",
+        "durationMs",
+        "clause",
+        "rigMorphs",
+        "vfxPresets",
+        "reverse",
+        "impactFrames",
+        "hitstopMs",
+        "cutMs"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

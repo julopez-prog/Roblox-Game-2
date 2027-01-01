@@ -1,0 +1,233 @@
+{
+  "record": {
+    "pair": 11,
+    "group": "Low",
+    "title": "[UPD🦃] BuckSight",
+    "ccu": 613,
+    "genre": "Simulation",
+    "subgenre": "",
+    "visits": 3312335,
+    "favorites": 14028,
+    "favoritesPer1k": 4.235,
+    "up": 4777,
+    "down": 487,
+    "approvalPct": 90.748,
+    "serverCap": 8,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-11-29T08:19:09.748Z",
+    "ageDays": 33.0798,
+    "updatedUTC": "2026-12-31T17:19:07.563Z",
+    "updateDays": 0.7049,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 16,
+    "descChars": 823,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:44+00:00",
+    "passes": 31,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 79,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:44+00:00",
+    "copyingAllowed": false,
+    "creator": "BuckSight Studios",
+    "universeId": 10779736663,
+    "placeId": 82966392757943,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "trending-in-simulation",
+    "gameUrl": "https://www.roblox.com/games/82966392757943",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10779736663",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10779736663",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10779736663/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10779736663/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:44+00:00",
+    "pass": [
+      {
+        "id": 2127320833,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2129240584,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2123634372,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2120860379,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2128689253,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2121820259,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 2129654441,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2129278390,
+        "sale": true,
+        "price": 119
+      },
+      {
+        "id": 2124198959,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2121574337,
+        "sale": true,
+        "price": 179
+      },
+      {
+        "id": 2120333984,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2120734506,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2120728389,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2130608348,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2120794518,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2129712675,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2128258251,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2130638356,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2120404523,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2122282244,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2121454320,
+        "sale": true,
+        "price": 119
+      },
+      {
+        "id": 2129430349,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2135065246,
+        "sale": true,
+        "price": 119
+      },
+      {
+        "id": 2135141277,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2121418387,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2128652388,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2134955901,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2129548633,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2132678917,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2135191220,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2135481562,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 2135854692,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 2135730467,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:44+00:00"
+  }
+}

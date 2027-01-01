@@ -1,0 +1,108 @@
+{
+  "record": {
+    "pair": 20,
+    "group": "Low",
+    "title": "[🎅] Anime Dice",
+    "ccu": 477,
+    "genre": "Simulation",
+    "subgenre": "Incremental Simulator",
+    "visits": 188434404,
+    "favorites": 217106,
+    "favoritesPer1k": 1.152,
+    "up": 794998,
+    "down": 9108,
+    "approvalPct": 98.867,
+    "serverCap": 9,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2026-08-15T03:09:50.168Z",
+    "ageDays": 139.2946,
+    "updatedUTC": "2026-12-21T07:26:20.153Z",
+    "updateDays": 11.1165,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 14,
+    "descChars": 368,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:03+00:00",
+    "passes": 8,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 199,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:04+00:00",
+    "copyingAllowed": false,
+    "creator": "More & More Games",
+    "universeId": 10708913337,
+    "placeId": 113290951185459,
+    "snapshotUTC": "2027-01-01T10:14:04+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-rated",
+    "gameUrl": "https://www.roblox.com/games/113290951185459",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10708913337",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10708913337",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10708913337/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10708913337/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:03+00:00",
+    "pass": [
+      {
+        "id": 1962313153,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 1948976691,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 1947704693,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 1948382667,
+        "sale": true,
+        "price": 349
+      },
+      {
+        "id": 2025590984,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 1948802653,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 1947494705,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2025764992,
+        "sale": true,
+        "price": 329
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:04+00:00"
+  }
+}

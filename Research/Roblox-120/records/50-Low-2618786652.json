@@ -1,0 +1,377 @@
+{
+  "record": {
+    "pair": 50,
+    "group": "Low",
+    "title": "Daybreak",
+    "ccu": 294,
+    "genre": "Survival",
+    "subgenre": "1 vs All",
+    "visits": 54346525,
+    "favorites": 328589,
+    "favoritesPer1k": 6.046,
+    "up": 73378,
+    "down": 11492,
+    "approvalPct": 86.459,
+    "serverCap": 9,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2021-05-27T05:06:03.19Z",
+    "ageDays": 2045.2139,
+    "updatedUTC": "2026-12-31T00:37:48.653Z",
+    "updateDays": 1.4002,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 8,
+    "descChars": 820,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 3,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:09+00:00",
+    "passes": 47,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 150,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:10+00:00",
+    "copyingAllowed": false,
+    "creator": "DaybreakDev",
+    "universeId": 2618786652,
+    "placeId": 6870736769,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-revisited",
+    "gameUrl": "https://www.roblox.com/games/6870736769",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=2618786652",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=2618786652",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/2618786652/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/2618786652/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124831257,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2109628297684228,
+        "enabled": true,
+        "recent": 565,
+        "rate": 0.102
+      },
+      {
+        "id": 500130010268052,
+        "enabled": true,
+        "recent": 77,
+        "rate": 0.014
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:09+00:00",
+    "pass": [
+      {
+        "id": 26031183,
+        "sale": true,
+        "price": 900
+      },
+      {
+        "id": 29200166,
+        "sale": true,
+        "price": 500
+      },
+      {
+        "id": 29556752,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 1836512804,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740065823,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1739900208,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1804863428,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1837466704,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740548325,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1739946153,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740470539,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740602313,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1806198405,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1741020816,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1803885615,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740167746,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740159619,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1692542670,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1804753419,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1801740562,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1766660534,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1691498889,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1688079950,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1804243557,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1801778336,
+        "sale": true,
+        "price": 150
+      },
+      {
+        "id": 1765484408,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1769617018,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740051820,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1691278766,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1801587203,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1739958135,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740055679,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1806084423,
+        "sale": true,
+        "price": 150
+      },
+      {
+        "id": 1835882990,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1804415459,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1769610995,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1768296281,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740418485,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1781087862,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1832917837,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740512394,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1688593612,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1801788334,
+        "sale": true,
+        "price": 500
+      },
+      {
+        "id": 1803747619,
+        "sale": true,
+        "price": 500
+      },
+      {
+        "id": 1740363258,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1740510386,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1688289771,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1812820579,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1812130591,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1811698569,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1692338734,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1688247924,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1690473245,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 253670007,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 253669941,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 104420183,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 104419865,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 104419428,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:10+00:00"
+  }
+}

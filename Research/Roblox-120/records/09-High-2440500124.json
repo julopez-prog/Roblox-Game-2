@@ -1,0 +1,588 @@
+{
+  "record": {
+    "pair": 9,
+    "group": "High",
+    "title": "DOORS 👁️",
+    "ccu": 11810,
+    "genre": "Survival",
+    "subgenre": "Escape",
+    "visits": 8127169015,
+    "favorites": 8499890,
+    "favoritesPer1k": 1.046,
+    "up": 4839053,
+    "down": 359597,
+    "approvalPct": 93.083,
+    "serverCap": 50,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2021-03-14T02:20:27.43Z",
+    "ageDays": 2119.3289,
+    "updatedUTC": "2026-11-27T11:09:01.311Z",
+    "updateDays": 34.9619,
+    "updated7d": 0,
+    "updated30d": 0,
+    "titleChars": 8,
+    "descChars": 392,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 84,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 1,
+    "badgeUTC": "2027-01-01T10:15:38+00:00",
+    "passes": 2,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 299,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:39+00:00",
+    "copyingAllowed": false,
+    "creator": "LSPLASH",
+    "universeId": 2440500124,
+    "placeId": 6516141723,
+    "snapshotUTC": "2027-01-01T10:14:06+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "fun-with-friends | most-popular | trending-in-survival",
+    "gameUrl": "https://www.roblox.com/games/6516141723",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=2440500124",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=2440500124",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/2440500124/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/2440500124/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2127715318,
+        "enabled": true,
+        "recent": 154927,
+        "rate": 0.308
+      },
+      {
+        "id": 2127964863,
+        "enabled": true,
+        "recent": 68913,
+        "rate": 0.137
+      },
+      {
+        "id": 2127965664,
+        "enabled": true,
+        "recent": 62632,
+        "rate": 0.124
+      },
+      {
+        "id": 2127965744,
+        "enabled": true,
+        "recent": 2375,
+        "rate": 0.005
+      },
+      {
+        "id": 2127965819,
+        "enabled": true,
+        "recent": 11316,
+        "rate": 0.022
+      },
+      {
+        "id": 2127965852,
+        "enabled": true,
+        "recent": 103992,
+        "rate": 0.207
+      },
+      {
+        "id": 2127965866,
+        "enabled": true,
+        "recent": 12903,
+        "rate": 0.026
+      },
+      {
+        "id": 2127965910,
+        "enabled": true,
+        "recent": 1415,
+        "rate": 0.003
+      },
+      {
+        "id": 2127965932,
+        "enabled": true,
+        "recent": 80182,
+        "rate": 0.159
+      },
+      {
+        "id": 2127965951,
+        "enabled": true,
+        "recent": 26641,
+        "rate": 0.053
+      },
+      {
+        "id": 2127965976,
+        "enabled": true,
+        "recent": 46667,
+        "rate": 0.093
+      },
+      {
+        "id": 2127966009,
+        "enabled": true,
+        "recent": 14362,
+        "rate": 0.029
+      },
+      {
+        "id": 2127966037,
+        "enabled": true,
+        "recent": 8049,
+        "rate": 0.016
+      },
+      {
+        "id": 2127966055,
+        "enabled": true,
+        "recent": 83512,
+        "rate": 0.166
+      },
+      {
+        "id": 2127966064,
+        "enabled": true,
+        "recent": 55319,
+        "rate": 0.11
+      },
+      {
+        "id": 2127966083,
+        "enabled": true,
+        "recent": 12582,
+        "rate": 0.025
+      },
+      {
+        "id": 2127966117,
+        "enabled": true,
+        "recent": 857,
+        "rate": 0.002
+      },
+      {
+        "id": 2127966150,
+        "enabled": true,
+        "recent": 23425,
+        "rate": 0.047
+      },
+      {
+        "id": 2127966163,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2133599061,
+        "enabled": true,
+        "recent": 42659,
+        "rate": 0.085
+      },
+      {
+        "id": 2133599257,
+        "enabled": true,
+        "recent": 5146,
+        "rate": 0.01
+      },
+      {
+        "id": 2133599454,
+        "enabled": true,
+        "recent": 2832,
+        "rate": 0.006
+      },
+      {
+        "id": 2133599605,
+        "enabled": true,
+        "recent": 1936,
+        "rate": 0.004
+      },
+      {
+        "id": 2133599708,
+        "enabled": true,
+        "recent": 1056,
+        "rate": 0.002
+      },
+      {
+        "id": 2133599910,
+        "enabled": true,
+        "recent": 1403,
+        "rate": 0.003
+      },
+      {
+        "id": 2133600212,
+        "enabled": true,
+        "recent": 1068,
+        "rate": 0.002
+      },
+      {
+        "id": 2133600344,
+        "enabled": true,
+        "recent": 894,
+        "rate": 0.002
+      },
+      {
+        "id": 2133600441,
+        "enabled": true,
+        "recent": 1539,
+        "rate": 0.003
+      },
+      {
+        "id": 2133600538,
+        "enabled": true,
+        "recent": 1413,
+        "rate": 0.003
+      },
+      {
+        "id": 2133600691,
+        "enabled": true,
+        "recent": 63476,
+        "rate": 0.126
+      },
+      {
+        "id": 2133601126,
+        "enabled": true,
+        "recent": 4493,
+        "rate": 0.009
+      },
+      {
+        "id": 2133601267,
+        "enabled": true,
+        "recent": 10047,
+        "rate": 0.02
+      },
+      {
+        "id": 2133601671,
+        "enabled": true,
+        "recent": 4272,
+        "rate": 0.008
+      },
+      {
+        "id": 2133601772,
+        "enabled": true,
+        "recent": 5787,
+        "rate": 0.011
+      },
+      {
+        "id": 2133601870,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2133603021,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2133603122,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      },
+      {
+        "id": 2133603375,
+        "enabled": true,
+        "recent": 3797,
+        "rate": 0.008
+      },
+      {
+        "id": 2151004633,
+        "enabled": true,
+        "recent": 581,
+        "rate": 0.001
+      },
+      {
+        "id": 2151004643,
+        "enabled": true,
+        "recent": 342,
+        "rate": 0.001
+      },
+      {
+        "id": 4490354459349084,
+        "enabled": true,
+        "recent": 1777,
+        "rate": 0.004
+      },
+      {
+        "id": 1414411336451656,
+        "enabled": true,
+        "recent": 1516,
+        "rate": 0.003
+      },
+      {
+        "id": 70842463964644,
+        "enabled": true,
+        "recent": 4893,
+        "rate": 0.01
+      },
+      {
+        "id": 1296279037717778,
+        "enabled": true,
+        "recent": 1963,
+        "rate": 0.004
+      },
+      {
+        "id": 779526452946763,
+        "enabled": true,
+        "recent": 2477,
+        "rate": 0.005
+      },
+      {
+        "id": 1233383417912691,
+        "enabled": true,
+        "recent": 7317,
+        "rate": 0.015
+      },
+      {
+        "id": 1653840661375503,
+        "enabled": true,
+        "recent": 1905,
+        "rate": 0.004
+      },
+      {
+        "id": 2301707323598858,
+        "enabled": true,
+        "recent": 7685,
+        "rate": 0.015
+      },
+      {
+        "id": 2817127966247970,
+        "enabled": true,
+        "recent": 2001,
+        "rate": 0.004
+      },
+      {
+        "id": 789272246312597,
+        "enabled": true,
+        "recent": 1353,
+        "rate": 0.003
+      },
+      {
+        "id": 2791673925795977,
+        "enabled": true,
+        "recent": 1158,
+        "rate": 0.002
+      },
+      {
+        "id": 1901113756549798,
+        "enabled": true,
+        "recent": 1353,
+        "rate": 0.003
+      },
+      {
+        "id": 2256123875769776,
+        "enabled": true,
+        "recent": 500,
+        "rate": 0.001
+      },
+      {
+        "id": 1316767412265996,
+        "enabled": true,
+        "recent": 414,
+        "rate": 0.001
+      },
+      {
+        "id": 544848033735346,
+        "enabled": true,
+        "recent": 131,
+        "rate": 0.0
+      },
+      {
+        "id": 3613633701310583,
+        "enabled": true,
+        "recent": 218,
+        "rate": 0.0
+      },
+      {
+        "id": 2917258128600674,
+        "enabled": true,
+        "recent": 2140,
+        "rate": 0.004
+      },
+      {
+        "id": 2753079656503998,
+        "enabled": true,
+        "recent": 88,
+        "rate": 0.0
+      },
+      {
+        "id": 3564553785088385,
+        "enabled": true,
+        "recent": 113,
+        "rate": 0.0
+      },
+      {
+        "id": 2810652516854730,
+        "enabled": true,
+        "recent": 74,
+        "rate": 0.0
+      },
+      {
+        "id": 4169257199436991,
+        "enabled": true,
+        "recent": 175,
+        "rate": 0.0
+      },
+      {
+        "id": 1389171401301189,
+        "enabled": true,
+        "recent": 157,
+        "rate": 0.0
+      },
+      {
+        "id": 2474397632616922,
+        "enabled": true,
+        "recent": 184,
+        "rate": 0.0
+      },
+      {
+        "id": 308664585505076,
+        "enabled": true,
+        "recent": 339,
+        "rate": 0.001
+      },
+      {
+        "id": 2834228082428209,
+        "enabled": true,
+        "recent": 405,
+        "rate": 0.001
+      },
+      {
+        "id": 2100206745698733,
+        "enabled": true,
+        "recent": 157,
+        "rate": 0.0
+      },
+      {
+        "id": 970904917647070,
+        "enabled": true,
+        "recent": 440,
+        "rate": 0.001
+      },
+      {
+        "id": 3046781795217624,
+        "enabled": true,
+        "recent": 273,
+        "rate": 0.001
+      },
+      {
+        "id": 2785202765244841,
+        "enabled": true,
+        "recent": 962,
+        "rate": 0.002
+      },
+      {
+        "id": 1852452263373089,
+        "enabled": true,
+        "recent": 277,
+        "rate": 0.001
+      },
+      {
+        "id": 820874253830339,
+        "enabled": true,
+        "recent": 217,
+        "rate": 0.0
+      },
+      {
+        "id": 3898604792955769,
+        "enabled": true,
+        "recent": 525,
+        "rate": 0.001
+      },
+      {
+        "id": 96598251144845,
+        "enabled": true,
+        "recent": 1178,
+        "rate": 0.002
+      },
+      {
+        "id": 504590930650992,
+        "enabled": true,
+        "recent": 1929,
+        "rate": 0.004
+      },
+      {
+        "id": 3994503755162324,
+        "enabled": true,
+        "recent": 1523,
+        "rate": 0.003
+      },
+      {
+        "id": 3997925777959907,
+        "enabled": true,
+        "recent": 55661,
+        "rate": 0.111
+      },
+      {
+        "id": 1596799052460247,
+        "enabled": true,
+        "recent": 1770,
+        "rate": 0.004
+      },
+      {
+        "id": 545021187316849,
+        "enabled": true,
+        "recent": 7506,
+        "rate": 0.015
+      },
+      {
+        "id": 4383194222748587,
+        "enabled": true,
+        "recent": 613,
+        "rate": 0.001
+      },
+      {
+        "id": 702005650312417,
+        "enabled": true,
+        "recent": 1365,
+        "rate": 0.003
+      },
+      {
+        "id": 2542480544292225,
+        "enabled": true,
+        "recent": 3795,
+        "rate": 0.008
+      },
+      {
+        "id": 2639935491453645,
+        "enabled": true,
+        "recent": 860,
+        "rate": 0.002
+      },
+      {
+        "id": 3037366308820165,
+        "enabled": true,
+        "recent": 658,
+        "rate": 0.001
+      },
+      {
+        "id": 1381568812418413,
+        "enabled": true,
+        "recent": 455,
+        "rate": 0.001
+      }
+    ],
+    "moreBadge": true,
+    "badgeTime": "2027-01-01T10:15:38+00:00",
+    "pass": [
+      {
+        "id": 972013377,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 1640556449,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2046063062,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:39+00:00"
+  }
+}

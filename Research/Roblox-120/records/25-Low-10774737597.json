@@ -1,0 +1,83 @@
+{
+  "record": {
+    "pair": 25,
+    "group": "Low",
+    "title": "Abaddon",
+    "ccu": 365,
+    "genre": "RPG",
+    "subgenre": "Action RPG",
+    "visits": 519337,
+    "favorites": 8829,
+    "favoritesPer1k": 17.001,
+    "up": 3609,
+    "down": 2308,
+    "approvalPct": 60.994,
+    "serverCap": 1,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-11-05T00:27:23.731Z",
+    "ageDays": 57.4074,
+    "updatedUTC": "2026-12-31T18:28:36.598Z",
+    "updateDays": 0.6566,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 7,
+    "descChars": 896,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 0,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:14+00:00",
+    "passes": 2,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:15+00:00",
+    "copyingAllowed": false,
+    "creator": "When Vows Wither",
+    "universeId": 10774737597,
+    "placeId": 77310156974006,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-earning | trending-in-rpg",
+    "gameUrl": "https://www.roblox.com/games/77310156974006",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10774737597",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10774737597",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10774737597/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10774737597/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:14+00:00",
+    "pass": [
+      {
+        "id": 2099556639,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2099112694,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2102315790,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:15+00:00"
+  }
+}

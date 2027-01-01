@@ -1,0 +1,129 @@
+{
+  "record": {
+    "pair": 44,
+    "group": "Low",
+    "title": "[W6] Steal a Superpower!",
+    "ccu": 445,
+    "genre": "Simulation",
+    "subgenre": "Incremental Simulator",
+    "visits": 22566985,
+    "favorites": 621170,
+    "favoritesPer1k": 27.526,
+    "up": 604154,
+    "down": 6161,
+    "approvalPct": 98.991,
+    "serverCap": 6,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2026-10-10T18:10:33.438Z",
+    "ageDays": 82.6692,
+    "updatedUTC": "2027-01-01T08:34:50.366Z",
+    "updateDays": 0.069,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 24,
+    "descChars": 989,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 5,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:56+00:00",
+    "passes": 5,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 49,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:57+00:00",
+    "copyingAllowed": false,
+    "creator": "11 R$ Productions",
+    "universeId": 10770228857,
+    "placeId": 74183246285569,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-rated",
+    "gameUrl": "https://www.roblox.com/games/74183246285569",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10770228857",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10770228857",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10770228857/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10770228857/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 4031428569009460,
+        "enabled": true,
+        "recent": 4395,
+        "rate": 0.493
+      },
+      {
+        "id": 1082698926876569,
+        "enabled": true,
+        "recent": 722,
+        "rate": 0.081
+      },
+      {
+        "id": 2774263710585359,
+        "enabled": true,
+        "recent": 625,
+        "rate": 0.07
+      },
+      {
+        "id": 1556290643934307,
+        "enabled": true,
+        "recent": 505,
+        "rate": 0.057
+      },
+      {
+        "id": 1636919736767813,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:56+00:00",
+    "pass": [
+      {
+        "id": 2040740682,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2061406710,
+        "sale": true,
+        "price": 189
+      },
+      {
+        "id": 2053697629,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2037591600,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 2042786250,
+        "sale": true,
+        "price": 649
+      },
+      {
+        "id": 2040130600,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:57+00:00"
+  }
+}

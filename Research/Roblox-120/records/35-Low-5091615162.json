@@ -1,0 +1,133 @@
+{
+  "record": {
+    "pair": 35,
+    "group": "Low",
+    "title": "Backpack Adventure: Find the Animals 🐻",
+    "ccu": 2,
+    "genre": "Adventure",
+    "subgenre": "Scavenger Hunt",
+    "visits": 3027595,
+    "favorites": 23702,
+    "favoritesPer1k": 7.829,
+    "up": 7200,
+    "down": 501,
+    "approvalPct": 93.494,
+    "serverCap": 15,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2023-09-14T13:20:04.503Z",
+    "ageDays": 1204.8709,
+    "updatedUTC": "2026-12-10T09:47:41.381Z",
+    "updateDays": 22.0184,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 38,
+    "descChars": 582,
+    "brackets": 0,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 1,
+    "badges": 9,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:36+00:00",
+    "passes": 2,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 85,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:37+00:00",
+    "copyingAllowed": false,
+    "creator": "Goode Goode Studios",
+    "universeId": 5091615162,
+    "placeId": 14773138733,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "learning-and-explore",
+    "gameUrl": "https://www.roblox.com/games/14773138733",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=5091615162",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=5091615162",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/5091615162/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/5091615162/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1239288340527363,
+        "enabled": true,
+        "recent": 78,
+        "rate": 1.0
+      },
+      {
+        "id": 3864259198144544,
+        "enabled": true,
+        "recent": 54,
+        "rate": 0.766
+      },
+      {
+        "id": 1347754164002045,
+        "enabled": true,
+        "recent": 38,
+        "rate": 0.539
+      },
+      {
+        "id": 2452194598689830,
+        "enabled": true,
+        "recent": 25,
+        "rate": 0.356
+      },
+      {
+        "id": 3757921633541371,
+        "enabled": true,
+        "recent": 14,
+        "rate": 0.199
+      },
+      {
+        "id": 41735632980962,
+        "enabled": true,
+        "recent": 8,
+        "rate": 0.114
+      },
+      {
+        "id": 947506061595974,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3655222709814957,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 280272539931091,
+        "enabled": true,
+        "recent": 62,
+        "rate": 0.879
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:36+00:00",
+    "pass": [
+      {
+        "id": 1882648961,
+        "sale": true,
+        "price": 95
+      },
+      {
+        "id": 941840542,
+        "sale": true,
+        "price": 85
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:37+00:00"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "record": {
+    "pair": 14,
+    "group": "High",
+    "title": "Drag a Zombie Home",
+    "ccu": 37273,
+    "genre": "Simulation",
+    "subgenre": "Tycoon",
+    "visits": 5393123,
+    "favorites": 30469,
+    "favoritesPer1k": 5.65,
+    "up": 7437,
+    "down": 1151,
+    "approvalPct": 86.598,
+    "serverCap": 12,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-12-05T21:52:04.662Z",
+    "ageDays": 26.5153,
+    "updatedUTC": "2027-01-01T01:05:00.731Z",
+    "updateDays": 0.3813,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 18,
+    "descChars": 487,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:49+00:00",
+    "passes": 7,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 49,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:50+00:00",
+    "copyingAllowed": false,
+    "creator": "Press Cult",
+    "universeId": 10781594103,
+    "placeId": 110301899020581,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-trending | up-and-coming | top-playing-now | trending-in-simulation",
+    "gameUrl": "https://www.roblox.com/games/110301899020581",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10781594103",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10781594103",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10781594103/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:49+00:00",
+    "pass": [
+      {
+        "id": 2130411789,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2132904691,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2130105658,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2123867423,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2127944300,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2123679792,
+        "sale": true,
+        "price": 49
+      },
+      {
+        "id": 2134074953,
+        "sale": true,
+        "price": 149
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:50+00:00"
+  }
+}

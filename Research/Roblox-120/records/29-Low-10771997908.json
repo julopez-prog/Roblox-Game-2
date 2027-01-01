@@ -1,0 +1,221 @@
+{
+  "record": {
+    "pair": 29,
+    "group": "Low",
+    "title": "+1 Spider Arm🕷️",
+    "ccu": 484,
+    "genre": "Simulation",
+    "subgenre": "Incremental Simulator",
+    "visits": 67162124,
+    "favorites": 313051,
+    "favoritesPer1k": 4.661,
+    "up": 430925,
+    "down": 10752,
+    "approvalPct": 97.566,
+    "serverCap": 12,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2026-10-19T23:38:23.762Z",
+    "ageDays": 73.4418,
+    "updatedUTC": "2026-12-21T03:30:53.132Z",
+    "updateDays": 11.2804,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 15,
+    "descChars": 721,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 7,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:23+00:00",
+    "passes": 21,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 29,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:24+00:00",
+    "copyingAllowed": false,
+    "creator": "This Time For Sure",
+    "universeId": 10771997908,
+    "placeId": 117734411290994,
+    "snapshotUTC": "2027-01-01T10:14:39+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-rated",
+    "gameUrl": "https://www.roblox.com/games/117734411290994",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10771997908",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10771997908",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10771997908/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10771997908/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2722226265425131,
+        "enabled": true,
+        "recent": 39020,
+        "rate": 1.0
+      },
+      {
+        "id": 3018271139429522,
+        "enabled": true,
+        "recent": 28,
+        "rate": 0.001
+      },
+      {
+        "id": 4200111696202728,
+        "enabled": true,
+        "recent": 3,
+        "rate": 0.0
+      },
+      {
+        "id": 4090800586477657,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4049624945937255,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1644527088838965,
+        "enabled": true,
+        "recent": 194,
+        "rate": 0.009
+      },
+      {
+        "id": 3786074156049500,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:23+00:00",
+    "pass": [
+      {
+        "id": 2040688492,
+        "sale": true,
+        "price": 1199
+      },
+      {
+        "id": 2057285017,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 2066894896,
+        "sale": true,
+        "price": 2299
+      },
+      {
+        "id": 2045804886,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2036357127,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 2038217094,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2042132422,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2037797120,
+        "sale": true,
+        "price": 59
+      },
+      {
+        "id": 2036315240,
+        "sale": true,
+        "price": 29
+      },
+      {
+        "id": 2040232689,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2040670499,
+        "sale": true,
+        "price": 799
+      },
+      {
+        "id": 2121242215,
+        "sale": true,
+        "price": 69
+      },
+      {
+        "id": 2040742492,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 2088206419,
+        "sale": true,
+        "price": 349
+      },
+      {
+        "id": 2042768316,
+        "sale": true,
+        "price": 349
+      },
+      {
+        "id": 2088842432,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2036837016,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2040754569,
+        "sale": true,
+        "price": 449
+      },
+      {
+        "id": 2097151315,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2092381515,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2121271902,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2041856428,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:24+00:00"
+  }
+}

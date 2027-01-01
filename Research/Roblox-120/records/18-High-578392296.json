@@ -1,0 +1,168 @@
+{
+  "record": {
+    "pair": 18,
+    "group": "High",
+    "title": "ABA",
+    "ccu": 11757,
+    "genre": "Action",
+    "subgenre": "Battlegrounds & Fighting",
+    "visits": 1431829043,
+    "favorites": 1011586,
+    "favoritesPer1k": 0.706,
+    "up": 531363,
+    "down": 128498,
+    "approvalPct": 80.527,
+    "serverCap": 16,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2018-02-25T17:09:21.81Z",
+    "ageDays": 3231.7116,
+    "updatedUTC": "2027-01-01T03:31:06.162Z",
+    "updateDays": 0.2799,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 3,
+    "descChars": 418,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:58+00:00",
+    "passes": 19,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 100,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:58+00:00",
+    "copyingAllowed": false,
+    "creator": "Dogs Studios: South",
+    "universeId": 578392296,
+    "placeId": 1458767429,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-revisited | top-earning | most-popular | trending-in-action",
+    "gameUrl": "https://www.roblox.com/games/1458767429",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=578392296",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=578392296",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/578392296/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/578392296/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:58+00:00",
+    "pass": [
+      {
+        "id": 2134775764,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 1875650265,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 5320058,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 2039888502,
+        "sale": true,
+        "price": 500
+      },
+      {
+        "id": 5320039,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 1648561730,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 12529308,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 6530549,
+        "sale": true,
+        "price": 600
+      },
+      {
+        "id": 5320059,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 5320048,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 6791426,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 783101832,
+        "sale": true,
+        "price": 500
+      },
+      {
+        "id": 1054681756,
+        "sale": true,
+        "price": 600
+      },
+      {
+        "id": 1206806137,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 6622609,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 6791416,
+        "sale": true,
+        "price": 750
+      },
+      {
+        "id": 6682967,
+        "sale": true,
+        "price": 100
+      },
+      {
+        "id": 676457784,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 1876472260,
+        "sale": true,
+        "price": 5000000
+      },
+      {
+        "id": 6791422,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:58+00:00"
+  }
+}

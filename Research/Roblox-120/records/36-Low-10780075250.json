@@ -1,0 +1,177 @@
+{
+  "record": {
+    "pair": 36,
+    "group": "Low",
+    "title": "First Person Chess",
+    "ccu": 214,
+    "genre": "Strategy",
+    "subgenre": "Board & Card Games",
+    "visits": 2505384,
+    "favorites": 30142,
+    "favoritesPer1k": 12.031,
+    "up": 1870,
+    "down": 3067,
+    "approvalPct": 37.877,
+    "serverCap": 24,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-11-30T19:36:15.056Z",
+    "ageDays": 31.6097,
+    "updatedUTC": "2027-01-01T05:18:24.143Z",
+    "updateDays": 0.2054,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 18,
+    "descChars": 339,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 13,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:38+00:00",
+    "passes": 6,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:39+00:00",
+    "copyingAllowed": false,
+    "creator": "Party! Games",
+    "universeId": 10780075250,
+    "placeId": 78549770852415,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "trending-in-strategy",
+    "gameUrl": "https://www.roblox.com/games/78549770852415",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10780075250",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10780075250",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10780075250/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10780075250/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 316647126378038,
+        "enabled": true,
+        "recent": 40640,
+        "rate": 1.0
+      },
+      {
+        "id": 4401663661674715,
+        "enabled": true,
+        "recent": 36421,
+        "rate": 1.0
+      },
+      {
+        "id": 4400963340622838,
+        "enabled": true,
+        "recent": 26997,
+        "rate": 1.0
+      },
+      {
+        "id": 623451313876886,
+        "enabled": true,
+        "recent": 66,
+        "rate": 0.003
+      },
+      {
+        "id": 2923364084310998,
+        "enabled": true,
+        "recent": 17,
+        "rate": 0.001
+      },
+      {
+        "id": 619099060229525,
+        "enabled": true,
+        "recent": 10,
+        "rate": 0.0
+      },
+      {
+        "id": 1695328679157067,
+        "enabled": true,
+        "recent": 8,
+        "rate": 0.0
+      },
+      {
+        "id": 4349449396826082,
+        "enabled": true,
+        "recent": 23,
+        "rate": 0.001
+      },
+      {
+        "id": 58741213503684,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1737979034198696,
+        "enabled": true,
+        "recent": 13,
+        "rate": 0.0
+      },
+      {
+        "id": 2877797334593069,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2802626440137457,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 973481196656724,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:38+00:00",
+    "pass": [
+      {
+        "id": 2109562263,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2124060397,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2104319834,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2109659122,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2105393848,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2107283856,
+        "sale": true,
+        "price": 149
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:39+00:00"
+  }
+}

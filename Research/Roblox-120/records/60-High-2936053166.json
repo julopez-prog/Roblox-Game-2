@@ -1,0 +1,215 @@
+{
+  "record": {
+    "pair": 60,
+    "group": "High",
+    "title": "[🎅] Squid Game X",
+    "ccu": 17107,
+    "genre": "Party & Casual",
+    "subgenre": "Minigame",
+    "visits": 2503958361,
+    "favorites": 2110896,
+    "favoritesPer1k": 0.843,
+    "up": 1681707,
+    "down": 113968,
+    "approvalPct": 93.653,
+    "serverCap": 80,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2021-09-24T23:38:34.723Z",
+    "ageDays": 1924.4413,
+    "updatedUTC": "2026-12-24T17:59:41.167Z",
+    "updateDays": 7.6766,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 16,
+    "descChars": 932,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 16,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:30+00:00",
+    "passes": 10,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 75,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:31+00:00",
+    "copyingAllowed": false,
+    "creator": "redifi",
+    "universeId": 2936053166,
+    "placeId": 7554888362,
+    "snapshotUTC": "2027-01-01T10:14:03+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "trending-in-party-and-casual",
+    "gameUrl": "https://www.roblox.com/games/7554888362",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=2936053166",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=2936053166",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/2936053166/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/2936053166/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2124837285,
+        "enabled": true,
+        "recent": 460651,
+        "rate": 0.552
+      },
+      {
+        "id": 2124837287,
+        "enabled": true,
+        "recent": 381405,
+        "rate": 0.457
+      },
+      {
+        "id": 2124837288,
+        "enabled": true,
+        "recent": 127433,
+        "rate": 0.153
+      },
+      {
+        "id": 2124837289,
+        "enabled": true,
+        "recent": 64772,
+        "rate": 0.078
+      },
+      {
+        "id": 2124837290,
+        "enabled": true,
+        "recent": 24821,
+        "rate": 0.03
+      },
+      {
+        "id": 2124837291,
+        "enabled": true,
+        "recent": 10987,
+        "rate": 0.013
+      },
+      {
+        "id": 2124837292,
+        "enabled": true,
+        "recent": 4466,
+        "rate": 0.005
+      },
+      {
+        "id": 2124837293,
+        "enabled": true,
+        "recent": 1016,
+        "rate": 0.001
+      },
+      {
+        "id": 2124837294,
+        "enabled": true,
+        "recent": 257,
+        "rate": 0.0
+      },
+      {
+        "id": 2124837295,
+        "enabled": true,
+        "recent": 44,
+        "rate": 0.0
+      },
+      {
+        "id": 2124837296,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3243705188966685,
+        "enabled": true,
+        "recent": 11162,
+        "rate": 0.013
+      },
+      {
+        "id": 1707277447211888,
+        "enabled": true,
+        "recent": 5385,
+        "rate": 0.006
+      },
+      {
+        "id": 33282962398768,
+        "enabled": true,
+        "recent": 5174,
+        "rate": 0.006
+      },
+      {
+        "id": 1730316676355123,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2965015333997646,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:30+00:00",
+    "pass": [
+      {
+        "id": 1033574882,
+        "sale": true,
+        "price": 1875
+      },
+      {
+        "id": 23552917,
+        "sale": true,
+        "price": 649
+      },
+      {
+        "id": 23758891,
+        "sale": true,
+        "price": 1499
+      },
+      {
+        "id": 23049014,
+        "sale": true,
+        "price": 349
+      },
+      {
+        "id": 24427761,
+        "sale": true,
+        "price": 749
+      },
+      {
+        "id": 23118788,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 23118764,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 24427796,
+        "sale": true,
+        "price": 349
+      },
+      {
+        "id": 1548960969,
+        "sale": true,
+        "price": 1799
+      },
+      {
+        "id": 23974953,
+        "sale": true,
+        "price": 75
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:31+00:00"
+  }
+}

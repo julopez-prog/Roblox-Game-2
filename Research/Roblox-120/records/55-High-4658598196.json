@@ -1,0 +1,213 @@
+{
+  "record": {
+    "pair": 55,
+    "group": "High",
+    "title": "❄️ Attack on Titan Revolution ❄️",
+    "ccu": 20809,
+    "genre": "RPG",
+    "subgenre": "Action RPG",
+    "visits": 1336838173,
+    "favorites": 1665690,
+    "favoritesPer1k": 1.246,
+    "up": 1522304,
+    "down": 65845,
+    "approvalPct": 95.854,
+    "serverCap": 30,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2023-05-07T20:08:19.05Z",
+    "ageDays": 1334.5873,
+    "updatedUTC": "2026-12-31T22:57:19.497Z",
+    "updateDays": 0.47,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 32,
+    "descChars": 565,
+    "brackets": 0,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 14,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:19+00:00",
+    "passes": 12,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 79,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:19+00:00",
+    "copyingAllowed": false,
+    "creator": "AoTR [PI]",
+    "universeId": 4658598196,
+    "placeId": 13379208636,
+    "snapshotUTC": "2027-01-01T10:14:04+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "top-playing-now | top-earning | trending-in-rpg",
+    "gameUrl": "https://www.roblox.com/games/13379208636",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=4658598196",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=4658598196",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/4658598196/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/4658598196/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 650963533697043,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 2267240436731981,
+        "enabled": true,
+        "recent": 21,
+        "rate": 0.0
+      },
+      {
+        "id": 3338270307234484,
+        "enabled": true,
+        "recent": 930,
+        "rate": 0.002
+      },
+      {
+        "id": 1274797385767503,
+        "enabled": true,
+        "recent": 3618,
+        "rate": 0.007
+      },
+      {
+        "id": 542247192524663,
+        "enabled": true,
+        "recent": 3048,
+        "rate": 0.006
+      },
+      {
+        "id": 68263529528862,
+        "enabled": true,
+        "recent": 3758,
+        "rate": 0.007
+      },
+      {
+        "id": 1373876467773935,
+        "enabled": true,
+        "recent": 1213,
+        "rate": 0.002
+      },
+      {
+        "id": 2900806640307436,
+        "enabled": true,
+        "recent": 605,
+        "rate": 0.001
+      },
+      {
+        "id": 2216598544547986,
+        "enabled": true,
+        "recent": 1284,
+        "rate": 0.002
+      },
+      {
+        "id": 1378722552993108,
+        "enabled": true,
+        "recent": 4563,
+        "rate": 0.009
+      },
+      {
+        "id": 1394803082075037,
+        "enabled": true,
+        "recent": 514,
+        "rate": 0.001
+      },
+      {
+        "id": 4339301948455635,
+        "enabled": true,
+        "recent": 361,
+        "rate": 0.001
+      },
+      {
+        "id": 4207072642629264,
+        "enabled": true,
+        "recent": 2492,
+        "rate": 0.005
+      },
+      {
+        "id": 1101379536099383,
+        "enabled": true,
+        "recent": 138,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:19+00:00",
+    "pass": [
+      {
+        "id": 1900093130,
+        "sale": true,
+        "price": 4149
+      },
+      {
+        "id": 268079135,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 268078688,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 1786347861,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 268079397,
+        "sale": true,
+        "price": 1649
+      },
+      {
+        "id": 841188828,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 1019110431,
+        "sale": true,
+        "price": 449
+      },
+      {
+        "id": 268078994,
+        "sale": true,
+        "price": 699
+      },
+      {
+        "id": 268079222,
+        "sale": true,
+        "price": 499
+      },
+      {
+        "id": 268078317,
+        "sale": true,
+        "price": 79
+      },
+      {
+        "id": 766879271,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 1018742141,
+        "sale": true,
+        "price": 79
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:19+00:00"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "record": {
+    "pair": 17,
+    "group": "High",
+    "title": "[⛄] Grow a Garden 🌶️",
+    "ccu": 66762,
+    "genre": "Simulation",
+    "subgenre": "Tycoon",
+    "visits": 36094587559,
+    "favorites": 11538667,
+    "favoritesPer1k": 0.32,
+    "up": 9460170,
+    "down": 1058378,
+    "approvalPct": 89.938,
+    "serverCap": 4,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2025-03-25T22:32:09.437Z",
+    "ageDays": 646.4875,
+    "updatedUTC": "2026-12-31T20:38:32.315Z",
+    "updateDays": 0.5664,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 20,
+    "descChars": 477,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 23,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:56+00:00",
+    "passes": 0,
+    "hasPasses": 0,
+    "tenPasses": 0,
+    "minPrice": null,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:56+00:00",
+    "copyingAllowed": false,
+    "creator": "The Garden Game",
+    "universeId": 7436755782,
+    "placeId": 126884695634066,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-playing-now | trending-in-simulation",
+    "gameUrl": "https://www.roblox.com/games/126884695634066",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=7436755782",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=7436755782",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/7436755782/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/7436755782/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 3181581226889239,
+        "enabled": true,
+        "recent": 197546,
+        "rate": 0.396
+      },
+      {
+        "id": 2432009301742310,
+        "enabled": true,
+        "recent": 197873,
+        "rate": 0.397
+      },
+      {
+        "id": 3495711621999816,
+        "enabled": true,
+        "recent": 198043,
+        "rate": 0.397
+      },
+      {
+        "id": 3310355054544865,
+        "enabled": true,
+        "recent": 198143,
+        "rate": 0.397
+      },
+      {
+        "id": 3195330021311033,
+        "enabled": true,
+        "recent": 198218,
+        "rate": 0.398
+      },
+      {
+        "id": 34852060037844,
+        "enabled": true,
+        "recent": 198298,
+        "rate": 0.398
+      },
+      {
+        "id": 3602894446235962,
+        "enabled": true,
+        "recent": 6390,
+        "rate": 0.013
+      },
+      {
+        "id": 4330691652818014,
+        "enabled": true,
+        "recent": 9016,
+        "rate": 0.018
+      },
+      {
+        "id": 2213702621912050,
+        "enabled": true,
+        "recent": 5742,
+        "rate": 0.012
+      },
+      {
+        "id": 397821235877805,
+        "enabled": true,
+        "recent": 5428,
+        "rate": 0.011
+      },
+      {
+        "id": 3966694991137927,
+        "enabled": true,
+        "recent": 114575,
+        "rate": 0.23
+      },
+      {
+        "id": 674039989298417,
+        "enabled": true,
+        "recent": 71770,
+        "rate": 0.144
+      },
+      {
+        "id": 3833249137800902,
+        "enabled": true,
+        "recent": 5797,
+        "rate": 0.012
+      },
+      {
+        "id": 3046817076424642,
+        "enabled": true,
+        "recent": 1669,
+        "rate": 0.003
+      },
+      {
+        "id": 1013473936180275,
+        "enabled": true,
+        "recent": 15816,
+        "rate": 0.032
+      },
+      {
+        "id": 4429839651101981,
+        "enabled": true,
+        "recent": 576,
+        "rate": 0.001
+      },
+      {
+        "id": 393879997365151,
+        "enabled": true,
+        "recent": 14248,
+        "rate": 0.029
+      },
+      {
+        "id": 2585648043281722,
+        "enabled": true,
+        "recent": 275,
+        "rate": 0.001
+      },
+      {
+        "id": 1089770809267851,
+        "enabled": true,
+        "recent": 2,
+        "rate": 0.0
+      },
+      {
+        "id": 157951702469162,
+        "enabled": true,
+        "recent": 282,
+        "rate": 0.001
+      },
+      {
+        "id": 2526153383283460,
+        "enabled": true,
+        "recent": 7279,
+        "rate": 0.015
+      },
+      {
+        "id": 4493388333080928,
+        "enabled": true,
+        "recent": 19263,
+        "rate": 0.039
+      },
+      {
+        "id": 2409676505889604,
+        "enabled": true,
+        "recent": 20739,
+        "rate": 0.042
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:56+00:00",
+    "pass": [
+      {
+        "id": 1239020110,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:56+00:00"
+  }
+}

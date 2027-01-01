@@ -1,0 +1,125 @@
+{
+  "record": {
+    "pair": 31,
+    "group": "High",
+    "title": "Build a Bakery 🥐",
+    "ccu": 25599,
+    "genre": "Simulation",
+    "subgenre": "Tycoon",
+    "visits": 77182781,
+    "favorites": 2219612,
+    "favoritesPer1k": 28.758,
+    "up": 101802,
+    "down": 2083,
+    "approvalPct": 97.995,
+    "serverCap": 6,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2025-12-30T20:13:47.783Z",
+    "ageDays": 366.5836,
+    "updatedUTC": "2026-12-31T17:51:00.481Z",
+    "updateDays": 0.6827,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 16,
+    "descChars": 544,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 6,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:26+00:00",
+    "passes": 4,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:27+00:00",
+    "copyingAllowed": false,
+    "creator": "Baking Community",
+    "universeId": 9469309118,
+    "placeId": 113450637321433,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-playing-now | most-popular | trending-in-simulation",
+    "gameUrl": "https://www.roblox.com/games/113450637321433",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=9469309118",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=9469309118",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/9469309118/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/9469309118/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1430364376090408,
+        "enabled": true,
+        "recent": 109718,
+        "rate": 0.241
+      },
+      {
+        "id": 2626812992874871,
+        "enabled": true,
+        "recent": 81837,
+        "rate": 0.18
+      },
+      {
+        "id": 1089679122088261,
+        "enabled": true,
+        "recent": 54377,
+        "rate": 0.119
+      },
+      {
+        "id": 4051205417778776,
+        "enabled": true,
+        "recent": 38947,
+        "rate": 0.085
+      },
+      {
+        "id": 1061181160269101,
+        "enabled": true,
+        "recent": 157476,
+        "rate": 0.345
+      },
+      {
+        "id": 1553525921230096,
+        "enabled": true,
+        "recent": 59208,
+        "rate": 0.13
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:26+00:00",
+    "pass": [
+      {
+        "id": 2070295439,
+        "sale": true,
+        "price": 466
+      },
+      {
+        "id": 2066528032,
+        "sale": true,
+        "price": 179
+      },
+      {
+        "id": 2094356814,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2092328879,
+        "sale": true,
+        "price": 129
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:27+00:00"
+  }
+}

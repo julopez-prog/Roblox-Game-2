@@ -1,0 +1,180 @@
+{
+  "record": {
+    "pair": 57,
+    "group": "Low",
+    "title": "[UPD🔔] Westbrook Medical Center",
+    "ccu": 599,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "Life",
+    "visits": 2171312,
+    "favorites": 50299,
+    "favoritesPer1k": 23.165,
+    "up": 8716,
+    "down": 451,
+    "approvalPct": 95.08,
+    "serverCap": 28,
+    "groupOwned": 0,
+    "verified": 0,
+    "createdUTC": "2026-11-04T01:32:07.49Z",
+    "ageDays": 58.3625,
+    "updatedUTC": "2026-12-31T07:37:12.769Z",
+    "updateDays": 1.1089,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 31,
+    "descChars": 974,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 0,
+    "socialText": 1,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 1,
+    "badges": 11,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:25+00:00",
+    "passes": 8,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 75,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:25+00:00",
+    "copyingAllowed": false,
+    "creator": "Chronic_vn",
+    "universeId": 10774595839,
+    "placeId": 121212351354767,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "trending-in-roleplay-and-avatar-sim",
+    "gameUrl": "https://www.roblox.com/games/121212351354767",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10774595839",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10774595839",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10774595839/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10774595839/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 3759151541589868,
+        "enabled": true,
+        "recent": 29273,
+        "rate": 1.0
+      },
+      {
+        "id": 957172236611382,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4313892425143989,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 116257564620875,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1622921702244686,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 497101146236409,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1593731912653267,
+        "enabled": true,
+        "recent": 1755,
+        "rate": 0.099
+      },
+      {
+        "id": 2632069027352305,
+        "enabled": true,
+        "recent": 43,
+        "rate": 0.002
+      },
+      {
+        "id": 1013428683650399,
+        "enabled": true,
+        "recent": 609,
+        "rate": 0.034
+      },
+      {
+        "id": 668304258634117,
+        "enabled": true,
+        "recent": 402,
+        "rate": 0.023
+      },
+      {
+        "id": 2221736775917179,
+        "enabled": true,
+        "recent": 745,
+        "rate": 0.042
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:25+00:00",
+    "pass": [
+      {
+        "id": 2075338965,
+        "sale": true,
+        "price": 375
+      },
+      {
+        "id": 2093980898,
+        "sale": true,
+        "price": 220
+      },
+      {
+        "id": 2092652966,
+        "sale": true,
+        "price": 500
+      },
+      {
+        "id": 2088939569,
+        "sale": true,
+        "price": 120
+      },
+      {
+        "id": 2132883288,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 2094314992,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 2074456795,
+        "sale": true,
+        "price": 75
+      },
+      {
+        "id": 2103974289,
+        "sale": true,
+        "price": 125
+      },
+      {
+        "id": 2107936582,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:25+00:00"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "record": {
+    "pair": 2,
+    "group": "Low",
+    "title": "🎄[BALLROOM] Oath of Office: Political Roleplay",
+    "ccu": 36,
+    "genre": "Roleplay & Avatar Sim",
+    "subgenre": "",
+    "visits": 1978803,
+    "favorites": 13925,
+    "favoritesPer1k": 7.037,
+    "up": 3658,
+    "down": 710,
+    "approvalPct": 83.745,
+    "serverCap": 1,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-05-11T05:21:03.748Z",
+    "ageDays": 235.2035,
+    "updatedUTC": "2026-12-18T22:48:38.046Z",
+    "updateDays": 13.476,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 46,
+    "descChars": 913,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 0,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 0,
+    "badges": 15,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:24+00:00",
+    "passes": 13,
+    "hasPasses": 1,
+    "tenPasses": 1,
+    "minPrice": 200,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:25+00:00",
+    "copyingAllowed": false,
+    "creator": "Liberty Bell",
+    "universeId": 10151528938,
+    "placeId": 83895704311875,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/83895704311875",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10151528938",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10151528938",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10151528938/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10151528938/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 318270114180905,
+        "enabled": true,
+        "recent": 40,
+        "rate": 0.028
+      },
+      {
+        "id": 3769190500269732,
+        "enabled": true,
+        "recent": 74,
+        "rate": 0.051
+      },
+      {
+        "id": 2652108329980614,
+        "enabled": true,
+        "recent": 45,
+        "rate": 0.031
+      },
+      {
+        "id": 1900348306187815,
+        "enabled": true,
+        "recent": 224,
+        "rate": 0.155
+      },
+      {
+        "id": 1244661730074061,
+        "enabled": true,
+        "recent": 41,
+        "rate": 0.028
+      },
+      {
+        "id": 1270134464432413,
+        "enabled": true,
+        "recent": 359,
+        "rate": 0.248
+      },
+      {
+        "id": 1132850054031776,
+        "enabled": true,
+        "recent": 44,
+        "rate": 0.03
+      },
+      {
+        "id": 4105281652136379,
+        "enabled": true,
+        "recent": 67,
+        "rate": 0.046
+      },
+      {
+        "id": 427230579869312,
+        "enabled": true,
+        "recent": 52,
+        "rate": 0.036
+      },
+      {
+        "id": 1088734154141779,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3738486168270169,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1538570165862617,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1565458416935078,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 961663845993942,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1645049827787779,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:24+00:00",
+    "pass": [
+      {
+        "id": 1832063186,
+        "sale": true,
+        "price": 3000
+      },
+      {
+        "id": 1833055094,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 1832737325,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1831781291,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 1835660382,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 1831167234,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 1831067337,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 1831261189,
+        "sale": true,
+        "price": 300
+      },
+      {
+        "id": 1832365108,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1832839165,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 1835888272,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1831853236,
+        "sale": true,
+        "price": 250
+      },
+      {
+        "id": 1832761265,
+        "sale": true,
+        "price": 200
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:25+00:00"
+  }
+}

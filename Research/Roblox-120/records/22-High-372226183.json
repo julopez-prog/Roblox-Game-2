@@ -1,0 +1,128 @@
+{
+  "record": {
+    "pair": 22,
+    "group": "High",
+    "title": "☃️Flee the Facility🍭",
+    "ccu": 10008,
+    "genre": "Survival",
+    "subgenre": "1 vs All",
+    "visits": 6270175369,
+    "favorites": 9833591,
+    "favoritesPer1k": 1.568,
+    "up": 2864986,
+    "down": 245324,
+    "approvalPct": 92.113,
+    "serverCap": 5,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2017-07-01T07:01:19.197Z",
+    "ageDays": 3471.1339,
+    "updatedUTC": "2026-12-27T07:41:33.219Z",
+    "updateDays": 5.1059,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 20,
+    "descChars": 795,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 9,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:07+00:00",
+    "passes": 1,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 420,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:07+00:00",
+    "copyingAllowed": false,
+    "creator": "A.W. Apps",
+    "universeId": 372226183,
+    "placeId": 893973440,
+    "snapshotUTC": "2027-01-01T10:14:07+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-earning | most-popular | trending-in-survival",
+    "gameUrl": "https://www.roblox.com/games/893973440",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=372226183",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=372226183",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/372226183/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/372226183/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 987127798,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3397354803020465,
+        "enabled": true,
+        "recent": 239,
+        "rate": 0.0
+      },
+      {
+        "id": 1188516951,
+        "enabled": true,
+        "recent": 880,
+        "rate": 0.001
+      },
+      {
+        "id": 987131593,
+        "enabled": true,
+        "recent": 603,
+        "rate": 0.001
+      },
+      {
+        "id": 987137020,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1891002643329212,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 4498690876229893,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3672686373387012,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 396801556291659,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:07+00:00",
+    "pass": [
+      {
+        "id": 3459098,
+        "sale": true,
+        "price": 420
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:07+00:00"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "record": {
+    "pair": 48,
+    "group": "Low",
+    "title": "[🚨SHERIFF🚨] Run a Police Station",
+    "ccu": 115,
+    "genre": "Simulation",
+    "subgenre": "Tycoon",
+    "visits": 2110631,
+    "favorites": 100089,
+    "favoritesPer1k": 47.421,
+    "up": 7555,
+    "down": 821,
+    "approvalPct": 90.198,
+    "serverCap": 12,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-10-11T07:55:26.741Z",
+    "ageDays": 82.0963,
+    "updatedUTC": "2026-12-16T22:11:21.251Z",
+    "updateDays": 15.5019,
+    "updated7d": 0,
+    "updated30d": 1,
+    "titleChars": 32,
+    "descChars": 916,
+    "brackets": 1,
+    "shortTitle": 0,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 0,
+    "approval90": 1,
+    "badges": 16,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:05+00:00",
+    "passes": 7,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 39,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:05+00:00",
+    "copyingAllowed": false,
+    "creator": "Cute Puppies Studio",
+    "universeId": 10770322252,
+    "placeId": 119269765124983,
+    "snapshotUTC": "2027-01-01T10:14:04+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/119269765124983",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10770322252",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10770322252",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10770322252/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10770322252/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 3325423051768147,
+        "enabled": true,
+        "recent": 1415,
+        "rate": 0.591
+      },
+      {
+        "id": 2814491967204411,
+        "enabled": true,
+        "recent": 60,
+        "rate": 0.025
+      },
+      {
+        "id": 983264106026108,
+        "enabled": true,
+        "recent": 33,
+        "rate": 0.014
+      },
+      {
+        "id": 4253688267384038,
+        "enabled": true,
+        "recent": 328,
+        "rate": 0.137
+      },
+      {
+        "id": 1140439588299802,
+        "enabled": true,
+        "recent": 27,
+        "rate": 0.011
+      },
+      {
+        "id": 3703315350884040,
+        "enabled": true,
+        "recent": 84,
+        "rate": 0.035
+      },
+      {
+        "id": 2139166848553390,
+        "enabled": true,
+        "recent": 351,
+        "rate": 0.147
+      },
+      {
+        "id": 3340537270604885,
+        "enabled": true,
+        "recent": 4,
+        "rate": 0.002
+      },
+      {
+        "id": 3429977351390908,
+        "enabled": true,
+        "recent": 82,
+        "rate": 0.034
+      },
+      {
+        "id": 800978231721780,
+        "enabled": true,
+        "recent": 276,
+        "rate": 0.115
+      },
+      {
+        "id": 1351460030019861,
+        "enabled": true,
+        "recent": 77,
+        "rate": 0.032
+      },
+      {
+        "id": 2576542898759588,
+        "enabled": true,
+        "recent": 169,
+        "rate": 0.071
+      },
+      {
+        "id": 684980796096023,
+        "enabled": true,
+        "recent": 107,
+        "rate": 0.045
+      },
+      {
+        "id": 737247760087450,
+        "enabled": true,
+        "recent": 32,
+        "rate": 0.013
+      },
+      {
+        "id": 1300908344287760,
+        "enabled": true,
+        "recent": 9,
+        "rate": 0.004
+      },
+      {
+        "id": 3814366689512660,
+        "enabled": true,
+        "recent": 1,
+        "rate": 0.0
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:05+00:00",
+    "pass": [
+      {
+        "id": 2037321248,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2036985266,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2040302831,
+        "sale": true,
+        "price": 249
+      },
+      {
+        "id": 2040740817,
+        "sale": true,
+        "price": 299
+      },
+      {
+        "id": 2075295007,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2038329294,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2089298575,
+        "sale": true,
+        "price": 39
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:05+00:00"
+  }
+}

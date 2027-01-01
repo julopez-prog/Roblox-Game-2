@@ -1,0 +1,189 @@
+{
+  "record": {
+    "pair": 60,
+    "group": "Low",
+    "title": "[😱] Horror Elevator!",
+    "ccu": 95,
+    "genre": "Party & Casual",
+    "subgenre": "Minigame",
+    "visits": 59403897,
+    "favorites": 2026821,
+    "favoritesPer1k": 34.119,
+    "up": 87397,
+    "down": 10329,
+    "approvalPct": 89.431,
+    "serverCap": 18,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2021-08-26T01:53:30.103Z",
+    "ageDays": 1954.3476,
+    "updatedUTC": "2026-11-07T17:08:18.365Z",
+    "updateDays": 54.7123,
+    "updated7d": 0,
+    "updated30d": 0,
+    "titleChars": 20,
+    "descChars": 618,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 15,
+    "hasBadges": 1,
+    "tenBadges": 1,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:31+00:00",
+    "passes": 6,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 32,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:32+00:00",
+    "copyingAllowed": false,
+    "creator": "Game Chefs",
+    "universeId": 2860485766,
+    "placeId": 7331676440,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "more-when-you-subscribe",
+    "gameUrl": "https://www.roblox.com/games/7331676440",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=2860485766",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=2860485766",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/2860485766/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/2860485766/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2424395455640204,
+        "enabled": true,
+        "recent": 3862,
+        "rate": 1.0
+      },
+      {
+        "id": 696609578646391,
+        "enabled": true,
+        "recent": 337,
+        "rate": 0.118
+      },
+      {
+        "id": 4412733866849950,
+        "enabled": true,
+        "recent": 507,
+        "rate": 0.177
+      },
+      {
+        "id": 1118894991806691,
+        "enabled": true,
+        "recent": 28,
+        "rate": 0.01
+      },
+      {
+        "id": 4316481550878371,
+        "enabled": true,
+        "recent": 12,
+        "rate": 0.004
+      },
+      {
+        "id": 657455781016608,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 3010249575099550,
+        "enabled": true,
+        "recent": 402,
+        "rate": 0.141
+      },
+      {
+        "id": 312975314110615,
+        "enabled": true,
+        "recent": 3,
+        "rate": 0.001
+      },
+      {
+        "id": 2868551258003377,
+        "enabled": true,
+        "recent": 72,
+        "rate": 0.025
+      },
+      {
+        "id": 160596723654493,
+        "enabled": true,
+        "recent": 60,
+        "rate": 0.021
+      },
+      {
+        "id": 3424072443218892,
+        "enabled": true,
+        "recent": 260,
+        "rate": 0.091
+      },
+      {
+        "id": 3714237433434277,
+        "enabled": true,
+        "recent": 10,
+        "rate": 0.004
+      },
+      {
+        "id": 3119448976941375,
+        "enabled": true,
+        "recent": 5,
+        "rate": 0.002
+      },
+      {
+        "id": 2069479309172209,
+        "enabled": true,
+        "recent": 0,
+        "rate": 0.0
+      },
+      {
+        "id": 1586792163213347,
+        "enabled": true,
+        "recent": 3,
+        "rate": 0.001
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:31+00:00",
+    "pass": [
+      {
+        "id": 1365517568,
+        "sale": true,
+        "price": 239
+      },
+      {
+        "id": 23820990,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 23820974,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 23820743,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 23787458,
+        "sale": true,
+        "price": 72
+      },
+      {
+        "id": 23787444,
+        "sale": true,
+        "price": 32
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:32+00:00"
+  }
+}

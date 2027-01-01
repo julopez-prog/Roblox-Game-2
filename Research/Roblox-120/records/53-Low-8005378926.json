@@ -1,0 +1,100 @@
+{
+  "record": {
+    "pair": 53,
+    "group": "Low",
+    "title": "Catalog Avatar Editor",
+    "ccu": 405,
+    "genre": "Shopping",
+    "subgenre": "Avatar Shopping",
+    "visits": 48095249,
+    "favorites": 836405,
+    "favoritesPer1k": 17.391,
+    "up": 8372,
+    "down": 1535,
+    "approvalPct": 84.506,
+    "serverCap": 20,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2025-06-26T18:09:37.803Z",
+    "ageDays": 553.6698,
+    "updatedUTC": "2026-11-30T09:42:18.025Z",
+    "updateDays": 32.0221,
+    "updated7d": 0,
+    "updated30d": 0,
+    "titleChars": 21,
+    "descChars": 991,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 0,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 1,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:17:16+00:00",
+    "passes": 0,
+    "hasPasses": 0,
+    "tenPasses": 0,
+    "minPrice": null,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:17:16+00:00",
+    "copyingAllowed": false,
+    "creator": "Catalog X",
+    "universeId": 8005378926,
+    "placeId": 112130209541489,
+    "snapshotUTC": "2027-01-01T10:14:05+00:00",
+    "voteUTC": "2027-01-01T10:14:58+00:00",
+    "charts": "trending-in-shopping",
+    "gameUrl": "https://www.roblox.com/games/112130209541489",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=8005378926",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=8005378926",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/8005378926/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/8005378926/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 1411290334668225,
+        "enabled": true,
+        "recent": 5085,
+        "rate": 0.219
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:17:16+00:00",
+    "pass": [
+      {
+        "id": 1452298487,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1451848556,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1451966675,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1452150528,
+        "sale": false,
+        "price": null
+      },
+      {
+        "id": 1452244526,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:17:16+00:00"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "record": {
+    "pair": 5,
+    "group": "High",
+    "title": "[FREE 🎁] Blox Fruits",
+    "ccu": 747252,
+    "genre": "RPG",
+    "subgenre": "Action RPG",
+    "visits": 66792524198,
+    "favorites": 20644401,
+    "favoritesPer1k": 0.309,
+    "up": 13145788,
+    "down": 1082357,
+    "approvalPct": 92.393,
+    "serverCap": 12,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2019-01-16T03:29:19.433Z",
+    "ageDays": 2907.2811,
+    "updatedUTC": "2026-12-28T23:49:50.714Z",
+    "updateDays": 3.4335,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 20,
+    "descChars": 958,
+    "brackets": 1,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 0,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 2,
+    "hasBadges": 1,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:15:30+00:00",
+    "passes": 6,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 350,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:15:30+00:00",
+    "copyingAllowed": false,
+    "creator": "Gamer Robot Inc",
+    "universeId": 994732206,
+    "placeId": 2753915549,
+    "snapshotUTC": "2027-01-01T10:14:08+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-trending | top-playing-now | top-revisited | top-earning | most-popular | trending-in-rpg",
+    "gameUrl": "https://www.roblox.com/games/2753915549",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=994732206",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=994732206",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/994732206/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/994732206/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [
+      {
+        "id": 2125253106,
+        "enabled": true,
+        "recent": 132639,
+        "rate": 0.01
+      },
+      {
+        "id": 2125253113,
+        "enabled": true,
+        "recent": 116193,
+        "rate": 0.009
+      }
+    ],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:15:30+00:00",
+    "pass": [
+      {
+        "id": 6028786,
+        "sale": true,
+        "price": 1200
+      },
+      {
+        "id": 6240746,
+        "sale": true,
+        "price": 450
+      },
+      {
+        "id": 6738811,
+        "sale": true,
+        "price": 2700
+      },
+      {
+        "id": 6028662,
+        "sale": true,
+        "price": 450
+      },
+      {
+        "id": 6525589,
+        "sale": true,
+        "price": 350
+      },
+      {
+        "id": 7578721,
+        "sale": true,
+        "price": 350
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:15:30+00:00"
+  }
+}

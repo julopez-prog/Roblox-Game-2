@@ -1,0 +1,108 @@
+{
+  "record": {
+    "pair": 25,
+    "group": "High",
+    "title": "Anime Pixel Legends",
+    "ccu": 1036058,
+    "genre": "RPG",
+    "subgenre": "Turn-based RPG",
+    "visits": 491212447,
+    "favorites": 240664,
+    "favoritesPer1k": 0.49,
+    "up": 286032,
+    "down": 23091,
+    "approvalPct": 92.53,
+    "serverCap": 24,
+    "groupOwned": 1,
+    "verified": 0,
+    "createdUTC": "2026-11-05T05:55:17.95Z",
+    "ageDays": 57.1797,
+    "updatedUTC": "2026-12-30T15:11:02.039Z",
+    "updateDays": 1.7938,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 19,
+    "descChars": 897,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 1,
+    "asksLike": 1,
+    "updateText": 1,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 1,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:13+00:00",
+    "passes": 7,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 99,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:14+00:00",
+    "copyingAllowed": false,
+    "creator": "FairsGames",
+    "universeId": 10774764208,
+    "placeId": 127888232241302,
+    "snapshotUTC": "2027-01-01T10:14:06+00:00",
+    "voteUTC": "2027-01-01T10:14:56+00:00",
+    "charts": "top-playing-now | top-earning | most-popular | trending-in-rpg",
+    "gameUrl": "https://www.roblox.com/games/127888232241302",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=10774764208",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=10774764208",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/10774764208/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/10774764208/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:13+00:00",
+    "pass": [
+      {
+        "id": 2094393419,
+        "sale": true,
+        "price": 399
+      },
+      {
+        "id": 2075926651,
+        "sale": true,
+        "price": 199
+      },
+      {
+        "id": 2074504677,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2075380687,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2100116130,
+        "sale": true,
+        "price": 99
+      },
+      {
+        "id": 2075980738,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2075542770,
+        "sale": true,
+        "price": 149
+      },
+      {
+        "id": 2079236311,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:14+00:00"
+  }
+}

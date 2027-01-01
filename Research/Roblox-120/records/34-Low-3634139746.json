@@ -1,0 +1,103 @@
+{
+  "record": {
+    "pair": 34,
+    "group": "Low",
+    "title": "Hood Customs",
+    "ccu": 505,
+    "genre": "Action",
+    "subgenre": "Battlegrounds & Fighting",
+    "visits": 168978005,
+    "favorites": 99692,
+    "favoritesPer1k": 0.59,
+    "up": 51295,
+    "down": 20427,
+    "approvalPct": 71.519,
+    "serverCap": 32,
+    "groupOwned": 1,
+    "verified": 1,
+    "createdUTC": "2022-06-05T11:02:03.687Z",
+    "ageDays": 1670.9667,
+    "updatedUTC": "2026-12-27T08:30:26.533Z",
+    "updateDays": 5.072,
+    "updated7d": 1,
+    "updated30d": 1,
+    "titleChars": 12,
+    "descChars": 319,
+    "brackets": 0,
+    "shortTitle": 1,
+    "actionText": 1,
+    "socialText": 0,
+    "asksLike": 1,
+    "updateText": 0,
+    "million": 1,
+    "tenMillion": 1,
+    "approval90": 0,
+    "badges": 0,
+    "hasBadges": 0,
+    "tenBadges": 0,
+    "badgesMore": 0,
+    "badgeUTC": "2027-01-01T10:16:34+00:00",
+    "passes": 6,
+    "hasPasses": 1,
+    "tenPasses": 0,
+    "minPrice": 100,
+    "passesMore": 0,
+    "passesUTC": "2027-01-01T10:16:34+00:00",
+    "copyingAllowed": false,
+    "creator": "Hood Customs Entertainment",
+    "universeId": 3634139746,
+    "placeId": 9825515356,
+    "snapshotUTC": "2027-01-01T10:14:09+00:00",
+    "voteUTC": "2027-01-01T10:14:57+00:00",
+    "charts": "top-revisited",
+    "gameUrl": "https://www.roblox.com/games/9825515356",
+    "detailsUrl": "https://games.roblox.com/v1/games?universeIds=3634139746",
+    "votesUrl": "https://games.roblox.com/v1/games/votes?universeIds=3634139746",
+    "badgesUrl": "https://badges.roblox.com/v1/universes/3634139746/badges?limit=100&sortOrder=Asc",
+    "passesUrl": "https://apis.roblox.com/game-passes/v1/universes/3634139746/game-passes?passView=Full&pageSize=100"
+  },
+  "publicCatalog": {
+    "badge": [],
+    "moreBadge": false,
+    "badgeTime": "2027-01-01T10:16:34+00:00",
+    "pass": [
+      {
+        "id": 1418759550,
+        "sale": true,
+        "price": 500
+      },
+      {
+        "id": 82102233,
+        "sale": true,
+        "price": 999
+      },
+      {
+        "id": 51466690,
+        "sale": true,
+        "price": 400
+      },
+      {
+        "id": 110794144,
+        "sale": true,
+        "price": 100
+      },
+      {
+        "id": 145136653,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 682267280,
+        "sale": true,
+        "price": 200
+      },
+      {
+        "id": 66110968,
+        "sale": false,
+        "price": null
+      }
+    ],
+    "morePass": false,
+    "passTime": "2027-01-01T10:16:34+00:00"
+  }
+}
