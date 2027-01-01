@@ -2,7 +2,7 @@
 
 A six-round rap duel in a circular night plaza. Pick a line, land it on yellow and watch the other MC react. Walk right up to a public stage to catch a performance from the street.
 
-[Animation guide for 11,457 bars](BARBREAK-Encore-Animation-Guide.pdf) · [Current test results](Encore/tests/Animation-checks.md) · [Build a solo Studio tour](Encore/tests/BuildTour.py)
+[Animation guide for 11,457 bars](BARBREAK-Encore-Animation-Guide.pdf) · [Current test results](Encore/tests/Animation-checks.md) · [Open the solo Studio tour](Encore/BARBREAK-Encore-Studio-Tour.rbxlx)
 
 Encore now chooses a setting, stage action, audience shot or outtake for each regular bar. Tier 5 triggers a signature cut every time. Earlier screenshots and the demo below predate this animation pass.
 
