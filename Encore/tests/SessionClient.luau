@@ -54,7 +54,7 @@ Run.RenderStepped:Connect(function()
         end
     end
     result.frames+=1
-    if S["808"].IsPlaying and S.Bed.Volume>0 then result.music+=1 end
+    if S.MusicBus.Volume>0 and ((S:FindFirstChild("Turnstile") and S.Turnstile.IsPlaying) or S["808"].IsPlaying) then result.music+=1 end
     if S.BarbreakMeter.RmsLevel>0 then result.meter+=1 end
 end)
 r.OnClientEvent:Connect(function(e,d)

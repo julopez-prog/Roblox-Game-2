@@ -70,4 +70,20 @@ function D.vary(plan,previous,own,fallback)
     end
     return plan
 end
+-- Punctuation is an instruction for the synthetic performance only. Captions,
+-- scoring, the matched nouns and the original authored text remain identical.
+function D.reading(spec,mood)
+    local line=spec.text
+    local last=spec.beats[#spec.beats].clause
+    if #spec.beats>1 and line:sub(-#last-1,-2)==last then
+        local head=line:sub(1,-#last-2)
+        if head:match(",%s*$") then
+            local rest=(mood==4 or mood==5) and "... " or ". "
+            line=head:gsub(",%s*$",rest)..last:sub(1,1):upper()..last:sub(2)..line:sub(-1)
+        end
+    end
+    if mood==3 or mood==6 then line=line:gsub("%.$","!") end
+    if mood==4 then line=line:gsub("!$",".") end
+    return (line:gsub("24/7","twenty four seven"):gsub("2004","two thousand four"))
+end
 return D

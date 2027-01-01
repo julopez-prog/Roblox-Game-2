@@ -5,7 +5,7 @@ local white,gold,black,blue="FFF6D0","FFD340","141529","59E4FF"
 local ball=Enum.PartType.Ball
 local box=Enum.PartType.Block
 function E.new(parent)
-    local self=setmetatable({pool={},n=0},{__index=E})
+    local self=setmetatable({pool={},n=0,forms={},colors={},sizes={}}, {__index=E})
     for i=1,200 do
         local p=Instance.new("Part")
         p.Anchored=true
@@ -28,15 +28,52 @@ function E:draw(cf,x,y,z,c,shape,alpha)
     if self.n>=#self.pool then return end
     self.n+=1
     local p=self.pool[self.n]
-    p.Shape=shape or box
-    p.Size=V(math.max(x,.03),math.max(y,.03),math.max(z,.03))
-    p.Color=Color3.fromHex(c)
-    p.Material=(c==gold or c==blue or c==white or c=="8EE43F") and Enum.Material.Neon or Enum.Material.SmoothPlastic
+    local size=V(math.max(x,.03),math.max(y,.03),math.max(z,.03))
+    shape=shape or box
+    if self.forms[self.n]~=shape then p.Shape=shape self.forms[self.n]=shape end
+    if self.sizes[self.n]~=size then p.Size=size self.sizes[self.n]=size end
+    if self.colors[self.n]~=c then
+        p.Color=Color3.fromHex(c)
+        p.Material=(c==gold or c==blue or c==white or c=="8EE43F") and Enum.Material.Neon or Enum.Material.SmoothPlastic
+        self.colors[self.n]=c
+    end
     p.Transparency=alpha or 0
     p.CFrame=cf
 end
 function E:finish()
     for i=self.n+1,self.before do self.pool[i].Transparency=1 end
+end
+-- Keep the performer readable when a large prop crosses a face. Reject parts
+-- behind the face using a sphere first, then test the oriented box in local space.
+-- E:draw resets the opacity on every frame, including the first frame after a cut.
+local margin=V(.19,.18,.08)
+local function crosses(cf,size,eye,delta,length2)
+    local center=cf.Position
+    local t=math.clamp((center-eye):Dot(delta)/length2,0,1)
+    local r=size*.5+margin
+    local gap=center-(eye+delta*t)
+    if gap:Dot(gap)>r:Dot(r) then return false end
+    local a=cf:PointToObjectSpace(eye)
+    local d=cf:VectorToObjectSpace(delta)
+    if math.abs(d.X)<.00001 or math.abs(d.Y)<.00001 or math.abs(d.Z)<.00001 then
+        d=V(math.abs(d.X)<.00001 and .00001 or d.X,math.abs(d.Y)<.00001 and .00001 or d.Y,math.abs(d.Z)<.00001 and .00001 or d.Z)
+    end
+    local m,n=(-r-a)/d,(r-a)/d
+    local lo,hi=m:Min(n),m:Max(n)
+    return math.max(0,lo.X,lo.Y,lo.Z)<math.min(1,hi.X,hi.Y,hi.Z)
+end
+function E:clearFaces(eye,left,right)
+    local a,b=left-eye,right-eye
+    local al,bl=math.max(.01,a:Dot(a)),math.max(.01,b:Dot(b))
+    for i=1,self.n do
+        local part=self.pool[i]
+        local size=part.Size
+        if part.Transparency>.4 or size.Magnitude<.58 then continue end
+        local cf=part.CFrame
+        if crosses(cf,size,eye,a,al) or crosses(cf,size,eye,b,bl) then
+            part.Transparency=.8
+        end
+    end
 end
 function E:burst(o,u,color,n)
     for i=1,n do
@@ -91,6 +128,48 @@ function E:venue(o,i,u)
         self:draw(o*C(0,-.16,0),6,.46,5,black,nil,u)
         self:burst(o,u,"CEFF4C",26)
     end
+end
+-- Fixed-cost lounge using the existing part pool. Clock and sky follow
+-- the bar clock so joining late cannot restart either animation.
+function E:lounge(o,t,progress,sleep,low)
+    local cycle=progress*2
+    local phase=cycle%1
+    local day=phase<.5
+    local turn=phase*math.pi*2
+    local sky=day and "FFA275" or "46366F"
+    self:draw(o*C(0,4,-6),65,28,.3,"291E50")
+    self:draw(o*C(0,-.24,2),64,.46,31,"5A3D52")
+    self:draw(o*C(0,.03,2),16,.05,9,"B3495D")
+    self:draw(o*C(0,6,-5.7),15.5,6.4,.15,sky)
+    local orb=o*C(-6*cos(turn),4.8+3*math.abs(sin(turn)),-5.4)
+    self:draw(orb,1.72,1.72,.25,day and gold or white,ball)
+    if not day then self:draw(orb*C(.44,.27,.24),1.51,1.51,.19,sky,ball) end
+    for j=-2,2 do self:draw(o*C(3.89*j,6,-5),.18,6.65,.25,black) end
+    for _,y in {2.8,9.2} do self:draw(o*C(0,y,-5),15.7,.19,.25,black) end
+    self:draw(o*C(0,2.04,-1.2),12.8,3.81,.92,"A32A5F")
+    self:draw(o*C(0,.69,.02),12.8,1.36,2.87,"722452")
+    for j=-1,1,2 do
+        self:draw(o*C(j*6,.99,.22),1.12,2.41,3.19,"EF4776")
+        self:draw(o*C(j*2.73,1.51,.14),5.37,.4,2.8,"FF7696")
+        if not low then
+            for n=-1,1 do self:draw(o*C(j*2.9+n*1.61,3.12,-.7),.15,.15,.13,"FF7999",ball) end
+        end
+    end
+    local tv=o*C(0,1.37,2.15)
+    self:draw(tv,3.8,2.62,.49,black)
+    self:draw(tv*C(0,0,.26),3.48,2.32,.05,"33255E")
+    local f=1-math.clamp((sleep-.64)*4,0,1)
+    self:draw(tv*C(0,0,.31),.1+3.22*f,.1+2.05*f*f,f==0 and .16 or .08,f==0 and white or blue)
+    if f>.45 and not low then
+        for j=-4,4 do
+            self:draw(tv*C(.33*j,0,.38),.17,.18+.97*math.abs(sin(7*t+j)),.06,j%2==0 and "EF4776" or gold)
+        end
+    end
+    local clock=o*C(0,7.31,-4.1)
+    self:draw(clock,2.6,2.6,.18,black,ball)
+    self:draw(clock*C(0,0,.15),2.26,2.26,.16,white,ball)
+    self:draw(clock*A(0,0,-t*7)*C(0,.45,.29),.1,.93,.09,black)
+    self:draw(clock*A(0,0,-t*.8)*C(0,.3,.31),.15,.66,.08,"C73451")
 end
 function E:gag(g,o,t,u,pose,map)
     local h=o*C(0,4.92,0)

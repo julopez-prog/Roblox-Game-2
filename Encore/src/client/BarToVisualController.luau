@@ -7,6 +7,8 @@ local Story=require(game.ReplicatedStorage.BarBreak.Story)
 local Rig=require(script.Parent.ShowRig)
 local E=require(script.Parent.Effects)
 local Audio=require(script.Parent.AudioBed)
+local Sheet=require(game.ReplicatedStorage.BarBreak.ShotList)
+local Film=require(script.Parent.Cinema)
 local P=game.Players.LocalPlayer
 local V,C,A=Vector3.new,CFrame.new,CFrame.Angles
 local sin,cos,pi=math.sin,math.cos,math.pi
@@ -89,17 +91,23 @@ function B:direct(direction)
 end
 function B:reaction(data)
     if not self.drop or self.drop.spec.barId~=data.id then return end
-    self.room:react(data.index,clock())
+    self.room:react(data.index,clock(),self.drop.take and self.drop.take.room)
     self.audio:chant(data.index)
 end
 function B:bar(d)
     d.direction=d.direction or D.plan(d.spec)
     self.drop=d
     d.pages=Story.plan(d.spec,d.culture)
-    if d.reaction then self:reaction({id=d.spec.barId,index=d.reaction}) end
+    d.take=Sheet.get(d.spec,d.culture)
+    if d.take then d.take.sofa=Story.inLounge(d.spec) end
+    self.show:SetAttribute("GuideId",d.take and d.take.code)
+    self.show:SetAttribute("SetName",d.take and d.take.name)
+    self.show:SetAttribute("Signature",d.take and d.take.signature or false)
+    self.shot=nil
     self.hit,self.prelap,self.tagAt=0,0,0
     self.audio.fallbackAt=nil
     self.audio:prepare(d)
+    if d.reaction then self:reaction({id=d.spec.barId,index=d.reaction}) end
 end
 function B:move(d)
     self.moveAt=clock()
@@ -108,8 +116,12 @@ function B:move(d)
 end
 function B:deform(t,force,wave,fracture)
     local i=self.venue
+    local still=force==0 and wave==0 and (not fracture or fracture<=.01)
+    local skip=still and self.stillStage==i
+    self.stillStage=if still then i else nil
     for k,item in ipairs(self.world[i]) do
         local p,cf=item[1],item[2]
+        if skip and p.Name~="EQ" then continue end
         if p.Name=="Cone" then p.CFrame=cf+V(0,0,force*.38*sin(t*56))
         elseif p.Name=="Tile" then
             if fracture and fracture>.01 then
@@ -142,19 +154,33 @@ function B:step(dt)
     local full=not self.low and (not s or distance<=45)
     local crossing=gui.preview and distance>=44
     if not s or crossing then voice,ambient,far=0,.65,false end
-    if crossing then
+    if crossing and self.drop then
         self.audio:cancel()
         self.drop=nil
         d=nil
     end
-    self.audio:step(dt,t-(s and s.tempo or 0),voice,ambient,far,s~=nil and not crossing and s.phase~="Queue")
+    self.audio:step(dt,t-(s and s.tempo or 0),voice,ambient,far,s~=nil and not crossing and s.phase~="Queue",self.venue)
     local roam=gui.roam or (s and s.side==0 and gui.free)
+    -- A nearby preview joins at server time. Respect an enrolled viewer's Walk toggle.
+    local viewing=d and d.take and s and s.phase=="Drop" and ambient>0 and not crossing
+        and (not roam or gui.preview~=nil) and t>=d.at and (t-d.at)*1000<d.spec.durationMs
+    if viewing then roam=false end
+    self.room.block=nil
+    if gui.slate then
+        gui.slate.Visible=not not viewing
+        if viewing then
+            local take=d.take
+            local title=({take.name,"LIVE ON STAGE","FRONT ROW","OUTTAKE","★  "..take.name})[take.mode]
+            if gui.slate.Text~=title then gui.slate.Text=title end
+        end
+    end
     self.room:walk(roam,t)
     if gui.roam and (not gui.preview or crossing) then
         if self.show.Parent then self.show.Parent=nil end
         self.ink.Enabled=false
         gui.bubble.Visible=false
         gui:impact(nil,false,0,t)
+        self.shot=nil
         if cam.CameraType~=Enum.CameraType.Custom then cam.CameraType=Enum.CameraType.Custom cam.FieldOfView=70 end
         return
     elseif not self.show.Parent then self.show.Parent=workspace end
@@ -227,7 +253,7 @@ function B:step(dt)
                 local motion=d.direction.beats[k]
                 local mood=D.moods[d.direction.mood]
                 local u0=age/b.durationMs
-                self.audio:expression(motion,u0)
+                self.audio:expression(motion,u0,ms/spec.durationMs)
                 local hit=age-240
                 local stopped=math.clamp(hit,0,b.hitstopMs)
                 local a=math.max(0,hit-stopped)/1000
@@ -237,99 +263,128 @@ function B:step(dt)
                 local g=b.vfxPresets[1]
                 local key=spec.cameraTrack[k]
                 local x=side==1 and 4 or -4
-                if hit<0 then
-                    local wind=math.sin(age/240*pi*.5)
-                    poses[side].lean=.25*x/4*wind
-                    poses[side].bend=wind
-                    zoom=3*age/240
-                    poses[side].arm=.88
-                else
-                    if k>self.hit then self.hit=k self.audio:hit(b.audioBedOverride,tier) end
-                    if b.cutawayScene and age>=380 and k>self.prelap then
-                        self.prelap=k
-                        self.audio:cue(g=="room" and "tick" or "crowd",.25)
+                if d.take and not roam then
+                    local take=d.take
+                    cut=Film.isSet(take)
+                    local progress=ms/spec.durationMs
+                    if cut then location=base*C(0,180,0) end
+                    if hit>=0 and k>self.hit then
+                        self.hit=k
+                        self.audio:hit(b.audioBedOverride,tier)
                     end
-                    force=ease(1-a*2)
-                    wave=.55+.45*u
-                    local dst=if b.reverse then side else victim
-                    local target=origin[victim]
-                    if b.reverse then
-                        target=target:Lerp(origin[side],ease(a*3.8))
-                        x=-x
+                    if not d.accented and progress>=take.accent then
+                        d.accented=true
+                        if progress-take.accent<.13 then self.audio:cue(take.sfx,.46) end
                     end
-                    if hit<b.hitstopMs then times={t-hit/1000,t-hit/1000} end
-                    if g=="lag" or g=="pixel" then
-                        times[dst]=math.floor(t*4)/4
-                        origin[dst]*=C(.7*sin(times[dst]*22),0,0)
-                    end
-                    cut=full and not roam and b.cutawayScene~=nil and age>=490 and age<490+b.cutMs
-                    if cut and g=="room" then
-                        location=base*C(0,110,0)
-                        origin[dst]=location*C(x,0,0)
-                        target=origin[dst]
-                    end
-                    if g=="room" and not cut then
-                        fx:burst(target,u,"FFD340",8)
-                    elseif distance<=45 or not b.cutawayScene then
-                        fx:gag(g,target,a,u,poses[dst],spec.parodyMappings[1])
-                    else
-                        comic=calls[g] or "HIT!"
-                    end
-                    fx:venue(target,self.venue,1-force)
-                    poses[dst].lean=-x*.085*force+ (g=="cry" and sin(t*30)*.12 or 0)
-                    local recoil=math.sin(math.min(1,a*2.4)*pi)*math.exp(-a*2.4)
+                    eye,look,roll,rise,fracture=Film.frame(fx,location,take,page,k,#spec.beats,
+                        progress,u0,side,origin,poses,times,self.low)
+                    if take.mode==3 and k>1 then self.room.block={id=take.action,u=u0} end
                     if not cut then
-                        origin[dst]*=C(x*.36*recoil,.42*recoil,0)
-                        poses[dst].bend=.76*force
-                        poses[dst].arm=.53*force
+                        force=hit>=0 and ease(1-a*2.8) or 0
+                        wave=sin(pi*u0)
+                        if hit>=0 and take.mode==2 then fx:venue(origin[victim],self.venue,1-force) end
                     end
-                    if side~=dst then
-                        poses[side].arm=1.31*force+.22*u
-                        poses[side].lean=-x*.047*force
+                    if not self.low then
+                        local pop=ease(1-math.abs(progress-take.accent)*19)
+                        shake=pop*key.shakeAmp*(d.block and .36 or .46)
+                        zoom=pop*(take.signature and 3 or 1.41)
                     end
-                    if full and (force>.1 or cut or tier==2) then
-                        comic=b.reverse and "REVERSE!" or calls[g] or (spec.parodyMappings[1] and spec.parodyMappings[1].parodyName) or "HIT!"
+                    comic=page.label~="" and page.label or nil
+                else
+                    if hit<0 then
+                        local wind=math.sin(age/240*pi*.5)
+                        poses[side].lean=.25*x/4*wind
+                        poses[side].bend=wind
+                        zoom=3*age/240
+                        poses[side].arm=.88
+                    else
+                        if k>self.hit then self.hit=k self.audio:hit(b.audioBedOverride,tier) end
+                        if b.cutawayScene and age>=380 and k>self.prelap then
+                            self.prelap=k
+                            self.audio:cue(g=="room" and "tick" or "crowd",.25)
+                        end
+                        force=ease(1-a*2)
+                        wave=.55+.45*u
+                        local dst=if b.reverse then side else victim
+                        local target=origin[victim]
+                        if b.reverse then
+                            target=target:Lerp(origin[side],ease(a*3.8))
+                            x=-x
+                        end
+                        if hit<b.hitstopMs then times={t-hit/1000,t-hit/1000} end
+                        if g=="lag" or g=="pixel" then
+                            times[dst]=math.floor(t*4)/4
+                            origin[dst]*=C(.7*sin(times[dst]*22),0,0)
+                        end
+                        cut=full and not roam and b.cutawayScene~=nil and age>=490 and age<490+b.cutMs
+                        if cut and g=="room" then
+                            location=base*C(0,110,0)
+                            origin[dst]=location*C(x,0,0)
+                            target=origin[dst]
+                        end
+                        if g=="room" and not cut then
+                            fx:burst(target,u,"FFD340",8)
+                        elseif distance<=45 or not b.cutawayScene then
+                            fx:gag(g,target,a,u,poses[dst],spec.parodyMappings[1])
+                        else
+                            comic=calls[g] or "HIT!"
+                        end
+                        fx:venue(target,self.venue,1-force)
+                        poses[dst].lean=-x*.085*force+ (g=="cry" and sin(t*30)*.12 or 0)
+                        local recoil=math.sin(math.min(1,a*2.4)*pi)*math.exp(-a*2.4)
+                        if not cut then
+                            origin[dst]*=C(x*.36*recoil,.42*recoil,0)
+                            poses[dst].bend=.76*force
+                            poses[dst].arm=.53*force
+                        end
+                        if side~=dst then
+                            poses[side].arm=1.31*force+.22*u
+                            poses[side].lean=-x*.047*force
+                        end
+                        if full and (force>.1 or cut or tier==2) then
+                            comic=b.reverse and "REVERSE!" or calls[g] or (spec.parodyMappings[1] and spec.parodyMappings[1].parodyName) or "HIT!"
+                        end
+                        if full then
+                            zoom=(50-key.fov)*force
+                            shake=key.shakeAmp*force*(d.block and .85 or 1)
+                            roll=math.rad(key.dutchDeg)*force
+                            flash=hit<b.impactFrames*1000/60 and tier or 0
+                            if cut then
+                                eye=V(x*.77,5.6,g=="room" and 15 or 13)
+                                look=V(x,3,0)
+                            else look=V(x*.64*force,1.8+force,0) end
+                        end
+                        if u>.82 and self.tagAt<k then self.tagAt=k self.audio:cue("crowd",.31) end
                     end
-                    if full then
-                        zoom=(50-key.fov)*force
-                        shake=key.shakeAmp*force*(d.block and .85 or 1)
-                        roll=math.rad(key.dutchDeg)*force
-                        flash=hit<b.impactFrames*1000/60 and tier or 0
-                        if cut then
-                            eye=V(x*.77,5.6,g=="room" and 15 or 13)
-                            look=V(x,3,0)
-                        else look=V(x*.64*force,1.8+force,0) end
+                    -- Hold both performers, the floor and the living illustration in the same shot.
+                    if g~="room" or not cut then
+                        eye=V(0,5.4,17.7)
+                        look=V(0,2.53,0)
+                        zoom=math.min(zoom,3.4)
+                        roll=roll*.47
+                        if hit>=0 and page.object=="door" then
+                            origin[victim]*=C(-x*math.sin(math.pi*u),-8*math.sin(math.pi*u)^4,0)*A(0,math.pi*2*u,0)
+                        end
+                        if page.object=="bin" and u0>.53 then
+                            local bounce=sin(pi*(u0-.53)/.47)
+                            origin[victim]*=C(.31*x*bounce,1.13*bounce,0)*A(0,0,-.36*bounce)
+                        end
+                        Art.draw(fx,base,page,u0,side,self.low)
+                        if page.object=="crowd" then rise=sin(u0*pi) end
+                        if (page.action=="slam" or page.action=="split" or (k==#spec.beats and tier>=4)) and hit>=0 then
+                            fracture=sin(pi*u)*(full and 1 or .24)
+                            if full then Art.fracture(fx,base,page,u,tier/5) end
+                        end
+                        comic=not roam and page.label~="" and page.label.."!" or nil
+                        if not roam then cut=false end
                     end
-                    if u>.82 and self.tagAt<k then self.tagAt=k self.audio:cue("crowd",.31) end
                 end
-                -- Hold both performers, the floor and the living illustration in the same shot.
-                if g~="room" or not cut then
-                    eye=V(0,5.4,17.7)
-                    look=V(0,2.53,0)
-                    zoom=math.min(zoom,3.4)
-                    roll=roll*.47
-                    if hit>=0 and page.object=="door" then
-                        origin[victim]*=C(-x*math.sin(math.pi*u),-8*math.sin(math.pi*u)^4,0)*A(0,math.pi*2*u,0)
-                    end
-                    if page.object=="bin" and u0>.53 then
-                        local bounce=sin(pi*(u0-.53)/.47)
-                        origin[victim]*=C(.31*x*bounce,1.13*bounce,0)*A(0,0,-.36*bounce)
-                    end
-                    Art.draw(fx,base,page,u0,side,self.low)
-                    if page.object=="crowd" then rise=sin(u0*pi) end
-                    if (page.action=="slam" or page.action=="split" or (k==#spec.beats and tier>=4)) and hit>=0 then
-                        fracture=sin(pi*u)*(full and 1 or .24)
-                        if full then Art.fracture(fx,base,page,u,tier/5) end
-                    end
-                    comic=not roam and page.label~="" and page.label.."!" or nil
-                    if not roam then cut=false end
-                    if k~=self.drawn or self.artId~=spec.barId then
-                        self.drawn=k
-                        self.artId=spec.barId
-                        self.show:SetAttribute("BarId",spec.barId)
-                        self.show:SetAttribute("Clause",k)
-                        self.show:SetAttribute("Scene",page.object.."."..page.action)
-                    end
+                if k~=self.drawn or self.artId~=spec.barId then
+                    self.drawn=k
+                    self.artId=spec.barId
+                    self.show:SetAttribute("BarId",spec.barId)
+                    self.show:SetAttribute("Clause",k)
+                    self.show:SetAttribute("Scene",page.object.."."..page.action)
                 end
                 local pose=poses[side]
                 local phase=if hit<0 then age/240*pi*.5 else pi*.5+math.min(1,a*1.24)*pi*.5
@@ -337,17 +392,19 @@ function B:step(dt)
                 pose.feeling=d.direction.mood
                 pose.gesture=motion.move
                 pose.power=kick
-                pose.swing=.18*math.sin(2*pi*u0+motion.accent)
+                pose.swing=pose.swing or .18*math.sin(2*pi*u0+motion.accent)
                 pose.bend=(pose.bend or 0)+.22*kick
                 break
             end
         end
     end
     for i,rig in ipairs(self.rigs) do
-        local head=rig:pose(origin[i],times[i],s and s.active==i,poses[i])
+        local performing=d and d.side==i and s and s.phase=="Drop"
+        if performing and self.audio.ready and not self.audio.silentVoice then poses[i].mouth=self.audio.mouth end
+        local head=rig:pose(origin[i],times[i],performing,poses[i])
         if d and d.side==i and caption then speechPos=head+V(0,1.72,0) end
     end
-    self.room:step(base,t,s~=nil,host,hostTime,rise)
+    self.room:step(base,t,s~=nil,host,hostTime,rise,self.audio.mouth)
     self:deform(t,force,wave,fracture)
     fx:finish()
     gui:impact(comic,cut,full and not roam and force or 0,t)
@@ -360,14 +417,31 @@ function B:step(dt)
         self.ink.TintColor=flash>=4 and Color3.fromRGB(255,93,106) or Color3.fromRGB(210,248,255)
     end
     if roam then
+        self.shot=nil
         if cam.CameraType~=Enum.CameraType.Custom then cam.CameraType=Enum.CameraType.Custom cam.FieldOfView=70 end
     else
         cam.CameraType=Enum.CameraType.Scriptable
         local ratio=cam.ViewportSize.X/math.max(1,cam.ViewportSize.Y)
-        if ratio<1.5 then look+=V(0,(1.5-ratio)*1.7,0) end
+        if ratio<1.5 and not viewing then look+=V(0,(1.5-ratio)*1.7,0) end
         if ratio<1.22 then eye=V(eye.X,eye.Y,eye.Z*1.22/ratio) end
+        -- Smooth motion within a shot only. Never interpolate through a cutaway or another stage.
+        local target=location*CFrame.lookAt(eye,look)*A(0,0,roll)
+        local weight=1-math.exp(-math.min(dt,.12)*(full and 17 or 13))
+        if viewing and d.take.camera==10 and not d.snap and t-d.at>=d.spec.durationMs*.00045 then
+            self.shot=nil
+            d.snap=true
+        end
+        if self.shot and (self.shot.Position-target.Position).Magnitude<9 and self.wasCut==cut then
+            target=self.shot:Lerp(target,weight)
+            zoom=self.lens+(zoom-self.lens)*weight
+        end
+        self.shot,self.lens,self.wasCut=target,zoom,cut
         cam.FieldOfView=50-zoom
-        cam.CFrame=location*CFrame.lookAt(eye,look)*A(0,0,roll)*C(shake*.19*sin(t*119),shake*.15*cos(t*87),0)
+        cam.CFrame=target*C(shake*.13*sin(t*46),shake*.10*cos(t*37),0)
+        if viewing and cut then
+            local offset=V(0,.45,0)
+            fx:clearFaces(cam.CFrame.Position,self.rigs[1].mouth.CFrame.Position+offset,self.rigs[2].mouth.CFrame.Position+offset)
+        end
     end
     gui:overhead(speechPos,if cut or not roam then nil else caption)
     if gui.preview and host then caption=R.announce(s.fighters[host]) end

@@ -8,7 +8,7 @@ local stage=player.PlayerGui:WaitForChild("BARBREAK")
 local result=Instance.new("StringValue")
 result.Name="StemCheck"
 result.Parent=stage
-local names={"HostBus","DeliveryPitch","CrowdBus","Bed","808"}
+local names={"HostBus","DeliveryPitch","CrowdBus","Bed","MusicBus","Transient"}
 local analyzers,wires,stats={},{},{}
 for _,name in ipairs(names) do
     local a=Instance.new("AudioAnalyzer")

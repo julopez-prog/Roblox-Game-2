@@ -9,6 +9,7 @@ local Judge=require(script.Parent.AIJudgeService)
 local S=require(shared.Season)
 local C=require(script.Parent.Career)
 local D=require(shared.Delivery)
+local Sheet=require(shared.ShotList)
 local Culture=require(script.Parent.Culture)
 local Director=require(script.Parent.Director)
 local nearby,roaming={},{}
@@ -251,6 +252,8 @@ local function drop(s,line,time)
     s.drop.topic=line.topic
     s.drop.detail=line.sub
     s.drop.culture=line.culture
+    local take=Sheet.get(spec,line.culture)
+    s.pending.choreography=take and take.chant
     s.drop.direction=D.vary(D.plan(spec,line.prop),previous,own)
     s.delivery,a.delivery=s.drop.direction,s.drop.direction
     if a.p and not line.timeout then
@@ -273,8 +276,8 @@ local function drop(s,line,time)
         send(a.p,"Profile",q)
     end
     -- Resolve reactions after the audience window. Automated noise never contributes to scoring.
-    s.pending.reply=s.drop.at+math.max(1.55,spec.durationMs/1000-.55)
-    phase(s,"Drop",R.lead+spec.durationMs/1000+1.05)
+    s.pending.reply=s.drop.at+spec.durationMs/1000+.06
+    phase(s,"Drop",R.lead+spec.durationMs/1000+1.86)
     cast(s,"Bar",s.drop)
     if R.useAI then
         local packet=s.drop
@@ -489,7 +492,7 @@ local function step(s,t,dt)
         local h=s.pending
         local negative=count(h.wacks)>count(h.audience)*.5
         local funny=s.drop.direction.mood==2 or h.line.topic==5
-        local response=negative and 6 or funny and 3 or count(h.cheers)>0 and 1 or h.line.tier>=4 and 2 or 4
+        local response=negative and 6 or count(h.cheers)>0 and 1 or h.choreography or funny and 3 or h.line.tier>=4 and 2 or 4
         if response==s.lastReply and not negative then response=response==1 and 5 or 1 end
         h.chant=response
         cast(s,"WarmChant",response)

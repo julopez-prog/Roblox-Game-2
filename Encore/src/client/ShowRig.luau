@@ -90,18 +90,26 @@ function Rig:pose(origin,time,perform,pose)
     local g=pose.gesture or 1
     local arc=({1.4,.7,2.6,.55,1.03,2.23})[g]
     local lift=({-.55,-1.26,.05,-.3,-.22,.03})[g]
+    if pose.hold then power=math.max(power,pose.hold) end
     if power>0 then swing=arc*power end
     if g==5 then bob+=power*.18 end
+    local shrug,fold,inspect=pose.shrug or 0,pose.fold or 0,pose.inspect or 0
     local body=origin*C(s*.09*sway,2.96+bob-.32*bend,0)*A(.04*beat+.14*bend,pose.street and .08*sway or s*(.48+.1*sway+.11*swing),pose.lean or -.04*sway)
     local expression=pose.feeling or 1
     local tilt=({-.06,.04,.16,-.1,-.17,.08})[expression]
-    local head=body*C(0,1.92,0)*A(.05*beat+tilt*power,pose.street and 0 or s*.19,sway*.06+(pose.swing or 0))
-    local voice=perform and math.abs(sin(time*18)*cos(time*7)) or 0
+    local head=body*C(0,1.92,0)*A(.05*beat+tilt*power+(pose.nod or 0)+inspect*.27,pose.street and 0 or s*.19,sway*.06+(pose.swing or 0))
+    local voice=perform and (pose.mouth or math.abs(sin(time*18)*cos(time*7))) or 0
     self.mouth.Size=V(.56+.08*power,.11+(.26+.09*power)*voice,.09)
-    local joints={Body=body,Head=head,L=origin*C(.61,2,0)*A(pose.step or 0,0,.126),
-        R=origin*C(-.61,2,0)*A(-(pose.step or 0),0,-.126),
+    local joints={Body=body,Head=head,L=origin*C(.61,2,0)*A(pose.seated and -1.36 or (pose.step or 0),0,.126),
+        R=origin*C(-.61,2,0)*A(pose.seated and -1.36 or -(pose.step or 0),0,-.126),
         Mic=body*C(s*1.38,.7,0)*A(pose.street and (pose.step or 0) or perform and -1.18+.08*beat or -.35+.12*beat,s*.15,s*.1),
         Free=body*C(-s*1.31,.67,0)*A(pose.street and -(pose.step or 0) or -.35+.18*sway+lift*power,s*(pose.swing or 0),-s*(.28+swing))}
+    if shrug>0 then joints.Free*=C(0,shrug*.35,0)*A(0,0,-s*1.13*shrug) end
+    if inspect>0 then joints.Mic*=A(-.79*inspect,0,0) end
+    if fold>0 then
+        joints.Free*=A(-.62*fold,0,s*.68*fold)
+        joints.Mic*=A(-.62*fold,0,-s*.68*fold)
+    end
     local elbow=joints.Mic*C(0,-.95,0)
     local grip=perform and body*C(s*.81,1.07+.06*beat,1.48) or elbow*C(-s*.12,-.74,.58)
     local function between(a,b)
@@ -119,7 +127,10 @@ function Rig:pose(origin,time,perform,pose)
         p.CFrame=joints[k]*offset
         local scale=k=="Body" and (pose.heavy or 1) or 1
         if scale~=self.scale and k=="Body" then p.Size=row[4]*scale end
-        if k=="Head" and row[4].X==2.05 then p.Color=pose.tint or row[5] end
+        if k=="Head" and math.abs(row[4].X-2.05)<.001 then p.Color=pose.tint or row[5] end
+        if k=="Head" and (math.abs(row[4].X-.15)<.001 or math.abs(row[4].X-.41)<.001) then
+            p.Size=row[4]*V(1,1-.89*(pose.blink or 0),1)
+        end
     end
     self.scale=pose.heavy or 1
     return head.Position

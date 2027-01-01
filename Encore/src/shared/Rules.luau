@@ -1,7 +1,10 @@
 -- Data only. Indices are stable network IDs.
 local R = {
     premiumPassId = 0, -- optional early unlock of Mint chip only
-    music = "", -- rbxassetid://... after importing audio/AfterHours.wav
+    music = "", -- approved rbxassetid:// for RoundhouseMenu
+    audioIds = {Turnstile="", Skyline="", AfterHours="", Whip="", Crack="", Cheers="", Murmur="", Laugh="", Roar=""},
+    stageMusic = {"Turnstile","Skyline","RoundhouseMenu","AfterHours"},
+    studioAudio = true, -- audio/Install-StudioAudio.ps1 supplies local previews
     rounds=6, intro=5.6,
     tones={"Arena roar","Smooth radio","Quick fire","Grand final"},
     praise={"Straight up","Hype me","Legend status","Max glaze"},
@@ -44,8 +47,8 @@ function R.eligible(seen,elapsed)
 end
 function R.announce(f)
     local i=f.tone or 1
-    local title=({"Make some noise","A warm welcome","Get loud","All rise"})[i]
-    local endline=({""," Give it up!"," The beat bows down!"," The reason microphones exist!"})[f.praise or 4]
+    local title=({"Yo! Let me hear it","Show some love","Get loud","On your feet"})[i]
+    local endline=({""," Here we go!"," This stage is theirs!"," The reason microphones exist!"})[f.praise or 4]
     return title.." for "..f.name..", from "..f.city.."!"..endline
 end
 return R

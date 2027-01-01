@@ -222,6 +222,12 @@ local function lookup(word)
     if c:match("^you called that ") and not bank[c] then return bank["you called that easy win"] end
     return bank[c]
 end
+-- The set belongs to the full TV setup, not just the isolated "24/7"
+-- beat. Avoid matching unrelated food lines, tags and topic callbacks.
+function Story.inLounge(spec)
+    local first=spec.beats[1].clause:lower()
+    return first=="you watch reruns" or first=="you stream all week" or first=="that couch knows your name"
+end
 function Story.plan(spec,id)
     local pages={}
     local hash=0

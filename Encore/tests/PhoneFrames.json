@@ -1,0 +1,17 @@
+{
+  "p50": 16.613099724054337,
+  "seconds": 95.00938240000687,
+  "p99": 25.366000831127167,
+  "frames": 5653,
+  "longest": 0,
+  "p95": 19.0373994410038,
+  "viewport": "735, 413",
+  "silent": 0,
+  "tracks": {
+    "Turnstile": 1677,
+    "Skyline": 1356,
+    "AfterHours": 684,
+    "RoundhouseMenu": 2045
+  },
+  "over33": 26
+}

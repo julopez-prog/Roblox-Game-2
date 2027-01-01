@@ -16,29 +16,37 @@ local function tour()
     root.Anchored=true
     local a={name="Tempo",entry=1,style=2,city="Metro Bay",crew="South",record="12 - 3",look=3}
     local b={name="Static",entry=2,style=7,city="West Pier",crew="North",record="9 - 2",look=5}
+    local G=require(game.ServerScriptService.BarBreak.TopicRoastGenerator)
+    local lines={{1,3,3},{5,1,8},{4,1,1},{6,2,7},{2,1,3},{3,1,6}}
     for i=1,6 do
         local n=({1,2,3,4,1,2})[i]
         local v=R.venues[n]
         root.CFrame=R.frame(n,4)*CFrame.new(0,0,25)
         a.entry=i*2-1
         b.entry=i*2
+        a.tone,b.tone=i%4+1,(i+1)%4+1
+        a.praise,b.praise=i%4+1,4
+        local spitter=i%2+1
         local function state(phase,t,side)
             local now=workspace:GetServerTimeNow()
-            r:FireClient(p,"State",{phase=phase,i=n,turn=phase=="Walkout" and 0 or 1,active=1,side=side,started=now,
+            r:FireClient(p,"State",{phase=phase,i=n,turn=phase=="Walkout" and 0 or 1,active=spitter,side=side,started=now,
                 deadline=now+t,tempo=now,first=1,eligible=true,fighters={a,b}})
         end
         state("Walkout",R.intro*2,1)
         task.wait(R.intro*2+.05)
-        if i==1 or i==3 then
-            local pick=i==1 and "Oh fudge, you dropped the punch before the judge!" or S.current()[3]
-            local spec=T.compile(pick,3,"scheme","tour",1,2)
-            local duration=R.lead+spec.durationMs/1000+.35
-            local side=i==1 and 1 or 0
-            state("Drop",duration,side)
-            r:FireClient(p,"Bar",{spec=spec,at=workspace:GetServerTimeNow()+R.lead,side=1,bonus=true})
-            task.wait(duration)
-            if side==0 then state("Vote",3,0) task.wait(3) end
-        end
+        local row=lines[i]
+        local line=G.options(row[1],row[2],row[3],"T")[1]
+        local spec=T.compile(line.text,line.tier,R.types[line.kind][4],"tour-"..i,spitter,3-spitter)
+        local duration=R.lead+spec.durationMs/1000+1.86
+        local side=i==3 and 0 or 1
+        state("Drop",duration,side)
+        r:FireClient(p,"Bar",{spec=spec,at=workspace:GetServerTimeNow()+R.lead,side=spitter,bonus=true})
+        task.wait(R.lead+1.51)
+        r:FireClient(p,"WarmChant",i)
+        task.wait(spec.durationMs/1000+.06-1.51)
+        r:FireClient(p,"Reaction",{id=spec.barId,index=i})
+        task.wait(1.8)
+        if side==0 then state("Vote",3,0) task.wait(3) end
         r:FireClient(p,"Exit",{})
         task.wait(.3)
     end

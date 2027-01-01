@@ -1,3 +1,5 @@
+> This file records earlier builds. See the [current animation checks](tests/Animation-checks.md) for this release and the remaining live tests.
+
 # Encore verification  /  six-round edition
 
 ## Studio multiplayer

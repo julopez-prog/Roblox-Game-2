@@ -45,6 +45,14 @@ function H.new(remote)
     end
     self.vfx.Visible=false
     self.comic=text(root,"",578,126,344,74,51,lime)
+    local plaque=text(root,"",40,79,214,26,15,lime)
+    plaque.TextScaled=true
+    self.slate=plaque
+    plaque.BackgroundTransparency=.12
+    plaque.BackgroundColor3=Color3.fromHex(ink)
+    plaque.TextStrokeTransparency=.66
+    plaque.Visible=false
+    plaque.ZIndex=4
     self.comic.Font=Enum.Font.Bangers
     I.make("UIStroke",self.comic,{Thickness=3,Color=Color3.fromHex(ink)})
     self.comic.Rotation=-9

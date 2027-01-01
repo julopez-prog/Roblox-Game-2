@@ -22,13 +22,13 @@ local function perform()
     now=workspace:GetServerTimeNow()
     local spec=T.compile(line.text,4,"haymaker","recycle",2,1)
     local delay=R.lead+spec.durationMs/1000
-    wire:FireClient(p,"State",{phase="Drop",i=1,turn=9,active=2,side=1,started=now,deadline=now+delay+1,tempo=now,first=2,fighters=f,row={}})
+    wire:FireClient(p,"State",{phase="Drop",i=1,turn=9,active=2,side=1,started=now,deadline=now+delay+1.86,tempo=now,first=2,fighters=f,row={}})
     wire:FireClient(p,"Bar",{ai=true,spec=spec,at=now+R.lead,side=2})
     task.wait(R.lead+1.54)
     wire:FireClient(p,"WarmChant",2)
-    task.wait(delay-R.lead-1.54-.55)
+    task.wait(delay-R.lead-1.54+.06)
     wire:FireClient(p,"Reaction",{id="recycle",index=2})
-    task.wait(1.56)
+    task.wait(1.8)
 end
 local ok,err=pcall(perform)
 r.Anchored=false r.CFrame=cf

@@ -1,4 +1,4 @@
-"""Check the saved Studio place against the 26 sources without starting a client."""
+"""Check the saved Studio place against the sources without starting a client."""
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
@@ -21,5 +21,8 @@ for item in xml.iter("Item"):
     assert path not in seen, filename
     assert source.strip() == path.read_text(encoding="utf-8-sig").strip(), filename
     seen.add(path)
-assert seen == expected and len(seen) == 26, expected - seen
-print("PASS 26 matching scripts in the saved place")
+assert seen == expected and len(seen) == 28, expected - seen
+for name,container in [('ShotList','ReplicatedStorage'),('Cinema','StarterPlayer')]:
+    parent=xml.find(f'.//Item[@class="{container}"]')
+    assert any(item.findtext('./Properties/string[@name="Name"]')==name for item in parent.iter('Item')),name
+print(f"PASS {len(seen)} matching scripts in the saved place")

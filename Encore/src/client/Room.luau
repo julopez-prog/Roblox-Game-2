@@ -69,13 +69,14 @@ function Room:faces(t)
         if f.image.Visible then f.image.Image=self.cache[id] end
     end
 end
-function Room:react(index,t)
+function Room:react(index,t,style)
+    self.style=index~=6 and style or nil
     self.cry=index
     self.start=t
     self.call.Text=cries[index]
     self.call.TextColor3=Color3.fromHex(index==6 and "FF6758" or "FFDF21")
 end
-function Room:step(base,t,show,host,age,rise)
+function Room:step(base,t,show,host,age,rise,mouth)
     self:faces(t)
     local dt=self.start and t-self.start or 10
     local k=self.cry
@@ -88,19 +89,47 @@ function Room:step(base,t,show,host,age,rise)
         local z=i>6 and -6.6 or -4.7
         local col=(i-1)%6
         local x=(col-2.5)*2.78+(i>6 and 1 or -.45)
-        local a=math.clamp((dt-(i%4)*.065)/1.08,0,1)
+        local style=self.style
+        local delay=(i%4)*.065
+        if style==1 or style==7 or style==11 then delay=col*.048 end
+        if style==5 or style==13 then delay=i>6 and 0 or .23 end
+        local a=math.clamp((dt-delay)/1.08,0,1)
         local r=sin(pi*a)
         local spring=math.abs(sin(a*pi*(k==3 and 5 or 2)))
         local jump=r*(k==6 and -.32 or k==3 and .45*spring or .6+spring*.74)
         local tilt=r*(k==6 and .34*cos(a*19) or k==3 and sin(a*22)*.46 or .18*sin(i))
         local y=(i>6 and 5.22 or 3.88)+jump+sin(t*5+i)*.1+(rise or 0)*(1.7+sin(i))
-        local cf=base*C(x,y,z)*A(k==2 and -.35*r or 0,-x*.032,tilt)
+        local turn=-x*.032
+        local lean=k==2 and -.35*r or 0
+        local hand=0
+        if style==3 or style==15 then y-=.78*r lean=.34*r
+        elseif style==5 or style==11 or style==19 or style==22 or style==23 or style==24 then lean+=r*(.38+.27*sin(a*24))
+        elseif style==10 then lean-=.68*r
+        elseif style==9 or style==21 or (style==13 and i>6) then y+=.92*r
+        elseif style==20 then y-=.44*spring
+        elseif style==2 or style==6 or style==12 then hand=r*math.abs(sin(a*math.pi*(style==2 and 1 or 2)))*1.26 end
+        if self.block then
+            local n,u=self.block.id,self.block.u
+            local h=sin(math.pi*u)
+            local ripple=sin(math.pi*math.clamp(2*u-col*.16,0,1))
+            if n==1 and i==3 then hand=h*1.9 y+=h
+            elseif n==2 then hand=ripple*1.9 turn+=ripple*.93
+            elseif n==3 then y-=ripple*1.46 lean+=ripple*.76
+            elseif n==4 and (i==3 or i==4) then turn+=sin(4*math.pi*u)*.99 y+=.48*h
+            elseif n==5 and i>6 then y+=1.23*h hand=h
+            elseif n==6 then turn+=h*.9 hand=h*.74
+            elseif n==7 and i==4 then y+=2.73*h
+            elseif n==8 then y+=ripple hand=1.7*ripple
+            elseif n==9 and (i==3 or i==4) then hand=h*1.3
+            elseif n==10 then lean+=sin(u*8)*.72 hand+=h end
+        end
+        local cf=base*C(x,y,z)*A(lean,turn,tilt)
         f.head.CFrame=cf
         f.hair.CFrame=cf*C(0,.78,0)*A(0,0,.13*sin(i))
         f.body.CFrame=cf*C(0,-1.7,0)
         f.legs.CFrame=cf*C(0,-3.59,0)
         f.patch.CFrame=cf*C(0,-1.59,.58)*A(0,0,.77)
-        local wave=(k==6 and -.44 or 1.7)*r+sin(t*6+i)*.21+(rise or 0)
+        local wave=hand+(k==6 and -.44 or 1.7)*r+sin(t*6+i)*.21+(rise or 0)
         f.left.CFrame=cf*C(-1,-1.27,0)*A(0,0,-.7-wave)*C(0,-.61,0)
         f.right.CFrame=cf*C(1,-1.27,0)*A(0,0,.66+wave)*C(0,-.61,0)
         if r>.01 or f.speaking then
@@ -111,7 +140,7 @@ function Room:step(base,t,show,host,age,rise)
     if host then
         local d=host==1 and 1 or -1
         self.emcee:pose(base*C(d*2.7,0,.1)*A(0,-d*.9,0),t,age>.34,
-            {gesture=age<2 and 1 or 6,power=.82+.24*sin(t*6),swing=.12*sin(t*7)})
+            {mouth=mouth,gesture=age<2 and 1 or 6,power=.82+.24*sin(t*6),swing=.12*sin(t*7)})
         self.hostOut=true
     elseif self.hostOut~=false then
         self.emcee:pose(base*C(0,-150,0),t,false,{})
@@ -131,6 +160,11 @@ function Room:remove(p)
 end
 function Room:walk(on,t)
 
+    -- Keep local motion at display frequency. Stationary stage viewers need only
+    -- periodic roster checks, plus immediate changes when switching camera mode.
+    if not on and self.on==false and t<self.nextRoster then return end
+    self.on=on
+    self.nextRoster=t+.12
     local user=Players.LocalPlayer
     local here=user.Character and user.Character:FindFirstChild("HumanoidRootPart")
     for _,p in ipairs(Players:GetPlayers()) do
@@ -170,7 +204,11 @@ function Room:walk(on,t)
         local jump=hum.FloorMaterial==Enum.Material.Air
         local h=hum.HipHeight+root.Size.Y/2
         if hum.RigType==Enum.HumanoidRigType.R6 then h+=2 end
-        local stride=sin(t*11)*speed
+        local dt=math.clamp(t-(w.time or t),0,.1)
+        w.time=t
+        w.speed=(w.speed or speed)+(speed-(w.speed or speed))*(1-math.exp(-15*dt))
+        w.phase=((w.phase or 0)+dt*(7+4*w.speed))%(2*pi)
+        local stride=sin(w.phase)*w.speed
         w.rig:pose(root.CFrame*C(0,-h+.12*math.abs(stride),0)*A(0,pi,0),t,false,
             {street=true,step=jump and .52 or .68*stride,arm=jump and 1.24 or .1,lean=.04*stride})
     end

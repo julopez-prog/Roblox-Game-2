@@ -275,7 +275,15 @@ local function model(k,b,o,t,u,shade)
         else b(.36,.69,.6,1.06,k=="paint" and P or B,-.45) end
     else error("Missing storyboard model "..k) end
 end
-function M.draw(fx,base,page,u,side,low)
+-- Independent prop transform for the second actor in a visual gag.
+function M.icon(fx,cf,k,u,s)
+    local function b(x,y,w,h,c,a,z,d,shape)
+        fx:draw(cf*C(s*x,s*y,s*(z or 0))*A(0,0,a or 0),s*w,s*h,s*(d or .17),c,shape)
+    end
+    local function o(x,y,w,c,z) b(x,y,w,w,c,0,z,w,ball) end
+    model(k,b,o,u,u,0)
+end
+function M.draw(fx,base,page,u,side,low,path)
     local k,act=page.object,page.action
     local d=side==1 and 1 or -1
     local q=page.seed
@@ -289,6 +297,12 @@ function M.draw(fx,base,page,u,side,low)
     elseif act=="launch" or act=="rise" then y+=3*(u-.5) r+=.26*d*u
     elseif act=="dance" or act=="laugh" then y+=.69*math.abs(sin(t*9)) r=.48*sin(t*16)
     elseif act=="wave" then x+=1.5*sin(t*5) r+=.49*cos(t*6)
+    elseif act=="sleep" and k=="remote" then
+        local fall=cap((u-.47)*2.15)
+        r+=1.52*fall
+        x+=d*1.16*fall
+        y+=.65*bounce-2.4*fall*fall
+        z-=.82*fall
     elseif act=="sleep" or act=="bow" then r+=1.29*bounce y-=bounce
     elseif act=="shake" or act=="deny" then x+=.22*sin(t*35) r+=.15*cos(t*22)
     elseif act=="spin" then r+=pi*2*u*d
@@ -298,6 +312,13 @@ function M.draw(fx,base,page,u,side,low)
     elseif act=="exit" then x+=d*u^3*5 r+=u*u*1.4
     elseif act=="buffer" then x+=math.floor(sin(t*15)*2)*.32
     elseif act=="fume" or act=="burn" then y+=.34*sin(14*t)
+    end
+    if path then
+        scale*=path.scale or 1
+        x=(path.x or 0)+x*.24
+        y=(path.y or 3.65)+(y-3.65)*.22
+        z+=path.z or 0
+        r=r*.34+(path.roll or 0)
     end
     local loc=base*C(x,y,z)*A(.09,.43*sin(t*4+(q%97)*.03),r)
     local n=0
@@ -317,6 +338,12 @@ function M.draw(fx,base,page,u,side,low)
     elseif act=="freeze" then
         for j=-2,2 do b(j*.53,-.58,.48,1.19+cos(j),B,.1*j,.8) end
     elseif act=="sleep" then
+        if k=="remote" then
+            local drop=cap((u-.13)*4.2)
+            local mask=.57+1.65*(1-drop)^2
+            b(0,mask,1.71,.74,P,0,.51)
+            for j=-1,1,2 do b(.39*j,mask,.41,.1,K,.17*j,.63) end
+        end
         for j=-1,1 do b(1.21,1+j*.36,.74,.14,W,j==0 and .73 or 0,.9) end
     elseif act=="fume" or act=="burn" then
         for j=-1,1 do o(j*.71,1+(t*2+j*.31)%1,.54,act=="fume" and G or O) end

@@ -11,7 +11,7 @@ local function signal()
 end
 local Players={PlayerAdded=signal(),PlayerRemoving=signal(),GetPlayers=function() return {} end}
 local Run={Heartbeat=signal()}
-local game={GameId=0,ReplicatedStorage={BarBreak={Delivery="../src/shared/Delivery",Season="../src/shared/Season",Rules="../src/shared/Rules",Topics="../src/shared/Topics",Timeline="../src/shared/Timeline"}}}
+local game={GameId=0,ReplicatedStorage={BarBreak={ShotList="../src/shared/ShotList",Delivery="../src/shared/Delivery",Season="../src/shared/Season",Rules="../src/shared/Rules",Topics="../src/shared/Topics",Timeline="../src/shared/Timeline"}}}
 function game:GetService(k) return ({Players=Players,RunService=Run})[k] end
 local script={Parent={Director="stub",Culture="../src/server/Culture",Career="../src/server/Career",TopicRoastGenerator="../src/server/TopicRoastGenerator",AIJudgeService="../src/server/AIJudgeService"}}
 local now=100

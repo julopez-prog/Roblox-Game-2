@@ -46,7 +46,11 @@ function T.compile(raw,tier,kind,id,a,b,previous)
         local reverse=gag=="reverse"
         local visual=if reverse then (previous or (i>1 and spec.beats[i-1].vfxPresets[1]) or "strike") else gag
         local cut=if gag=="room" then "LIVING_ROOM_TIMELAPSE" elseif i==#clauses and tier>=3 then "NEWS_BROADCAST" else nil
-        local length=math.max(math.floor(3250/#clauses),1150,cut and (p[6]+630) or 0)
+        -- Keep each pictured idea on screen long enough to say it. The final
+        -- pause creates room for the punchline before the audience can answer.
+        local _,words=c:gsub("%S+","")
+        local spoken=words*275+(i==#clauses and 245 or 120)
+        local length=math.max(math.floor(3250/#clauses),1150,spoken,cut and (p[6]+630) or 0)
         local hold=math.floor(p[1]*1000/60+.5)
         local cue=cues[gag] or "thud"
         local beat={clause=c,rigMorphs=if visual=="heavy" then {{bone="Torso",scale={2.4,2.4,2.4}}} else {},

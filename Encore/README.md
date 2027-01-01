@@ -2,11 +2,11 @@
 
 ![Microphone monument in the hub](../Media/Center.jpg)
 
-[Watch the Studio replay](../Media/Showcase.mp4) · [Four-client verification](QA.md) · [Every line and action](../Research/Culture/Choreography.csv)
+[Animation guide](../BARBREAK-Encore-Animation-Guide.pdf) · [Current checks and open Play tests](tests/Animation-checks.md) · [Watch the earlier Studio replay](../Media/Showcase.mp4) · [Earlier four-client verification](QA.md) · [Original choreography data](../Research/Culture/Choreography.csv)
 
 ## Play a round
 
-1. Open [BARBREAK-Encore.rbxlx](BARBREAK-Encore.rbxlx) in Roblox Studio. Press **Play** to start the character, HUD, sound and camera. The file includes 26 scripts and the plaza.
+1. Open [BARBREAK-Encore.rbxlx](BARBREAK-Encore.rbxlx) in Roblox Studio. Press **Play** to start the character, HUD, sound and camera. The file includes 28 scripts and the plaza.
 2. Tap **Quick Battle** for first mic against a bot. To customize your entrance, choose a stage first. Pick a style, go-to line, entrance, crew, hometown, host voice, hype level and street look. Try **Max glaze** for the biggest introduction. The gold-hatted host introduces one player at a time. Practice Dojo adjusts difficulty as you play.
 3. On your turn, tap **Remix** and pick a category to see six lines. Or try **Gaming & Tech → Lag / Ping**. Select a line on yellow. You have 16 seconds including navigation. A missed turn auto-plays a line with a penalty. While your rival picks, try three **Focus** taps to soften camera shake.
 4. After six rounds (12 turns), eligible audience members have 15 seconds to vote. With no eligible voters the rubric decides immediately. Ties in votes use the same rubric. A tied score is a draw. Choose **Rematch** within 12 seconds. Both human rivals must agree.
@@ -14,6 +14,12 @@
 6. For human play, start **Server & Clients** in Studio with three players. Have one pick **Find a rival**, a second **Challenge**, and the third **Watch live**. Stay in range for half the match to vote. Try **Cheer** or **Wack** in the first 1.5 seconds of a bar. Only one reaction counts per viewer and bar. Boos require more than half of the seated audience at the start of a bar to choose Wack. Check [QA](QA.md) before publishing.
 
 The comic menu includes a microphone locker, achievements, help and separate controls for camera effects, music, voice and sound effects. Use landscape orientation on phones.
+
+## Cinematics
+
+ShotList maps game text or a Remix ID to its guide entry. Cinema samples the scene from the server clock. Public-stage previews follow the active cut automatically. A seated spectator can choose **Walk** to keep control. Low effects retains the main action and drops secondary copies. Both MCs return to the venue for the crowd reply.
+
+Use the [single-session tour instructions](tests/Animation-checks.md) to check all four stages with one local Studio session. The first and second MC are articulated stage rigs.
 
 ## Playing the joke
 
@@ -34,11 +40,14 @@ Every accepted line gets an immediate server plan. **Timeline** divides it into 
 - English speech uses Roblox AudioTextToSpeech. No live microphone, voice imitation or arbitrary typed lyrics are involved. The lead is 1.25 seconds. Late speech seeks forward. Unavailable or filtered speech leaves the authored caption, motion, beat and cues running. Timing and facial animation are approximate.
 - The local 100 BPM backing uses pitched Roblox sounds, percussion, room ambience and a bass and lead pattern during the show. Heavy impacts briefly duck the beat. It works without an audio upload. Each client listens to one stage. The mixer uses distance and filtering without directional stereo placement.
 
-### Optional production track
+### Studio preview and production audio
 
-1. Preview [Roundhouse MP3](audio/Roundhouse.mp3) or [WAV](audio/Roundhouse.wav). [After Hours](audio/AfterHours.wav) is an alternate. Import the chosen WAV under the experience owner, grant access to the experience and wait for processing.
+Run [Install-StudioAudio.ps1](audio/Install-StudioAudio.ps1) locally to install the ten preview files for the current Studio version. RoundhouseMenu plays on the menu and at the Main Arena. Turnstile, Skyline and AfterHours cover the Club, Rooftop and Dojo. When no track is available the local backing pattern takes over. Only Studio reads the local preview paths. A published experience needs permitted asset IDs in Rules.music and Rules.audioIds.
+
+
+1. Preview [Roundhouse Menu MP3](audio/RoundhouseMenu.mp3) or [WAV](audio/RoundhouseMenu.wav). [After Hours](audio/AfterHours.wav) is an alternate. Import the chosen WAV under the experience owner, grant access to the experience and wait for processing.
 2. Set the empty `music` field in **ReplicatedStorage → BarBreak → Rules** to the approved `rbxassetid://` URI. The local beat is used until the track loads. The WAV has not been uploaded.
-3. Check at least two loop boundaries and alignment with the yellow indicator. The 19.2-second production targets 100 BPM. The optional player runs independently of the gameplay clock. Check the final mix and loudness before release.
+3. Check at least two loop boundaries and alignment with the yellow indicator. The menu loop runs 38.4 seconds and the three stage loops run 19.2 seconds each at 100 BPM. Check the final mix and loudness before release.
 
 ## Progression and measurement
 
@@ -64,9 +73,9 @@ The saved place is ready for local Play. Disk edits require a new sync. Use [Roj
 
 | Source | Roblox service | Contents |
 |---|---|---|
-| src/shared | ReplicatedStorage | Delivery, ParodyResolver, Rules, Season, Story, Timeline, Topics |
+| src/shared | ReplicatedStorage | Delivery, ParodyResolver, Rules, Season, ShotList, Story, Timeline, Topics |
 | src/server | ServerScriptService | Main (Script), AIJudgeService, Career, Culture, Director, Hub, StageManager, TopicRoastGenerator |
-| src/client | StarterPlayer / StarterPlayerScripts | Main (LocalScript), AudioBed, BarToVisualController, Effects, HUD, Illustrate, Ink, Marquee, Props (legacy), Room, ShowRig |
+| src/client | StarterPlayer / StarterPlayerScripts | Main (LocalScript), AudioBed, BarToVisualController, Cinema, Effects, HUD, Illustrate, Ink, Marquee, Props (legacy), Room, ShowRig |
 
 Use ModuleScripts except for the two Main scripts. Remove competing spawns, baseplates and cameras in your blank copy. Keep Workspace streaming disabled for distant previews. Server Main creates the Battle remote and builds the hub if absent. To regenerate the map in a copy, remove the generated BarbreakHub model and its Bloom effect and run `require(game.ServerScriptService.BarBreak.Hub).build()` in Edit. Tests, schemas and research exports stay outside the game.
 
