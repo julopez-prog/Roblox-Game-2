@@ -28,8 +28,11 @@ for path in sorted((root/'src').rglob("*.luau")):
     b=xml.index('</ProtectedString>',a)
     assert start<a<b<end
     text=path.read_text('utf-8-sig')
+    # Studio reads only the first CDATA section of a ProtectedString.
+    if ']]>' in text:
+        raise ValueError(f"{path}: separate adjacent brackets and > with a space for Studio")
     if xml[a:b].strip().removeprefix('<![CDATA[').removesuffix(']]>').strip()==text.strip():continue
-    xml=xml[:a]+'<![CDATA['+text.replace(']]>',']]]]><![CDATA[>')+']]>'+xml[b:]
+    xml=xml[:a]+'<![CDATA['+text+']]>'+xml[b:]
 doc=ET.fromstring(xml)
 seen={(e.findtext('./Properties/string[@name="Name"]'),e.attrib['class']):e.findtext('./Properties/ProtectedString[@name="Source"]') for e in doc.iter('Item') if e.attrib['class'] in ('ModuleScript','LocalScript','Script')}
 for src in (root/'src').rglob('*.luau'):

@@ -142,7 +142,9 @@ function M.render(ui,p)
     elseif page=="setup" then setup(ui,p)
     elseif page=="goals" then
         local n=0
-        for _,g in ipairs(S.goals) do if profile[g[2]]>=g[3] then n+=1 end end
+        for _,g in ipairs(S.goals) do
+            if profile[g[2]] >= g[3] then n+=1 end
+        end
         title(p,"Achievements",n.." / "..#S.goals.." COMPLETE",close)
         for j,g in ipairs(S.goals) do
             local x,y=134+139*((j-1)%5),165+135*math.floor((j-1)/5)

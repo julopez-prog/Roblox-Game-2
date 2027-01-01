@@ -199,7 +199,9 @@ function A:intro(fighters,elapsed)
                 task.wait(.52)
                 if self.token~=current then return end
                 obj.VoiceId=voices[tone]=="3" and "5" or "3"
-                obj.Text="Make some noise for the "..R.styles[f.style][1].." from "..f.city.."!"
+                -- Keep the HUD and street captions in sync with the safe alternate read.
+                f.hostLine="Make some noise for the "..R.styles[f.style][1].." from "..f.city.."!"
+                obj.Text=f.hostLine
                 ok,status=pcall(function() return obj:LoadAsync() end)
             end
             if current==self.token and ok and status==Enum.AssetFetchStatus.Success then

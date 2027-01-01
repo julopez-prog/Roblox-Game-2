@@ -344571,7 +344571,9 @@ function A:intro(fighters,elapsed)
                 task.wait(.52)
                 if self.token~=current then return end
                 obj.VoiceId=voices[tone]=="3" and "5" or "3"
-                obj.Text="Make some noise for the "..R.styles[f.style][1].." from "..f.city.."!"
+                -- Keep the HUD and street captions in sync with the safe alternate read.
+                f.hostLine="Make some noise for the "..R.styles[f.style][1].." from "..f.city.."!"
+                obj.Text=f.hostLine
                 ok,status=pcall(function() return obj:LoadAsync() end)
             end
             if current==self.token and ok and status==Enum.AssetFetchStatus.Success then
@@ -346564,7 +346566,9 @@ function M.render(ui,p)
     elseif page=="setup" then setup(ui,p)
     elseif page=="goals" then
         local n=0
-        for _,g in ipairs(S.goals) do if profile[g[2]]]]><![CDATA[>=g[3] then n+=1 end end
+        for _,g in ipairs(S.goals) do
+            if profile[g[2]] >= g[3] then n+=1 end
+        end
         title(p,"Achievements",n.." / "..#S.goals.." COMPLETE",close)
         for j,g in ipairs(S.goals) do
             local x,y=134+139*((j-1)%5),165+135*math.floor((j-1)/5)
@@ -348811,9 +348815,11 @@ function R.eligible(seen,elapsed)
     return elapsed>0 and seen>=elapsed*.5
 end
 function R.announce(f)
+    -- A listener may receive a different, role-based introduction from TTS.
+    if f.hostLine then return f.hostLine end
     local i=f.tone or 1
-    local title=({"Yo! Let me hear it","Show some love","Get loud","On your feet"})[i]
-    local endline=({""," Here we go!"," This stage is theirs!"," The reason microphones exist!"})[f.praise or 4]
+    local title=({"Make some noise","Show some love","Get loud","On your feet"})[i]
+    local endline=({""," Here we go!"," This stage is theirs!"," Crown the champ!"})[f.praise or 4]
     return title.." for "..f.name..", from "..f.city.."!"..endline
 end
 return R
@@ -349052,7 +349058,9 @@ end
 function D.reading(spec,mood)
     local line=spec.text
     local last=spec.beats[#spec.beats].clause
-    if #spec.beats>1 and line:sub(-#last-1,-2)==last then
+    -- Cool delivery keeps the authored comma. A forced sentence break can
+    -- interrupt a continuous read and caused a failed synthesis in the arena.
+    if mood~=1 and #spec.beats>1 and line:sub(-#last-1,-2)==last then
         local head=line:sub(1,-#last-2)
         if head:match(",%s*$") then
             local rest=(mood==4 or mood==5) and "... " or ". "

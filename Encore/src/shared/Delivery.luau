@@ -75,7 +75,9 @@ end
 function D.reading(spec,mood)
     local line=spec.text
     local last=spec.beats[#spec.beats].clause
-    if #spec.beats>1 and line:sub(-#last-1,-2)==last then
+    -- Cool delivery keeps the authored comma. A forced sentence break can
+    -- interrupt a continuous read and caused a failed synthesis in the arena.
+    if mood~=1 and #spec.beats>1 and line:sub(-#last-1,-2)==last then
         local head=line:sub(1,-#last-2)
         if head:match(",%s*$") then
             local rest=(mood==4 or mood==5) and "... " or ". "

@@ -38,7 +38,7 @@ for i,row in lines do
     local stage=({1,2,3,4,1,2})[i]
     local r={stage=stage,side=side,track=R.stageMusic[stage],guide=take.code,id=spec.barId,
         first=2*i-1,second=2*i,signature=take.signature,scenes={},motion=true,framed=true,
-        returned=true,reaction=i,shout=i,crowdMotion=true,layer=({"Roar","Cheers","Laugh","Roar","Cheers"})[i],
+        returned=true,caption1=true,caption2=true,reaction=i,shout=i,crowdMotion=true,layer=({"Roar","Cheers","Laugh","Roar","Cheers"})[i],
         host1=.3,host2=.3,voice=.2,music=.1,musicUnderVoice=.04,effect=.1,crowd=.2,chant=.2,
         pitchHigh=1.1,pitchLow=.9}
     data.expected+=#spec.beats
@@ -68,11 +68,15 @@ for _,r in data.runs do
         reject(r,key,if key=="scenes" then {} else nil)
     end
     reject(r,"signature",not r.signature)
+    reject(r,"caption1",false)
+    reject(r,"caption2",false)
+    reject(r,"audioWarning","Walkout")
     reject(r,"pitchHigh",r.pitchLow)
 end
 reject(data.runs[6],"layer","Cheers")
 reject(data,"overlaps",1)
 reject(data,"errors",1)
+reject(data,"audioWarnings",1)
 reject(data.runs,6,nil)
 print("PASS tour validation fixtures",#data.runs,"runs",data.expected,"scenes",rejected,"injected faults caught")
 '''

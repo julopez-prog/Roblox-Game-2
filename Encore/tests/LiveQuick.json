@@ -1,0 +1,141 @@
+{
+  "warnings": 0,
+  "errors": 0,
+  "phase": "Result",
+  "bars": [
+    {
+      "side": 1,
+      "shown": 2,
+      "guide": "R05026",
+      "voice": true,
+      "chant": true,
+      "reply": 3,
+      "expected": 2,
+      "id": "1798823920.450299-1",
+      "overlap": false
+    },
+    {
+      "side": 2,
+      "shown": 2,
+      "guide": "V020",
+      "voice": true,
+      "chant": true,
+      "reply": 1,
+      "expected": 2,
+      "id": "1798823920.450299-2",
+      "overlap": false
+    },
+    {
+      "side": 1,
+      "shown": 2,
+      "guide": "R02422",
+      "voice": true,
+      "chant": true,
+      "reply": 2,
+      "expected": 2,
+      "id": "1798823920.450299-3",
+      "overlap": false
+    },
+    {
+      "side": 2,
+      "shown": 2,
+      "guide": "C326",
+      "voice": true,
+      "chant": true,
+      "reply": 4,
+      "expected": 2,
+      "id": "1798823920.450299-4",
+      "overlap": false
+    },
+    {
+      "side": 1,
+      "shown": 2,
+      "guide": "R01846",
+      "voice": true,
+      "chant": true,
+      "reply": 1,
+      "expected": 2,
+      "id": "1798823920.450299-5",
+      "overlap": false
+    },
+    {
+      "side": 2,
+      "shown": 2,
+      "guide": "C442",
+      "voice": true,
+      "chant": true,
+      "reply": 2,
+      "expected": 2,
+      "id": "1798823920.450299-6",
+      "overlap": false
+    },
+    {
+      "side": 1,
+      "shown": 2,
+      "guide": "R07318",
+      "voice": true,
+      "chant": true,
+      "reply": 4,
+      "expected": 2,
+      "id": "1798823920.450299-7",
+      "overlap": false
+    },
+    {
+      "side": 2,
+      "shown": 2,
+      "guide": "C413",
+      "voice": true,
+      "chant": true,
+      "reply": 2,
+      "expected": 2,
+      "id": "1798823920.450299-8",
+      "overlap": false
+    },
+    {
+      "side": 1,
+      "shown": 2,
+      "guide": "R06626",
+      "voice": true,
+      "chant": true,
+      "reply": 4,
+      "expected": 2,
+      "id": "1798823920.450299-9",
+      "overlap": false
+    },
+    {
+      "side": 2,
+      "shown": 2,
+      "guide": "C117",
+      "voice": true,
+      "chant": true,
+      "reply": 2,
+      "expected": 2,
+      "id": "1798823920.450299-10",
+      "overlap": false
+    },
+    {
+      "side": 1,
+      "shown": 2,
+      "guide": "R02475",
+      "voice": true,
+      "chant": true,
+      "reply": 3,
+      "expected": 2,
+      "id": "1798823920.450299-11",
+      "overlap": false
+    },
+    {
+      "side": 2,
+      "shown": 2,
+      "guide": "C558",
+      "voice": true,
+      "chant": true,
+      "reply": 4,
+      "expected": 2,
+      "id": "1798823920.450299-12",
+      "overlap": false
+    }
+  ],
+  "stage": 4,
+  "turn": 12
+}

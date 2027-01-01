@@ -344571,7 +344571,9 @@ function A:intro(fighters,elapsed)
                 task.wait(.52)
                 if self.token~=current then return end
                 obj.VoiceId=voices[tone]=="3" and "5" or "3"
-                obj.Text="Make some noise for the "..R.styles[f.style][1].." from "..f.city.."!"
+                -- Keep the HUD and street captions in sync with the safe alternate read.
+                f.hostLine="Make some noise for the "..R.styles[f.style][1].." from "..f.city.."!"
+                obj.Text=f.hostLine
                 ok,status=pcall(function() return obj:LoadAsync() end)
             end
             if current==self.token and ok and status==Enum.AssetFetchStatus.Success then
@@ -346082,6 +346084,7 @@ return function(data)
     end
     check(#data.runs==6,"incomplete tour")
     check(data.errors==0,"client errors")
+    check((data.audioWarnings or 0)==0,"audio loading warnings")
     check(data.overlaps==0,"overlap")
     check(data.hosts==12 and data.lines==6 and #data.replies==6,"voice counts")
     check(#data.animations==14 and data.expected==14,"clause count")
@@ -346095,6 +346098,8 @@ return function(data)
         check(r.stage==venue and r.track==song and r.side==i%2+1,tag.."routing")
         check(r.id=="tour-"..i and r.guide==expected[1] and r.signature==(i>4),tag.."shot")
         check(r.first==2*i-1 and r.second==2*i,tag.."entrances")
+        check(r.caption1 and r.caption2,tag.."introduction captions")
+        check(not r.audioWarning,tag..(r.audioWarning or "").." audio loading")
         check(table.concat(r.scenes,",")==expected[2],tag.."clauses")
         check(r.motion and r.framed and r.returned,tag.."performers or camera")
         check(r.reaction==i and r.shout==i and r.crowdMotion,tag.."reaction")
@@ -346165,6 +346170,10 @@ local event=game.ReplicatedStorage.BarBreak.Battle.OnClientEvent:Connect(functio
     end
 end)
 local log=game.LogService.MessageOut:Connect(function(m,k)
+    if m:find("Failed to load sound",1,true) then
+        data.audioWarnings=(data.audioWarnings or 0)+1
+        if run then run.audioWarning=phase end
+    end
     if k==Enum.MessageType.MessageError and not m:find("plugin icon") then data.errors+=1 end
 end)
 local loop=R.RenderStepped:Connect(function()
@@ -346193,8 +346202,11 @@ local loop=R.RenderStepped:Connect(function()
     end
     if phase=="Walkout" then
         for i=1,2 do
-            if S["Host"..i].IsPlaying then
+            local host=S["Host"..i]
+            if host.IsPlaying then
                 if not seen[i] then data.hosts+=1 seen[i]=true end
+                if ui.s.fighters[i].hostLine then run["alternate"..i]=true end
+                if ui.introText and ui.introText.Text==host.Text then run["caption"..i]=true end
                 peak("host"..i,probes.HostBus.RmsLevel)
             end
         end
@@ -346780,7 +346792,9 @@ function M.render(ui,p)
     elseif page=="setup" then setup(ui,p)
     elseif page=="goals" then
         local n=0
-        for _,g in ipairs(S.goals) do if profile[g[2]]]]><![CDATA[>=g[3] then n+=1 end end
+        for _,g in ipairs(S.goals) do
+            if profile[g[2]] >= g[3] then n+=1 end
+        end
         title(p,"Achievements",n.." / "..#S.goals.." COMPLETE",close)
         for j,g in ipairs(S.goals) do
             local x,y=134+139*((j-1)%5),165+135*math.floor((j-1)/5)
@@ -349027,9 +349041,11 @@ function R.eligible(seen,elapsed)
     return elapsed>0 and seen>=elapsed*.5
 end
 function R.announce(f)
+    -- A listener may receive a different, role-based introduction from TTS.
+    if f.hostLine then return f.hostLine end
     local i=f.tone or 1
-    local title=({"Yo! Let me hear it","Show some love","Get loud","On your feet"})[i]
-    local endline=({""," Here we go!"," This stage is theirs!"," The reason microphones exist!"})[f.praise or 4]
+    local title=({"Make some noise","Show some love","Get loud","On your feet"})[i]
+    local endline=({""," Here we go!"," This stage is theirs!"," Crown the champ!"})[f.praise or 4]
     return title.." for "..f.name..", from "..f.city.."!"..endline
 end
 return R
@@ -349268,7 +349284,9 @@ end
 function D.reading(spec,mood)
     local line=spec.text
     local last=spec.beats[#spec.beats].clause
-    if #spec.beats>1 and line:sub(-#last-1,-2)==last then
+    -- Cool delivery keeps the authored comma. A forced sentence break can
+    -- interrupt a continuous read and caused a failed synthesis in the arena.
+    if mood~=1 and #spec.beats>1 and line:sub(-#last-1,-2)==last then
         local head=line:sub(1,-#last-2)
         if head:match(",%s*$") then
             local rest=(mood==4 or mood==5) and "... " or ". "

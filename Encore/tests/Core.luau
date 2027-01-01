@@ -5,6 +5,11 @@ local R=require("../src/shared/Rules")
 local Topics=require("../src/shared/Topics")
 local G=require("../src/server/TopicRoastGenerator")
 local J=require("../src/server/AIJudgeService")
+local D=require("../src/shared/Delivery")
+local comb=T.compile("Your cut draws a crowd, even combs laugh out loud!",3,"scheme","tour-3",2,1)
+assert(D.reading(comb,1)==comb.text)
+assert(D.reading(comb,5):find("...",1,true))
+assert(R.announce({hostLine="Welcome to the stage!"})=="Welcome to the stage!")
 local cases={
     {"You smell like poo, and you will cry boohoo.",3,"scheme",{"smell","cry"},2},
     {"You are so fat, you eat McDonald’s 24/7.",5,"haymaker",{"heavy","food","room"},3},

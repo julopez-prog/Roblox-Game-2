@@ -46,9 +46,11 @@ function R.eligible(seen,elapsed)
     return elapsed>0 and seen>=elapsed*.5
 end
 function R.announce(f)
+    -- A listener may receive a different, role-based introduction from TTS.
+    if f.hostLine then return f.hostLine end
     local i=f.tone or 1
-    local title=({"Yo! Let me hear it","Show some love","Get loud","On your feet"})[i]
-    local endline=({""," Here we go!"," This stage is theirs!"," The reason microphones exist!"})[f.praise or 4]
+    local title=({"Make some noise","Show some love","Get loud","On your feet"})[i]
+    local endline=({""," Here we go!"," This stage is theirs!"," Crown the champ!"})[f.praise or 4]
     return title.." for "..f.name..", from "..f.city.."!"..endline
 end
 return R

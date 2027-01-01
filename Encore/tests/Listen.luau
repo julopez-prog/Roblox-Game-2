@@ -55,6 +55,10 @@ local event=game.ReplicatedStorage.BarBreak.Battle.OnClientEvent:Connect(functio
     end
 end)
 local log=game.LogService.MessageOut:Connect(function(m,k)
+    if m:find("Failed to load sound",1,true) then
+        data.audioWarnings=(data.audioWarnings or 0)+1
+        if run then run.audioWarning=phase end
+    end
     if k==Enum.MessageType.MessageError and not m:find("plugin icon") then data.errors+=1 end
 end)
 local loop=R.RenderStepped:Connect(function()
@@ -83,8 +87,11 @@ local loop=R.RenderStepped:Connect(function()
     end
     if phase=="Walkout" then
         for i=1,2 do
-            if S["Host"..i].IsPlaying then
+            local host=S["Host"..i]
+            if host.IsPlaying then
                 if not seen[i] then data.hosts+=1 seen[i]=true end
+                if ui.s.fighters[i].hostLine then run["alternate"..i]=true end
+                if ui.introText and ui.introText.Text==host.Text then run["caption"..i]=true end
                 peak("host"..i,probes.HostBus.RmsLevel)
             end
         end
