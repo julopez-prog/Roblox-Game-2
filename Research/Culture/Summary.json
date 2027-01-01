@@ -1,0 +1,28 @@
+{
+  "distinct": 10676,
+  "core": 676,
+  "remix": 10000,
+  "maxChars": 97,
+  "maxWords": 18,
+  "minWords": 8,
+  "median": 12.0,
+  "props": 54,
+  "mood": {
+    "Fired up": 1492,
+    "Cool": 1523,
+    "Amazed": 1713,
+    "Deadpan": 1448,
+    "Triumphant": 2288,
+    "Playful": 1536
+  },
+  "moves": {
+    "Sweep": 3161,
+    "Salute": 3181,
+    "Point": 3558,
+    "Bounce": 3099,
+    "Uppercut": 3680,
+    "Shrug": 3321
+  },
+  "matches": 0,
+  "clip": 9801
+}

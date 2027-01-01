@@ -1,0 +1,9 @@
+*.lock
+*.rbxl.lock
+*.rbxlx.lock
+*.dat
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+*.rbxlx.autosave
