@@ -1,0 +1,146 @@
+{
+  "reason": "verdict",
+  "clients": {
+    "1": {
+      "score": 2,
+      "errors": 0,
+      "pluginIconWarnings": 5,
+      "frames": 991,
+      "host2": true,
+      "role": 1,
+      "shown": 26,
+      "meter": 991,
+      "host1": true,
+      "expected": 26,
+      "bars": 12,
+      "music": 991,
+      "replies": 12,
+      "voices": 12,
+      "case1": "door.erase",
+      "boo": [
+        4
+      ],
+      "chants": 12,
+      "rateWarnings": 0,
+      "elapsed": 125,
+      "refined": 9,
+      "intro1": true,
+      "case2": "bin.deny",
+      "front": true,
+      "intro2": true,
+      "votes": [
+        0,
+        1
+      ],
+      "case3": "crowd.rise",
+      "missing": [],
+      "walk": false
+    },
+    "2": {
+      "score": 2,
+      "errors": 0,
+      "pluginIconWarnings": 6,
+      "frames": 988,
+      "host2": true,
+      "role": 2,
+      "shown": 26,
+      "meter": 988,
+      "host1": true,
+      "expected": 26,
+      "bars": 12,
+      "music": 988,
+      "replies": 12,
+      "voices": 12,
+      "case1": "door.erase",
+      "boo": [
+        4
+      ],
+      "chants": 12,
+      "rateWarnings": 0,
+      "elapsed": 124,
+      "refined": 9,
+      "intro1": true,
+      "case2": "bin.deny",
+      "front": true,
+      "intro2": true,
+      "votes": [
+        0,
+        1
+      ],
+      "case3": "crowd.rise",
+      "missing": [],
+      "walk": false
+    },
+    "3": {
+      "score": 2,
+      "errors": 0,
+      "pluginIconWarnings": 4,
+      "frames": 991,
+      "host2": true,
+      "role": 3,
+      "shown": 26,
+      "meter": 991,
+      "host1": true,
+      "expected": 26,
+      "bars": 12,
+      "music": 991,
+      "replies": 12,
+      "voices": 12,
+      "case1": "door.erase",
+      "boo": [
+        4
+      ],
+      "chants": 12,
+      "rateWarnings": 0,
+      "elapsed": 123,
+      "refined": 9,
+      "intro1": true,
+      "case2": "bin.deny",
+      "front": true,
+      "intro2": true,
+      "votes": [
+        0,
+        1
+      ],
+      "case3": "crowd.rise",
+      "missing": [],
+      "walk": false
+    },
+    "4": {
+      "score": 2,
+      "errors": 0,
+      "pluginIconWarnings": 5,
+      "frames": 993,
+      "host2": true,
+      "role": 4,
+      "shown": 26,
+      "meter": 993,
+      "host1": true,
+      "expected": 26,
+      "bars": 12,
+      "music": 993,
+      "replies": 12,
+      "voices": 12,
+      "case1": "door.erase",
+      "boo": [
+        4
+      ],
+      "chants": 12,
+      "rateWarnings": 0,
+      "elapsed": 122,
+      "refined": 9,
+      "intro1": true,
+      "case2": "bin.deny",
+      "front": true,
+      "intro2": true,
+      "votes": [
+        0,
+        1
+      ],
+      "case3": "crowd.rise",
+      "missing": [],
+      "walk": true
+    }
+  },
+  "ready": 4
+}

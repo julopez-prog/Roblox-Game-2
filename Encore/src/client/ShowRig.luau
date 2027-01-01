@@ -4,13 +4,15 @@ local sin,cos=math.sin,math.cos
 local Rig={}
 local dark="18142B"
 local cream="FFF4CF"
-function Rig.new(side,parent)
+function Rig.new(side,parent,avatar)
     local self=setmetatable({side=side,parts={},scale=1},{__index=Rig})
+    side=avatar or side
+    self.avatar=side
     local s=side==1 and 1 or -1
-    local tint=side==1 and "37DFFF" or "FF4663"
-    local shade=side==1 and "1562A3" or "9B2045"
+    local tint=side==3 and "FFCE29" or side==1 and "37DFFF" or "FF4663"
+    local shade=side==3 and "672294" or side==1 and "1562A3" or "9B2045"
     local skin=side==1 and "B36B49" or "F9BE83"
-    local hair=side==1 and "212341" or "602B60"
+    local hair=side==3 and "221836" or side==1 and "212341" or "602B60"
     local function add(group,size,cf,col,glow,ball)
         local p=Instance.new("Part")
         p.Name=group
@@ -56,7 +58,13 @@ function Rig.new(side,parent)
     add("Head",V(2.05,1.87,1.82),C(),skin)
     self.mouth=add("Head",V(.56,.11,.09),C(0,-.42,.95)*A(0,0,.13*s),dark)
     add("Head",V(2.18,.6,1.96),C(0,.86,0),hair)
-    if s==1 then
+    if side==3 then
+        add("Head",V(2.72,.15,2.36),C(0,1,0),tint)
+        add("Head",V(2.1,.8,1.77),C(0,1.32,0),dark)
+        add("Head",V(2.17,.2,1.82),C(0,1.2,0),tint)
+        add("Head",V(2.28,.48,.24),C(0,.06,1),dark)
+        for j=-1,1,2 do add("Head",V(.62,.09,.11),C(j*.55,.1,1.16)*A(0,0,.22),tint,true) end
+    elseif s==1 then
         add("Head",V(2.36,.65,2.12),C(0,1,0)*A(0,0,-.12),shade)
         add("Head",V(2.36,.17,1.18),C(.16,.74,1)*A(0,.18,-.12),tint)
         add("Head",V(.5,.38,.08),C(0,1,1.1),cream)
@@ -67,6 +75,9 @@ function Rig.new(side,parent)
         add("Head",V(1.04,1.04,1.04),C(-1.12,1.12,-.36),shade,false,true)
     end
     return self
+end
+function Rig:destroy()
+    for _,row in ipairs(self.parts) do row[1]:Destroy() end
 end
 function Rig:pose(origin,time,perform,pose)
     local s=self.side==1 and 1 or -1
@@ -81,16 +92,16 @@ function Rig:pose(origin,time,perform,pose)
     local lift=({-.55,-1.26,.05,-.3,-.22,.03})[g]
     if power>0 then swing=arc*power end
     if g==5 then bob+=power*.18 end
-    local body=origin*C(s*.09*sway,2.96+bob-.32*bend,0)*A(.04*beat+.14*bend,s*(.48+.1*sway+.11*swing),pose.lean or -.04*sway)
+    local body=origin*C(s*.09*sway,2.96+bob-.32*bend,0)*A(.04*beat+.14*bend,pose.street and .08*sway or s*(.48+.1*sway+.11*swing),pose.lean or -.04*sway)
     local expression=pose.feeling or 1
     local tilt=({-.06,.04,.16,-.1,-.17,.08})[expression]
-    local head=body*C(0,1.92,0)*A(.05*beat+tilt*power,s*.19,sway*.06+(pose.swing or 0))
+    local head=body*C(0,1.92,0)*A(.05*beat+tilt*power,pose.street and 0 or s*.19,sway*.06+(pose.swing or 0))
     local voice=perform and math.abs(sin(time*18)*cos(time*7)) or 0
     self.mouth.Size=V(.56+.08*power,.11+(.26+.09*power)*voice,.09)
     local joints={Body=body,Head=head,L=origin*C(.61,2,0)*A(pose.step or 0,0,.126),
         R=origin*C(-.61,2,0)*A(-(pose.step or 0),0,-.126),
-        Mic=body*C(s*1.38,.7,0)*A(perform and -1.18+.08*beat or -.35+.12*beat,s*.15,s*.1),
-        Free=body*C(-s*1.31,.67,0)*A(-.35+.18*sway+lift*power,s*(pose.swing or 0),-s*(.28+swing))}
+        Mic=body*C(s*1.38,.7,0)*A(pose.street and (pose.step or 0) or perform and -1.18+.08*beat or -.35+.12*beat,s*.15,s*.1),
+        Free=body*C(-s*1.31,.67,0)*A(pose.street and -(pose.step or 0) or -.35+.18*sway+lift*power,s*(pose.swing or 0),-s*(.28+swing))}
     local elbow=joints.Mic*C(0,-.95,0)
     local grip=perform and body*C(s*.81,1.07+.06*beat,1.48) or elbow*C(-s*.12,-.74,.58)
     local function between(a,b)

@@ -27,8 +27,8 @@ local function tour()
             r:FireClient(p,"State",{phase=phase,i=n,turn=phase=="Walkout" and 0 or 1,active=1,side=side,started=now,
                 deadline=now+t,tempo=now,first=1,eligible=true,fighters={a,b}})
         end
-        state("Walkout",3.6,1)
-        task.wait(3.65)
+        state("Walkout",R.intro*2,1)
+        task.wait(R.intro*2+.05)
         if i==1 or i==3 then
             local pick=i==1 and "Oh fudge, you dropped the punch before the judge!" or S.current()[3]
             local spec=T.compile(pick,3,"scheme","tour",1,2)

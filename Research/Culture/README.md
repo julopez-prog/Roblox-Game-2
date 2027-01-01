@@ -1,5 +1,9 @@
 # How the 10,000 lines were made
 
+**[Six-round choreography sheet](Choreography.csv)** · [Rebuild the sheet](../../Encore/tests/CueSheet.py)
+
+The new sheet lists every phrase, its 3D object and the movement used in the current build. A Remix ID of zero denotes a standard or weekly line or a possible model arrangement. For instance, search for *recycle bin* and compare how the same bin lands after different opening lines. **Story** assigns a separate motion seed from the full bar, so a repeated phrase can land at a different angle, scale and speed. The original research data below records the first planner's 54 prop codes. The expanded renderer now covers 115 object types across both banks.
+
 [Browse the lines](Remix.csv) · [Open the reference counts](Pageviews.csv) · [Check the local delivery totals](Summary.json) · [Compare the existing bank](OriginalBank.csv)
 
 The Remix tab contains 10,000 unique two-clause lines. A writer supplied 100 setups grouped by rhyme sound. Each setup has 10 possible online subjects and 10 possible endings in its group. The game assembles them by ID on the server. This gives 100 × 10 × 10 combinations. There are 100 source references, with 20 in each category. Many bars share a phrase. The figures describe the size of the menu and its possible delivery choices. They do not measure player demand, humor or retention.

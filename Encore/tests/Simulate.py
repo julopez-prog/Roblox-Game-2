@@ -47,7 +47,7 @@ local R=require("../src/shared/Rules")
 R.useAI=false
 local rem={OnServerEvent=signal()}
 local profiles={}
-local reaction=0
+local reaction,replyCount,boos=0,0,0
 local states,choices,counts,last,seenAt,owners={},{},{},{},{},{}
 function rem:FireAllClients(_,rows) last=rows end
 function rem:FireClient(p,event,d)
@@ -58,6 +58,15 @@ function rem:FireClient(p,event,d)
         if d.phase=="Vote" then seenAt[p]=now end
         if d.phase=="Result" and p==owners[1] then
             assert(math.abs(now-seenAt[p]-15)<.11)
+        end
+    elseif event=="Reaction" then
+        assert(d.index>=1 and d.index<=6)
+        if p==owners[states[p].i] then
+            replyCount+=1
+            if d.index==6 then
+                assert(p==owners[1] and states[p].turn==1)
+                boos+=1
+            end
         end
     elseif event=="Bar" then
         local s=states[p]
@@ -131,7 +140,7 @@ local late=player(900)
 local voted,reacted=false,false
 local results={}
 local lastDrops={}
-for _=1,2000 do
+for _=1,4500 do
     advance()
     if not reacted and states[spectator].phase=="Drop" and now-states[spectator].started>=1.3 then
         send(spectator,"Wack")
@@ -144,7 +153,7 @@ for _=1,2000 do
         if not s then continue end
         if s.phase=="Drop" then lastDrops[s.i]=s.deadline end
         if s.phase=="Pick" and s.active==s.side and now-s.started>.6 then
-            if s.i==1 and s.turn==6 and not states[late] then join(late,1,"watch") end
+            if s.i==1 and s.turn==12 and not states[late] then join(late,1,"watch") end
             send(p,"Topic",2,1)
             assert(#choices[p]==5 and choices[p][5].weekly)
             local line=choices[p][5]
@@ -166,11 +175,12 @@ for _=1,2000 do
     end
     if results[1] and results[2] and results[3] and results[4] then break end
 end
+assert(replyCount==48 and boos==1,"only one bar had a majority Wack vote")
 assert(voted and results[1].votes[1]==1 and results[1].votes[2]==0 and results[1].winner==1)
-for i=1,4 do assert(results[i] and counts[owners[i]]==6) end
-assert(counts[rival]==6 and counts[spectator]==6 and counts[late]==1)
+for i=1,4 do assert(results[i] and counts[owners[i]]==12) end
+assert(counts[rival]==12 and counts[spectator]==12 and counts[late]==1)
 assert(reacted and reaction==3 and profiles[spectator].cheers==0 and profiles[spectator].votes==1)
-assert(profiles[owners[1]].xp==50 and profiles[owners[1]].lines==3)
+assert(profiles[owners[1]].xp==65 and profiles[owners[1]].lines==6)
 send(owners[1],"Rematch")
 assert(states[rival].phase=="Result")
 send(rival,"Rematch")
@@ -196,9 +206,10 @@ for _=1,5 do advance() end
 assert(last[1].phase=="Open")
 join(visitor,1,"duel")
 assert(last[1].phase=="Queue")
+print("PASS 48 replies across four matches and exactly one majority Wack boo")
 print("PASS public previews, dojo exclusion and exhibition preemption")
 print("PASS XP, weekly rotation, mic locks, consent, reactions, store merge")
-print("PASS four concurrent stages, caps 24/30/60/4, private dojo, six turns per venue, ballot and judge timing, invalid and duplicate submissions")
+print("PASS four concurrent stages, caps 24/30/60/4, private dojo, twelve turns per venue, ballot and judge timing, invalid and duplicate submissions")
 """
 with NamedTemporaryFile(mode="w", dir=root, suffix=".luau", encoding="utf-8", delete=False) as f:
     f.write(setup + module + "\n" + test)

@@ -1,5 +1,5 @@
 -- Studio only. Paste once into the CLIENT Command Bar in a fresh solo Play session.
--- Quick solo dojo. Select the top card in Places, Animals and Online on the three player turns.
+-- Quick solo dojo. Select the top card in all six categories.
 -- See PlayerGui.BARBREAK.Log and Meter. A Bar line describes its initial plan.
 -- Any following AI entry replaces it. A speech sample reports playback 1.97 s after receipt.
 local run=game:GetService("RunService")
@@ -17,12 +17,12 @@ local listener=r.OnClientEvent:Connect(function(e,d)
     add(d.phase..d.turn)
     if d.phase=="Pick" and d.active==1 then
         k+=1
-        if k<=3 then task.delay(.54,function() r:FireServer("Culture",k*2-1) end) end
+        if k<=6 then task.delay(.54,function() r:FireServer("Culture",({1,3,5,2,4,6})[k]) end) end
     end
     if d.result then add(game.HttpService:JSONEncode(d.result)) end
  elseif e=="Choices" then
     add("choices "..#d)
-    if k<=3 then task.delay(1.7,function() r:FireServer("Fire",1,d[1].text) end) end
+    if k<=6 then task.delay(1.7,function() r:FireServer("Fire",1,d[1].text) end) end
  elseif e=="Bar" then
     add("gesture"..d.direction.beats[1].move.." "..d.spec.text.." "..d.direction.mood.." "..(d.direction.prop or "normal"))
     task.delay(1.97,function() add("TTS "..tostring(s["MC"..d.side].IsPlaying).." pitch "..math.round(s.DeliveryPitch.Pitch*100)/100) end)
@@ -44,12 +44,12 @@ connection=game:GetService("RunService").RenderStepped:Connect(function(dt)
         peak=math.max(n,peak)
         a.Value=string.format("%.1f s / %d frames / %.2f FPS / %d silent / min %.6f / peak %d / bass %d tts %d",os.clock()-t0,frames,frames/(os.clock()-t0),silent,low,peak,bass,tts)
     end
-    if os.clock()-t0>=65 then
+    if os.clock()-t0>=152 then
         connection:Disconnect()
         listener:Disconnect()
         print(log.Value)
         print(a.Value)
-        assert(log.Value:find("Result6"),"No verdict within 65 seconds")
+        assert(log.Value:find("Result12"),"No verdict within 152 seconds")
     end
 end)
 r:FireServer("Join",4,{mode="bot",level=3,style=4,kind=3,entry=12,crew=2,city=3,quick=true})

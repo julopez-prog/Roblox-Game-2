@@ -13,14 +13,13 @@ local function grid(parent,rows,cols,y,height,fn,sel)
     for i,v in ipairs(rows) do
         local title=type(v)=="table" and (v.text or v[1]) or v
         if type(v)=="table" and v.weekly then title="★  "..title end
-        if type(v)=="table" and v.ai then title="AI   /   "..title end
         button(parent,title,34+(i-1)%cols*w,y+math.floor((i-1)/cols)*h,w-8,h-6,
-            function() fn(i,v) end,(sel==i or v.weekly) and lime or (v.ai and "502899" or card),(sel==i or v.weekly) and ink or paper,type(v)=="table" and v.text and (#title>75 and 15 or 18) or 17)
+            function() fn(i,v) end,(sel==i or v.weekly) and lime or card,(sel==i or v.weekly) and ink or paper,type(v)=="table" and v.text and (#title>75 and 15 or 18) or 17)
     end
 end
 local function clock() return workspace:GetServerTimeNow() end
 function H.new(remote)
-    local self=setmetatable({remote=remote,board={},venue=1,data={style=1,kind=1,entry=1,city=1,crew=1,level=3},
+    local self=setmetatable({remote=remote,board={},venue=1,data={tone=1,praise=4,avatar=1,style=1,kind=1,entry=1,city=1,crew=1,level=3},
         page="home",lines={},free=false,roam=false},{__index=H})
     local screen=make("ScreenGui",P:WaitForChild("PlayerGui"),{Name="BARBREAK",ResetOnSpawn=false,IgnoreGuiInset=true,
         ZIndexBehavior=Enum.ZIndexBehavior.Sibling,DisplayOrder=4})
@@ -29,6 +28,12 @@ function H.new(remote)
     root.Position=UDim2.fromScale(.5,.5)
     self.scale=make("UIScale",root,{})
     self.root=root
+    if R.useAI then
+        local notice=text(root,"AI assists the show and can make mistakes.",12,511,298,21,12,"ECE2F3")
+        notice.TextStrokeTransparency=.15
+        notice.ZIndex=9
+        self.aiNotice=notice
+    end
     self.screen=screen
     self.markers={}
     self.vfx=box(root,0,0,960,540)
@@ -83,7 +88,8 @@ function H:overhead(pos,caption)
 end
 function H:impact(label,cut,force,t)
     self.comic.Text=label or ""
-    self.comic.Position=UDim2.fromOffset(self.bar and self.bar.side==2 and 26 or 578,126)
+    self.comic.TextSize=label and math.clamp(420/#label,23,43) or 43
+    self.comic.Position=UDim2.fromOffset(self.bar and self.bar.side==2 and 26 or 578,91)
     self.comic.TextColor3=Color3.fromHex(cut and paper or lime)
     self.vfx.Visible=force>.05
     if self.vfx.Visible then
@@ -123,6 +129,7 @@ function H:tick()
     local margin=math.max(0,(size.Y/self.scale.Scale-540)/2)
     local y=-math.max(0,margin-10)
     self.header.Position=UDim2.fromOffset(0,y)
+    if self.aiNotice and (self.s or self.roam) then self.aiNotice.Position=UDim2.fromOffset(6,y+18) end
     self.util.Position=UDim2.fromOffset(0,self.roam and 0 or y)
     local extra=self.page=="lines" and self.s and math.clamp((size.X/size.Y-1.6)*70,0,23) or 0
     self.panel.Position=UDim2.fromOffset(0,351+margin*.46-extra)
@@ -155,7 +162,13 @@ function H:tick()
     if self.pulse then self.pulse.BackgroundColor3=Color3.fromHex(math.abs((t-s.tempo+.3)%.6-.3)<=.12 and lime or panel) end
     self.progress.Size=UDim2.fromOffset(900*math.clamp(remain/math.max(.01,s.deadline-s.started),0,1),4)
     self.countdown.Text=if s.phase=="Pick" or s.phase=="Vote" then math.ceil(remain).."s" else ""
-    if self.walk then self.walk.Visible=t-s.started<1.8 self.walk2.Visible=not self.walk.Visible end
+    if self.walk then
+        self.walk.Visible=t-s.started<R.intro
+        self.walk2.Visible=not self.walk.Visible
+        local f=s.fighters[self.walk.Visible and 1 or 2]
+        self.introText.Text=R.announce(f)
+        self.introTitle.Text=R.tones[f.tone or 1]:upper().."    /    "..R.styles[f.style][1]:upper()
+    end
     if self.ballot then self.ballot.Transparency=.26+.24*math.sin(t*6) end
 end
 function H:join(mode)
@@ -182,6 +195,9 @@ function H:render()
     local a,b,c,u=self.header,self.panel,self.center,self.util
     for _,f in ipairs({a,b,c,u}) do f:ClearAllChildren() end
     local page,d,s=self.page,self.data,self.s
+    if self.aiNotice then
+        self.aiNotice.Position=UDim2.fromOffset(5,(s or self.roam) and 9 or 511)
+    end
     b.Visible=s~=nil and not self.roam
     self.blur.Enabled=not self.roam and not s and not self.view.low
     self.progress.Visible=false
@@ -231,8 +247,8 @@ function H:render()
     button(u,"Leave",742,19,86,32,function() send("Leave") end,ink,muted,14)
     if s.side==0 then button(u,self.free and "Watch" or "Walk",645,19,88,32,function() self.free=not self.free self:render() end,ink,cyan,14) end
     if s.i==4 and s.side==1 then button(u,"Invite",645,19,88,32,go("invite"),ink,cyan,14) end
-    local title=({Queue="WAITING FOR RIVAL",Walkout="ON THE MIC",Coin="COIN TOSS",Pick="ROUND  "..math.ceil(s.turn/2).."  /  3",
-        Drop="ROUND  "..math.ceil(s.turn/2).."  /  3",Vote="VERDICT",Result="FINAL SCORE"})[s.phase]
+    local title=({Queue="WAITING FOR RIVAL",Walkout="HOST   /   DJ GOLD",Coin="COIN TOSS",Pick="ROUND  "..math.ceil(s.turn/2).."  /  "..R.rounds,
+        Drop="ROUND  "..math.ceil(s.turn/2).."  /  "..R.rounds,Vote="VERDICT",Result="FINAL SCORE"})[s.phase]
     local strip=box(a,325,14,310,45,ink,7,-1)
     I.edge(strip,3)
     I.display(strip,title,0,0,310,45,29,lime)
@@ -268,15 +284,16 @@ function H:render()
         text(b,"A rival can join from the stage map.",0,94,960,30,16,muted)
     elseif s.phase=="Walkout" then
         for j,fighter in ipairs(f) do
-            local cardFrame=box(c,j==1 and 621 or 39,137,300,135,ink,7,j==1 and 3 or -3)
+            local cardFrame=box(a,j==1 and 683 or 16,76,300,135,ink,7,j==1 and 3 or -3)
+            I.make("UIScale",cardFrame,{Scale=.86})
             I.edge(cardFrame,4,j==1 and cyan or red)
             I.dots(cardFrame,4,74,8,5,11,"82719C",.74)
             text(cardFrame,fighter.name,13,8,274,34,24,j==1 and cyan or red)
             text(cardFrame,"RECORD   "..fighter.record.."\nHOMETOWN   "..fighter.city.."\nREPPIN'   "..fighter.crew,10,43,280,85,16)
             if j==1 then self.walk=cardFrame else self.walk2=cardFrame end
         end
-        text(b,f[1].name.."    VS    "..f[2].name,10,35,940,55,30)
-        text(b,R.styles[f[1].style][1].."     /     "..R.styles[f[2].style][1],0,99,960,32,18,lime)
+        self.introTitle=I.display(b,"",64,21,832,40,29,lime,-1)
+        self.introText=text(b,"",47,63,866,98,25)
     elseif s.phase=="Coin" then
         text(b,s.quick and "Practice toss   /   Your mic first" or "Who goes first?",0,56,960,59,29,lime)
     elseif s.phase=="Pick" then
@@ -294,7 +311,7 @@ function H:render()
                 grid(b,subs,#subs<=4 and #subs or 3,44,131,function(j) send("Topic",self.topic,j) end)
             elseif page=="lines" then
                 local remix=self.choices[1].culture~=nil
-                heading(remix and "REMIX    /    DROP ON THE BEAT" or self.choices[#self.choices].ai and "TAP TO DROP    /    AI SUGGESTIONS CAN MAKE MISTAKES" or "TAP A LINE WHEN THE LIGHT FLASHES",remix and "culture" or "sub")
+                heading(remix and "REMIX    /    DROP ON THE BEAT" or "TAP A LINE WHEN THE LIGHT FLASHES",remix and "culture" or "sub")
                 grid(b,self.choices,2,42,143+extra,function(j,row) send("Fire",j,row.text) end)
             else
                 heading("YOUR MIC    /    PICK A TOPIC",nil,true)
@@ -303,17 +320,14 @@ function H:render()
             end
         elseif s.side==0 then
             text(b,f[s.active].name.." is picking a line",0,46,960,40,25)
-            text(b,"Cheer as soon as the line lands to boost it.",0,97,960,30,17,lime)
+            text(b,"Cheer for a hit. A majority Wack vote brings out the boos.",0,97,960,30,17,lime)
         else
             heading(f[s.active].name.." HAS THE MIC"..(s.level and "    /    BOT "..s.level or ""))
             grid(b,{"Taunt","Start a wave","Focus    "..(self.focus or 0).." / 3"},3,43,89,function(j) send("Move",j) end)
             text(b,"Three focus taps soften the camera shake.",0,136,960,26,15,muted)
         end
     elseif s.phase=="Drop" then
-        heading(f[s.active].name.."    /    "..(self.bar and self.bar.froze and "FROZE UP!" or self.bar and self.bar.ai and "AI PICK   •   AI CAN MAKE MISTAKES" or self.bar and self.bar.direction and require(game.ReplicatedStorage.BarBreak.Delivery).moods[self.bar.direction.mood][1]:upper() or "ON THE MIC"))
-        if self.bar and self.bar.direction and self.bar.direction.ai then
-            text(b,"AI direction",808,-3,130,35,15,cyan)
-        end
+        heading(f[s.active].name.."    /    "..(self.bar and self.bar.froze and "FROZE UP!" or self.bar and self.bar.direction and require(game.ReplicatedStorage.BarBreak.Delivery).moods[self.bar.direction.mood][1]:upper() or "ON THE MIC"))
         self.lyric=text(b,"",32,41,896,74,23)
         if s.side==0 then
             self.react=box(b,232,115,486,4,lime)
@@ -321,7 +335,7 @@ function H:render()
             button(b,"WACK",483,123,236,49,function() send("Wack") end,red,ink,20)
         else
             local bonus=self.bar and self.bar.bonus and s.side==s.active and "WEEKLY BONUS  +10 XP      •      " or ""
-            text(b,bonus..(s.turn<6 and "UP NEXT    /    "..f[3-s.active].name or "FINAL LINE"),0,130,960,29,17,bonus~="" and lime or muted)
+            text(b,bonus..(s.turn<R.rounds*2 and "UP NEXT    /    "..f[3-s.active].name or "FINAL LINE"),0,130,960,29,17,bonus~="" and lime or muted)
         end
     elseif s.phase=="Vote" then
         self.progress.Visible=true
@@ -356,6 +370,9 @@ function H:event(event,data)
         self.preview=data
         self.view:state(data)
         self:render()
+    elseif event=="WarmChant" or (event=="NearWarmChant" and self.preview) then self.view.audio:warmChant(data)
+    elseif event=="FrontRow" then self.view.room:seat(data)
+    elseif event=="Reaction" or (event=="NearReaction" and self.preview) then self.view:reaction(data)
     elseif event=="NearBar" and self.preview then self.view:bar(data)
     elseif event=="NearMove" and self.preview then self.view:move(data)
     elseif event=="Direction" or (event=="NearDirection" and self.preview) then self.view:direct(data)

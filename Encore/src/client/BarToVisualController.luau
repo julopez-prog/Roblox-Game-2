@@ -1,7 +1,9 @@
 local R=require(game.ReplicatedStorage.BarBreak.Rules)
 local S=require(game.ReplicatedStorage.BarBreak.Season)
 local D=require(game.ReplicatedStorage.BarBreak.Delivery)
-local Props=require(script.Parent.Props)
+local Room=require(script.Parent.Room)
+local Art=require(script.Parent.Illustrate)
+local Story=require(game.ReplicatedStorage.BarBreak.Story)
 local Rig=require(script.Parent.ShowRig)
 local E=require(script.Parent.Effects)
 local Audio=require(script.Parent.AudioBed)
@@ -18,6 +20,7 @@ function B.new(gui)
     parent.Parent=workspace
     self.show=parent
     self.rigs={Rig.new(1,parent),Rig.new(2,parent)}
+    self.room=Room.new(parent,gui)
     self.fx=E.new(parent)
     self.audio=Audio.new()
     self.ink=Instance.new("ColorCorrectionEffect")
@@ -45,13 +48,20 @@ end
 function B:state(s)
     self:select(s.i)
     self.s=s
+    self.room:seat(s.row)
     for j,rig in ipairs(self.rigs) do
         local f=s.fighters[j]
+        local avatar=f and f.avatar or j
+        if rig.avatar~=avatar then
+            rig:destroy()
+            rig=Rig.new(j,self.show,avatar)
+            self.rigs[j]=rig
+        end
         rig.mic.Color=Color3.fromHex(S.looks[f and f.look or 1][2])
     end
     if s.phase~="Drop" then self.drop=nil self.audio:cancel() end
     if s.phase=="Coin" or s.phase=="Result" then self.audio:cue("coin") end
-    if s.phase=="Walkout" then self.audio:cue("crowd") end
+    if s.phase=="Walkout" then self.audio:cue("crowd") self.audio:intro(s.fighters,clock()-s.started) end
     if s.fighters[2] then
         local sign=workspace.BarbreakHub["S"..s.i].Bill.SurfaceGui.Title
         sign.TextWrapped=true
@@ -63,6 +73,7 @@ end
 function B:exit()
     self.audio:cancel()
     self.drop,self.s=nil,nil
+    self.room:reset()
     local title=workspace.BarbreakHub["S"..self.venue].Bill.SurfaceGui.Title
     title.Text="BARBREAK"
     title.Size=UDim2.fromScale(.98,.9)
@@ -76,9 +87,16 @@ function B:direct(direction)
         if self.gui.s and self.gui.s.phase=="Drop" and self.gui.page~="invite" then self.gui:render() end
     end
 end
+function B:reaction(data)
+    if not self.drop or self.drop.spec.barId~=data.id then return end
+    self.room:react(data.index,clock())
+    self.audio:chant(data.index)
+end
 function B:bar(d)
     d.direction=d.direction or D.plan(d.spec)
     self.drop=d
+    d.pages=Story.plan(d.spec,d.culture)
+    if d.reaction then self:reaction({id=d.spec.barId,index=d.reaction}) end
     self.hit,self.prelap,self.tagAt=0,0,0
     self.audio.fallbackAt=nil
     self.audio:prepare(d)
@@ -88,13 +106,16 @@ function B:move(d)
     self.action=d
     self.audio:cue("wave")
 end
-function B:deform(t,force,wave)
+function B:deform(t,force,wave,fracture)
     local i=self.venue
     for k,item in ipairs(self.world[i]) do
         local p,cf=item[1],item[2]
         if p.Name=="Cone" then p.CFrame=cf+V(0,0,force*.38*sin(t*56))
         elseif p.Name=="Tile" then
-            if i==3 then p.CFrame=cf-V(0,force*.8,0)
+            if fracture and fracture>.01 then
+                local side=k%2==0 and 1 or -1
+                p.CFrame=cf*C(side*fracture*.78,fracture*(k%3)*.25,0)*A(side*.29*fracture,0,side*.082*fracture)
+            elseif i==3 then p.CFrame=cf-V(0,force*.8,0)
             elseif i==4 then p.CFrame=cf+V(0,force*.54*sin(t*18+k),0)
             elseif i==2 then p.CFrame=cf*A(force*.11*sin(k),0,force*.13*cos(k))
             else p.CFrame=cf*A(0,0,force*.04*sin(k)) end
@@ -128,6 +149,7 @@ function B:step(dt)
     end
     self.audio:step(dt,t-(s and s.tempo or 0),voice,ambient,far,s~=nil and not crossing and s.phase~="Queue")
     local roam=gui.roam or (s and s.side==0 and gui.free)
+    self.room:walk(roam,t)
     if gui.roam and (not gui.preview or crossing) then
         if self.show.Parent then self.show.Parent=nil end
         self.ink.Enabled=false
@@ -138,6 +160,7 @@ function B:step(dt)
     elseif not self.show.Parent then self.show.Parent=workspace end
     local elapsed=s and t-s.started or 0
     local origin={base*C(-4,0,0),base*C(4,0,0)}
+    local host,hostTime,rise,fracture=nil,nil,0,0
     local poses={{},{}}
     local times={t,t}
     local eye,look=V(0,5.5,18),V(0,1.7,0)
@@ -148,9 +171,11 @@ function B:step(dt)
     local fx=self.fx
     fx:begin()
     if s and s.phase=="Walkout" then
-        local side=elapsed<1.8 and 1 or 2
+        local side=elapsed<R.intro and 1 or 2
         local e=s.fighters[side].entry
-        local age=elapsed%1.8
+        local age=elapsed%R.intro
+        host,hostTime=side,age
+        self.audio:announce(side,age)
         local u=ease(age/1.46)
         local f=1-u
         local x=side==1 and -4 or 4
@@ -167,13 +192,18 @@ function B:step(dt)
         elseif e==9 then poses[side].arm=2.5*f
         else dx=x*3*f dy=1.2*f tilt=-.42*f end
         origin[side]*=C(dx,dy,dz)*A(0,tilt,tilt)
-        if side==1 then origin[2]*=C(18,0,0) end
-        fx:entrance(origin[side],e,age)
+        origin[3-side]*=C(0,-75,0)
+        if age>1.6 then poses[side].gesture=6 poses[side].power=.61+.25*sin(t*6) end
+        if age<1.8 then fx:entrance(origin[side],e,age) end
         poses[side].bend=force
         if force>0 then poses[side].arm=.48+force*.91 end
         eye=V(x*.62+2*sin(pi*u),1.7+u*2,12.5+f*3+dz*.36)
         look=V(x*.71+dx*.4,2.15+math.min(dy,16)*.88,dz*.78)
         roll=full and -.06*f*x/4 or 0
+        if age>1.22 then
+            eye=V(0,4.88,16.8)
+            look=V(0,2.64,0)
+        end
     elseif s and s.phase=="Coin" then
         fx:coin(base,ease(elapsed/1.8))
         eye=V(0,19,3)
@@ -193,6 +223,7 @@ function B:step(dt)
             for k,b in ipairs(spec.beats) do
                 local age=ms-b.startMs
                 if age<0 or age>=b.durationMs then continue end
+                local page=d.pages[k]
                 local motion=d.direction.beats[k]
                 local mood=D.moods[d.direction.mood]
                 local u0=age/b.durationMs
@@ -271,6 +302,35 @@ function B:step(dt)
                     end
                     if u>.82 and self.tagAt<k then self.tagAt=k self.audio:cue("crowd",.31) end
                 end
+                -- Hold both performers, the floor and the living illustration in the same shot.
+                if g~="room" or not cut then
+                    eye=V(0,5.4,17.7)
+                    look=V(0,2.53,0)
+                    zoom=math.min(zoom,3.4)
+                    roll=roll*.47
+                    if hit>=0 and page.object=="door" then
+                        origin[victim]*=C(-x*math.sin(math.pi*u),-8*math.sin(math.pi*u)^4,0)*A(0,math.pi*2*u,0)
+                    end
+                    if page.object=="bin" and u0>.53 then
+                        local bounce=sin(pi*(u0-.53)/.47)
+                        origin[victim]*=C(.31*x*bounce,1.13*bounce,0)*A(0,0,-.36*bounce)
+                    end
+                    Art.draw(fx,base,page,u0,side,self.low)
+                    if page.object=="crowd" then rise=sin(u0*pi) end
+                    if (page.action=="slam" or page.action=="split" or (k==#spec.beats and tier>=4)) and hit>=0 then
+                        fracture=sin(pi*u)*(full and 1 or .24)
+                        if full then Art.fracture(fx,base,page,u,tier/5) end
+                    end
+                    comic=not roam and page.label~="" and page.label.."!" or nil
+                    if not roam then cut=false end
+                    if k~=self.drawn or self.artId~=spec.barId then
+                        self.drawn=k
+                        self.artId=spec.barId
+                        self.show:SetAttribute("BarId",spec.barId)
+                        self.show:SetAttribute("Clause",k)
+                        self.show:SetAttribute("Scene",page.object.."."..page.action)
+                    end
+                end
                 local pose=poses[side]
                 local phase=if hit<0 then age/240*pi*.5 else pi*.5+math.min(1,a*1.24)*pi*.5
                 local kick=math.sin(phase)*motion.energy*mood[5]
@@ -279,12 +339,6 @@ function B:step(dt)
                 pose.power=kick
                 pose.swing=.18*math.sin(2*pi*u0+motion.accent)
                 pose.bend=(pose.bend or 0)+.22*kick
-                if k==1 and d.direction.prop and age>80 then
-                    Props.draw(fx,d.direction.prop,origin[side],side,u0)
-                end
-                if hit>=0 and g=="strike" then
-                    Props.pulse(fx,origin[side],origin[victim],u,motion.accent)
-                end
                 break
             end
         end
@@ -293,7 +347,8 @@ function B:step(dt)
         local head=rig:pose(origin[i],times[i],s and s.active==i,poses[i])
         if d and d.side==i and caption then speechPos=head+V(0,1.72,0) end
     end
-    self:deform(t,force,wave)
+    self.room:step(base,t,s~=nil,host,hostTime,rise)
+    self:deform(t,force,wave,fracture)
     fx:finish()
     gui:impact(comic,cut,full and not roam and force or 0,t)
     if roam then gui.comic.Text="" flash=0 end
@@ -314,7 +369,8 @@ function B:step(dt)
         cam.FieldOfView=50-zoom
         cam.CFrame=location*CFrame.lookAt(eye,look)*A(0,0,roll)*C(shake*.19*sin(t*119),shake*.15*cos(t*87),0)
     end
-    gui:overhead(speechPos,if cut then nil else caption)
+    gui:overhead(speechPos,if cut or not roam then nil else caption)
+    if gui.preview and host then caption=R.announce(s.fighters[host]) end
     if gui.preview and caption then
         gui.words.Text=caption
         gui.bubble.Position=UDim2.fromOffset(330,378)

@@ -32,7 +32,7 @@ local function stage(ui,p)
         ui.view:select(i)
         if info.phase~="Open" and info.phase~="Queue" and i~=4 then ui:join("watch") else ui:route("setup") end
     end
-    title(p,"Pick your stage","1V1   /   THREE ROUNDS",function() ui.roam=true ui:render() end)
+    title(p,"Pick your stage","1V1   /   SIX ROUNDS",function() ui.roam=true ui:render() end)
     for i,v in ipairs(R.venues) do
         local info=ui.board[i] or {phase="Open",count=0}
         local x=135+(i-1)*177
@@ -72,15 +72,21 @@ local function setup(ui,p)
     local function route(n) return function() ui:route(n) end end
     title(p,v.name,"YOUR LOADOUT",route("home"))
     local rows={{"Your style",R.styles[d.style][1],"style"},{"Go-to line",R.types[d.kind][1],"kind"},{"Walkout",R.entries[d.entry],"entry"},
-        {"Hometown",R.cities[d.city],"city"},{"Crew",R.crews[d.crew],"crew"},{"Bot level",i==4 and "Adaptive" or d.level.." / 5","level"}}
+        {"Hometown",R.cities[d.city],"city"},{"Crew",R.crews[d.crew],"crew"},{"Bot level",i==4 and "Adaptive" or d.level.." / 5","level"},
+        {"Host voice",R.tones[d.tone],"tone"},{"Hype level",R.praise[d.praise],"praise"},
+        {"Street look",d.avatar==1 and "Cyan cap" or "Cherry spikes","avatar"}}
     for j,r in ipairs(rows) do
-        local x,y=135+(j-1)%3*233,157+math.floor((j-1)/3)*95
+        local x,y=135+(j-1)%3*233,152+math.floor((j-1)/3)*69
         label(p,r[1],x,y,218,24,16,j<4 and Y or B,A)
-        button(p,r[2],x,y+26,218,55,function()
-            if j==6 then
+        button(p,r[2],x,y+23,218,42,function()
+            if j==9 then
+                d.avatar=3-d.avatar
+                ui.remote:FireServer("Look",d.avatar)
+                ui:render()
+            elseif j==6 then
                 if i==4 then ui:toast("The dojo adapts to your last line.") else d.level=d.level%5+1 ui:render() end
             else ui:route(r[3]) end
-        end,P,W,18)
+        end,j==8 and Y or j==7 and B or P,(j==7 or j==8) and K or W,18)
     end
     button(p,"\u{2039}  Stages",135,372,142,62,route("home"),P,W,18)
     if info.phase=="Open" then
@@ -94,7 +100,7 @@ local function setup(ui,p)
 end
 local function picker(ui,p)
     local d,page=ui.data,ui.page
-    local q=({style={R.styles,"Pick a style"},kind={R.types,"Go-to line"},entry={R.entries,"Entrance"},
+    local q=({tone={R.tones,"Host voice"},praise={R.praise,"Hype level"},style={R.styles,"Pick a style"},kind={R.types,"Go-to line"},entry={R.entries,"Entrance"},
         city={R.cities,"Hometown"},crew={R.crews,"Crew"}})[page]
     title(p,q[2],"TAP TO EQUIP",function() ui:route("setup") end)
     local cols=#q[1]>6 and 4 or 3
@@ -111,7 +117,9 @@ local function picker(ui,p)
             ui:route("setup")
         end,active and Y or P)
         b.Name=txt
-        local hint=page=="style" and help[v[2]] or page=="kind" and help[j]
+        local hint=page=="tone" and ({"Big stadium call","Late night and mellow","Fast and sharp","Deep championship voice"})[j]
+            or page=="praise" and ({"Name and hometown","Bring the applause","Make the beat bow","Crown me the greatest"})[j]
+            or page=="style" and help[v[2]] or page=="kind" and help[j]
         label(b,txt,6,0,w-24,h-(hint and 45 or 13),19,active and K or W)
         if hint then label(b,hint,6,h-65,w-24,41,15,active and K or B) end
     end

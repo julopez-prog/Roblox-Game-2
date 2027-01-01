@@ -1,4 +1,4 @@
-"""Check the saved Studio place against the 23 sources without starting a client."""
+"""Check the saved Studio place against the 26 sources without starting a client."""
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
@@ -21,5 +21,5 @@ for item in xml.iter("Item"):
     assert path not in seen, filename
     assert source.strip() == path.read_text(encoding="utf-8-sig").strip(), filename
     seen.add(path)
-assert seen == expected and len(seen) == 23, expected - seen
-print("PASS 23 matching scripts in the saved place")
+assert seen == expected and len(seen) == 26, expected - seen
+print("PASS 26 matching scripts in the saved place")

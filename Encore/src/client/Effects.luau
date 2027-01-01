@@ -6,7 +6,7 @@ local ball=Enum.PartType.Ball
 local box=Enum.PartType.Block
 function E.new(parent)
     local self=setmetatable({pool={},n=0},{__index=E})
-    for i=1,120 do
+    for i=1,200 do
         local p=Instance.new("Part")
         p.Anchored=true
         p.Name="Ink"..i

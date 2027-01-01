@@ -2,6 +2,9 @@
 local R = {
     premiumPassId = 0, -- optional early unlock of Mint chip only
     music = "", -- rbxassetid://... after importing audio/AfterHours.wav
+    rounds=6, intro=5.6,
+    tones={"Arena roar","Smooth radio","Quick fire","Grand final"},
+    praise={"Straight up","Hype me","Legend status","Max glaze"},
     useAI = true, bpm = 100, pickTime = 16, lead = 1.25,
     venues = {
         {name="Underground Club",cap=24,radius=55,hard=75,x=0,z=-66,yaw=0,color="FF714C",tag="BASSMENT"},
@@ -38,5 +41,11 @@ function R.gate(i,d)
 end
 function R.eligible(seen,elapsed)
     return elapsed>0 and seen>=elapsed*.5
+end
+function R.announce(f)
+    local i=f.tone or 1
+    local title=({"Make some noise","A warm welcome","Get loud","All rise"})[i]
+    local endline=({""," Give it up!"," The beat bows down!"," The reason microphones exist!"})[f.praise or 4]
+    return title.." for "..f.name..", from "..f.city.."!"..endline
 end
 return R

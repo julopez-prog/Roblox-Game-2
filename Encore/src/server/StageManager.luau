@@ -35,7 +35,7 @@ local function send(p,event,data)
 end
 local function cast(s,event,data)
     for p in pairs(s.clients) do send(p,event,data) end
-    if event=="Bar" or event=="Direction" or event=="Move" then
+    if event=="Bar" or event=="WarmChant" or event=="Reaction" or event=="Direction" or event=="Move" then
         for p,v in pairs(nearby) do if v==s then send(p,"Near"..event,data) end end
     end
 end
@@ -54,12 +54,15 @@ local function move(p,pos,lock)
         r.CFrame=CFrame.new(pos)
     end
 end
+local rowChanged
 local function detach(p,back)
     local s=member[p]
     if not s then return end
+    local viewer=s.watch[p]
     s.watch[p]=nil
     s.clients[p]=nil
     member[p]=nil
+    if viewer and not s.clearing then rowChanged(s) end
     if back then move(p,Vector3.new(0,5,15),false) end
     send(p,"Exit",{})
 end
@@ -67,6 +70,7 @@ local function unlisten(p)
     if nearby[p] then nearby[p]=nil send(p,"NearExit",{}) end
 end
 local function reset(s)
+    s.clearing=true
     for p,v in pairs(nearby) do if v==s then unlisten(p) end end
     for p in pairs(s.clients) do detach(p,true) end
     table.clear(s)
@@ -86,12 +90,23 @@ local function reset(s)
     s.ballots={}
     board()
 end
+local function frontRow(s)
+    local ids={}
+    for viewer in pairs(s.watch) do table.insert(ids,viewer.UserId) end
+    table.sort(ids)
+    return ids
+end
+rowChanged=function(s)
+    local ids=frontRow(s)
+    for viewer in pairs(s.clients) do send(viewer,"FrontRow",ids) end
+    for viewer,v in pairs(nearby) do if v==s then send(viewer,"FrontRow",ids) end end
+end
 local function update(s,p)
     local f={}
     for k,a in ipairs(s.f) do
-        f[k]={name=a.name,entry=a.entry,city=a.city,crew=a.crew,record=a.record,style=a.style,look=a.look}
+        f[k]={avatar=a.avatar or k,tone=a.tone or 1,praise=a.praise or 4,name=a.name,entry=a.entry,city=a.city,crew=a.crew,record=a.record,style=a.style,look=a.look}
     end
-    local packet={demo=s.demo,i=s.i,phase=s.phase,turn=s.turn,active=s.active,first=s.first,deadline=s.deadline,
+    local packet={row=frontRow(s),demo=s.demo,i=s.i,phase=s.phase,turn=s.turn,active=s.active,first=s.first,deadline=s.deadline,
         started=s.started,side=s.clients[p],fighters=f,eligible=s.ballots[p]==true,voted=s.voted and s.voted[p],
         result=s.result,tempo=s.tempo,level=s.level,quick=s.quick}
     if nearby[p]==s then
@@ -108,7 +123,7 @@ local function phase(s,name,duration)
             local f=s.f[j]
             title.TextWrapped=true
             title.Text=if not f then "OPEN" elseif s.result then f.name.."\n"..s.result.scores[j].total.." / 100"
-                else f.name.."\n"..(s.turn==0 and f.record or "R"..math.ceil(s.turn/2).." / 3")
+                else f.name.."\n"..(s.turn==0 and f.record or "R"..math.ceil(s.turn/2).." / "..R.rounds)
         end
     end
     s.started=now()
@@ -145,6 +160,7 @@ local function start(s)
     s.result,s.last,s.lastVisual,s.drop,s.pending=nil,nil,nil,nil,nil
     s.seen,s.ballots,s.turn,s.active={},{},0,0
     s.delivery=nil
+    s.lastReply=nil
     for i,f in ipairs(s.f) do
         f.history={}
         f.delivery=nil
@@ -157,14 +173,15 @@ local function start(s)
     end
     s.first=s.quick and 1 or math.random(1,2)
     s.matchStart=now()
-    s.tempo=s.matchStart+5.4
+    s.tempo=s.matchStart+R.intro*2+1.8
     s.votes={0,0}
     s.voted={}
-    phase(s,"Walkout",3.6)
+    phase(s,"Walkout",R.intro*2)
 end
 local function fighter(p,data)
     local rec=C.get(p)
-    return {p=p,name=p.DisplayName,style=data.style,kind=data.kind,entry=data.entry,
+    return {p=p,name=p.DisplayName,tone=idx(data.tone,4) and data.tone or 1,
+        praise=idx(data.praise,4) and data.praise or 4,avatar=idx(data.avatar,2) and data.avatar or 1,style=data.style,kind=data.kind,entry=data.entry,
         city=R.cities[data.city],crew=R.crews[data.crew],look=rec.look,record=rec.wins.." - "..rec.losses,history={}}
 end
 local function point(s,x,y,z)
@@ -184,6 +201,7 @@ local function join(p,i,data)
         local n=count(s.watch)-1
         move(p,point(s,n%10*4-18,1,19+math.floor(n/10)*3),false)
         update(s,p)
+        rowChanged(s)
         if s.phase=="Drop" then send(p,"Bar",s.drop) end
         board()
         return
@@ -198,13 +216,14 @@ local function join(p,i,data)
     unlisten(p) roaming[p]=nil
     local side=#s.f+1
     s.f[side]=fighter(p,data)
+    if p.SetAttribute then p:SetAttribute("EncoreLook",s.f[side].avatar) end
     member[p],s.clients[p]=s,side
     move(p,point(s,side==1 and -5 or 5,0,-19),true)
     if bot then
         s.quick=data.quick==true
         if s.quick then C.metric(p,"QuickStart") end
         s.level=if i==4 then 3 else data.level
-        s.f[2]={name="MC Circuit",style=7,kind=7,entry=math.random(12),city="Server City",crew="Bot League",record="CPU",history={}}
+        s.f[2]={avatar=3-s.f[1].avatar,tone=3,praise=3,name="MC Circuit",style=7,kind=7,entry=math.random(12),city="Server City",crew="Bot League",record="CPU",history={}}
     end
     if #s.f==2 then start(s) else phase(s,"Queue",90) end
 end
@@ -229,6 +248,9 @@ local function drop(s,line,time)
     s.pending={line=line,offset=offset,cheers={},wacks={},audience=table.clone(s.watch)}
     s.drop={spec=spec,at=now()+R.lead,side=side,block=s.focus>=3,froze=line.timeout,ai=line.ai}
     local previous,own=s.delivery,a.delivery
+    s.drop.topic=line.topic
+    s.drop.detail=line.sub
+    s.drop.culture=line.culture
     s.drop.direction=D.vary(D.plan(spec,line.prop),previous,own)
     s.delivery,a.delivery=s.drop.direction,s.drop.direction
     if a.p and not line.timeout then
@@ -250,7 +272,9 @@ local function drop(s,line,time)
         end
         send(a.p,"Profile",q)
     end
-    phase(s,"Drop",R.lead+spec.durationMs/1000+.35)
+    -- Resolve reactions after the audience window. Automated noise never contributes to scoring.
+    s.pending.reply=s.drop.at+math.max(1.55,spec.durationMs/1000-.55)
+    phase(s,"Drop",R.lead+spec.durationMs/1000+1.05)
     cast(s,"Bar",s.drop)
     if R.useAI then
         local packet=s.drop
@@ -322,7 +346,7 @@ local function settle(s)
     local row=Judge.score(h.line,a.history,b.history[#b.history],h.offset,count(h.cheers),count(h.audience),s.drop.spec)
     table.insert(a.history,row)
     if s.i==4 and a.p then s.level=math.clamp(s.level+(row.points>=105 and 1 or -1),1,5) end
-    if s.turn<6 then return nextTurn(s) end
+    if s.turn<R.rounds*2 then return nextTurn(s) end
     for p in pairs(s.watch) do
         if dist(p,s)<=R.venues[s.i].radius and R.eligible(s.seen[p] or 0,now()-s.matchStart) then s.ballots[p]=true end
     end
@@ -350,6 +374,7 @@ local function command(p,cmd,x,y)
         send(p,"Profile",C.get(p))
         return
     end
+    if cmd=="Look" and not member[p] and idx(x,2) and p.SetAttribute then p:SetAttribute("EncoreLook",x) return end
     if cmd=="Roam" and not member[p] then
         if x==true then roaming[p]=true else roaming[p]=nil unlisten(p) end
         return
@@ -405,9 +430,10 @@ local function command(p,cmd,x,y)
             s.requests+=1
             local list=options(s,x,y)
             table.insert(list,G.bonus(x,y,s.f[side].kind,S.current()))
+            if x==3 and y==3 then table.insert(list,G.arrange(3,3,s.f[side].kind,nil,"213")) list[#list].ai=nil end
             s.options=list
             send(p,"Choices",list)
-            if s.requests<=2 and R.useAI then
+            if #list<6 and s.requests<=2 and R.useAI then
                 local kind=s.f[side].kind
                 local prior=lastTopic(s)
                 task.spawn(function()
@@ -458,6 +484,22 @@ local function step(s,t,dt)
     for p in pairs(s.watch) do
         if dist(p,s)>R.venues[s.i].hard then detach(p,false) board()
         elseif s.matchStart and dist(p,s)<=R.venues[s.i].radius then s.seen[p]=(s.seen[p] or 0)+dt end
+    end
+    if s.phase=="Drop" and s.pending.reply and not s.pending.chant and t>s.drop.at+1.5 then
+        local h=s.pending
+        local negative=count(h.wacks)>count(h.audience)*.5
+        local funny=s.drop.direction.mood==2 or h.line.topic==5
+        local response=negative and 6 or funny and 3 or count(h.cheers)>0 and 1 or h.line.tier>=4 and 2 or 4
+        if response==s.lastReply and not negative then response=response==1 and 5 or 1 end
+        h.chant=response
+        cast(s,"WarmChant",response)
+    end
+    if s.phase=="Drop" and s.pending.reply and t>=s.pending.reply and s.pending.chant then
+        local response=s.pending.chant
+        s.pending.reply=nil
+        s.lastReply=response
+        s.drop.reaction=response
+        cast(s,"Reaction",{id=s.drop.spec.barId,index=response})
     end
     if t<s.deadline then return end
     if s.phase=="Walkout" then phase(s,"Coin",1.8)

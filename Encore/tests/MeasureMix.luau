@@ -7,7 +7,7 @@ local pool={}
 for _,p in ipairs(workspace.LocalShow:GetChildren()) do
     if p.Name:match("^Ink%d+$") then table.insert(pool,p) end
 end
-assert(#pool==120)
+assert(#pool==200)
 local samples,zero,minimum,peak=0,0,1,0
 local connection=run.RenderStepped:Connect(function()
     local rms=meter.RmsLevel
@@ -20,5 +20,5 @@ local connection=run.RenderStepped:Connect(function()
 end)
 task.delay(120,function()
     connection:Disconnect()
-    print(string.format("BARBREAK | %d samples | %d zero | min %.7f | peak %d/120",samples,zero,minimum,peak))
+    print(string.format("BARBREAK | %d samples | %d zero | min %.7f | peak %d/200",samples,zero,minimum,peak))
 end)

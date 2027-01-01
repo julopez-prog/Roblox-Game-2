@@ -1,32 +1,58 @@
-# BARBREAK Encore verification
+# Encore verification  /  six-round edition
 
-## What ran
+## Studio multiplayer
 
-| Check | Result | Scope |
-|---|---|---|
-| Saved place | Pass | Parsed the local XML and compared each of the 23 embedded scripts with its source. All runtime scripts compiled with Luau. |
-| Final solo dojo match | Pass | Quick practice reached the weighted verdict, 77.7 to 89.8. Six distinct lines. The local plan arrived on every turn. Five AI refinements arrived within the allowed time. Two of the three player bars received AI refinements. The player’s three choices used Places, Animals and Online. |
-| Delivery | Pass in this sample | The six effective moods were Cool, Triumphant, Playful, Cool, Triumphant and Fired up. TTS reported playback on 6/6 turns at a sample 1.97 seconds after the bar event. This checks playback state. It cannot establish perfect pronunciation, sync, or full playback of every line. |
-| Audio and visible effects | Sampled pass | The same Studio session recorded 3,900 render frames in 65.0 seconds, 59.99 FPS, zero silent RMS readings and minimum software RMS 0.001782. Visible Ink peaked at 65/120 in every-sixth-frame sampling. The beat used the local mix. Effects other than Ink have separate costs. |
-| Walk-up shows | Pass in solo Studio | Moved a test player close to the Club and Rooftop. Saw and heard a hosted performance without occupying a seat. Near the private dojo, both voice gains were zero and the show was hidden. Taking the mic replaced the exhibition. After correcting a brief transition gap, a club run including preview and stage changes recorded 0 zero-RMS frames out of 5,088, with minimum 0.000369. All six club speech samples were playing. |
-| Final presentation tests | Pass in solo Studio | The server logged all six presentations followed by all 12 entrances across four venues. Checked the reactions, mood label and audience ballot on the client. The tours restored the test character to the hub. |
-| Core bank | Pass offline | Six reference timelines, 736 base combinations, substitutions, gates, weights, scoring and ballot rules. The distinct text audit fixes the initial and previous topic. It checks 676 strings across base, weekly, extra and model-arranged options. |
-| Remix | Pass offline | 10,000 distinct texts, two clauses each. All 80,000 line and bar-type combinations produced both gestures and a mood. The 20,000-gesture histogram uses bar type 1. The planner rejected invalid model codes and avoided repeat moods and openings in 50 repeated-input tests. |
-| Controls and progression | Sampled pass | Earlier Encore Studio runs covered loadout selection, weekly and AI choices, a rematch, goals, 40 XP and a second mic. The landscape phone emulator check preceded the final plaza changes. A manual Quick Battle reached its first line in 17.19 s. The final scripted dojo test measured 16.33 s from player join, including harness setup. |
-| Four stages at once | Pass with mock services | A simulated clock drove four simultaneous matches with 24/30/60/4 seats. Covered dojo invitations, spectators joining late, 15-second voting, forgery and duplicate rejection, no-voter fallback, rematch consent, reactions, XP, store merge, rotation and exhibition preemption. |
-| Export contracts | Pass | Six Studio fixtures validated against JSON Schema with unsafe mode rejected. TypeScript compiled in strict mode. |
-| Release tests | Open | Physical phones, real concurrent clients and full rooms, high latency, all-line speech moderation, cloud persistence, analytics, passes, imported audio seams and final loudness. No experience or audio was published to Roblox. |
+Two simulated Roblox players dueled on the Underground Club stage. One spectator joined the audience, and one entered Explore 22 studs from the stage. These were four independent Studio clients connected to a local server. A temporary driver picked lines and tapped reactions through the same Battle remote as the menu. The driver is only in the tests directory. It is excluded from the saved game.
 
-| Playful delivery | Reversal |
+[Watch the 19-second Studio reel with sound](../Media/Showcase.mp4) · [Inspect the four client measurements](tests/FourClients.json) · [Read the choreography sheet](../Research/Culture/Choreography.csv)
+
+| Final multiplayer sample | Rapper A | Rapper B | Seated spectator | Street listener |
+|---|---:|---:|---:|---:|
+| Custom host introductions heard by the client | 2 | 2 | 2 | 2 |
+| Spoken bars playing with positive volume | 12/12 | 12/12 | 12/12 | 12/12 |
+| Distinct clause positions drawn | 26/26 | 26/26 | 26/26 | 26/26 |
+| Crowd replies and shout playbacks | 12 | 12 | 12 | 12 |
+| Only boo, by turn | 4 | 4 | 4 | 4 |
+| Nonzero RMS and playing bass, sampled frames | 991/991 | 988/988 | 991/991 | 993/993 |
+| Game errors or sound-load warnings | 0 | 0 | 0 | 0 |
+
+Each client saw the same door, bin and rising audience on turn one. Nine turns received timely model direction. Three used the local plan. The vote was 0–1 and all clients named the second rapper the winner. Each client bound a spectator ID, and the street listener detected its walking MC. The mix was positive on all 3,963 sampled performance frames. These frame counts exclude introductions, picking and voting. They are not FPS figures. Studio also reported unrelated plugin-icon fetch errors, counted separately in the JSON.
+
+### What changed during testing
+
+1. The first session reached the verdict with 12 voice playbacks on each client. Simultaneous host synthesis generated a client rate warning. The two requests were staggered.
+2. The next test had 11/12 lead playbacks per client. The logs also showed HTTP 429 responses during the early chant preloads. We removed bulk chant preloading, load only the crowd response selected after the reaction window and use playback controls to fit the voice within the time available.
+3. The last four-client run passed the checks above. The final solo review removed a redundant choice heading, moved the information card clear of the host, varied the host pitch and reduced effect levels during speech. These presentation changes were tested in solo Studio after the multiplayer run.
+4. The included video uses a scripted Studio replay with fictional players. [Stems](tests/Stems.luau) verified nonzero output separately from the host, MC, bass, backing mix and crowd. Each measurement came from a temporary Roblox AudioAnalyzer. The user-facing game contains no test drivers.
+
+Run `python tests/CheckSession.py` to check the stored report. The [test setup](tests/Multiplayer.md) describes how to generate another report.
+
+## Test coverage
+
+| Check | Result and scope |
 |---|---|
-| ![Playful reaction](../Media/Playful.jpg) | ![Rebuttal](../Media/Reverse.jpg) |
+| Saved place | Parsed the local XML and compared all 26 embedded scripts with their source copies. The 26 include the previous prop library for compatibility. |
+| Choreography | The fixed-input bank produced 10,676 plans containing 21,917 spoken clauses. No selectable clause used the emergency fallback. Including alternate initials and previous topics, 10,813 plans passed. |
+| Visual coverage | The code exercised 115 object names, 28 actions and 702 distinct object/action pairs. Each full plan had a distinct sequence of parameters and geometry fingerprints in the offline sample. The test recorded 2,630,073 primitive draws at three points per clause including the fracture overlay. The peak illustration with fracture used 58 pooled pieces. The pool has 200 parts shared with the rest of the show. |
+| Interpretation | Two bars can reuse the same bin, crown or other motif. The fingerprint checks differences in model placement, timing and size. A passing fingerprint does not guarantee every combination will look equally distinctive or convey every figure of speech. |
+| Core and Remix | Six timeline fixtures, 736 base combinations, weights, substitutions and scoring. All 80,000 combinations of Remix ID and bar type produced both gestures and a mood. The 20,000-gesture study histogram uses bar type 1. |
+| Simulation | Four concurrent twelve-turn matches with mock services, 24/30/60/4 caps, private invites, voting and timeout, duplicate rejection, rematch consent, rotation, XP, store merge, previews and exhibition priority. |
+| Export contracts | Six Studio fixtures checked against JSON Schema with unsafe mode rejected. TypeScript checked in strict mode. |
+| Release work | Test physical phones, streaming, full rooms, regional TTS availability, real avatar thumbnail retrieval, requests under load, cloud persistence and final loudness. The four-client test runs on one computer. It is not a device performance benchmark. No game or audio was published to Roblox. |
 
-### Repeat the Encore checks
+A voice sample records the playback flag and audible gain on the client. The meter covers the entire bus. Neither measures pronunciation, end-to-end intelligibility, every sample of speech or physical device volume. TTS can still be unavailable or moderated. A seat binding proves the spectator ID arrived, while Studio test IDs may have no avatar thumbnail.
 
-- Run `python tests/Place.py` to compare the saved script sources. The check ignores whitespace at the outer edges of a script.
-- Run `python ../Research/Culture/audit.py` with a Luau CLI executable as an optional last argument. The script invokes Culture and Dialogue, compares with the two CSV exports and checks the Wikipedia totals.
-- Start a clean single-player session and run [QuickMatch](tests/QuickMatch.luau) once in the **Client** Command Bar with the menu open. Leave it alone for 65 seconds. The output includes the initial plan, accepted AI changes, pitch, speech samples and meter summary. The client also exposes the strings in PlayerGui → BARBREAK → Log and Meter. Each fresh run draws new lines.
-- Run [StageTour](tests/StageTour.luau) from the **Server** Command Bar at the picker. It cycles through twelve entrances on all four stages and exercises a sample spectator ballot. The tour and the six-bar reel below bypass normal matchmaking.
+| Recycle bin | Breakaway stage |
+|---|---|
+| ![Declined](../Media/Declined.jpg) | ![Front row](../Media/FrontRow.jpg) |
+
+### Reproduce the checks
+
+- Run `python tests/Place.py` to compare source and place. Then run `python tests/Draw.py` and `python ../Research/Culture/audit.py` with the Luau CLI executable as an optional last argument. Draw uses a scalar transform recorder, not screenshots. The audit compares the game bank with the study CSV files.
+- Run [StoryReel](tests/StoryReel.luau) in the **Server** Command Bar during solo Play at the menu. Expect a lobby portal, a trash can rejecting a file, then the front audience row jumping. This reproduces the reported example without waiting for the relevant topic to be picked.
+- In a new solo session, use [QuickMatch](tests/QuickMatch.luau) in the **Client** Command Bar to play all six Remix groups in the dojo. Leave it running for 152 seconds. Read PlayerGui → BARBREAK → Log and Meter.
+- The [four-client test instructions](tests/Multiplayer.md) explain the temporary server and client scripts. Never install these in a live experience.
+- The [entrance tour](tests/StageTour.luau) bypasses the normal match timer and shows all twelve entrances in pairs at the four stages.
 
 ## Six core bars
 
@@ -64,7 +90,7 @@ Use a local test server with real clients for these acceptance checks. The simul
 | Practice Dojo | 66, 0 | 4 invited | 45 | 45 | 45 |
 
 - **Isolation.** Start different topics on two stages. Watch one. Verify the other stage never sends captions, punches or voices. In Walk mode cross 45, 55, 75, 80, 85 and 110 studs where applicable. Beyond 45, expect simplified cutaways. Voices are full through 55 unless the stage cuts sooner. Beyond 55, expect 55/distance and a 1,200 Hz low-pass. At the stage hard limit the mix closes. Moving past it releases the seat. Check the pulsing hub marker.
-- **Time and votes.** Join before the coin, stay inside the attendance radius and cheer within 1.5 s. Compare a viewer arriving in turn six. Only the first should see a glowing ballot. Verify one vote per eligible viewer over 15 seconds, no self-voting, automatic resolution without eligible spectators, and a weighted tiebreak. The final scores should sum the 35/25/25/15 parts.
+- **Time and votes.** Join before the coin, stay inside the attendance radius and cheer within 1.5 s. Compare a viewer arriving in turn twelve. Only the first should see a glowing ballot. Verify one vote per eligible viewer over 15 seconds, no self-voting, automatic resolution without eligible spectators, and a weighted tiebreak. The final scores should sum the 35/25/25/15 parts.
 - **Input.** Try three focus taps, a wave, a taunt, timer expiry, an out-of-turn request and a mid-match quit. Expect the 15% shake reduction, a freeze penalty on expiry and release of the stage after abandonment. Cycle through all 12 entrances. Verify the first player keeps opening each round.
 - **Venue.** Watch for hardwood cracks and cone movement, rooftop glass fragments and sign motion, hydraulic dip, truss and confetti, or dojo mat waves and wood splinters. Verify all restore after the hit. The stage uses stylized reversible geometry.
 - **Continuity.** On failed TTS and absent music, listen for the uninterrupted room bed. For T3–5, inspect Bed.Volume for ~0.501× gain for 220 ms. Check the scheduled pre-lap at 380 ms versus the cut at 490 ms. Capture the mixed output, check for silent spans and measure loudness against −16/−14/−12/−10/−8 LUFS targets. Try poor network conditions and delayed voice generation. Exact millisecond sync is not certified.
