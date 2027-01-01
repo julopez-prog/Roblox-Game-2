@@ -11,16 +11,20 @@ local shared=game.ReplicatedStorage.BarBreak
 local r=shared.Battle
 local R=require(shared.Rules)
 local T=require(shared.Timeline)
-local S=require(shared.Season)
 local function tour()
     root.Anchored=true
     local a={name="Tempo",entry=1,style=2,city="Metro Bay",crew="South",record="12 - 3",look=3}
     local b={name="Static",entry=2,style=7,city="West Pier",crew="North",record="9 - 2",look=5}
-    local G=require(game.ServerScriptService.BarBreak.TopicRoastGenerator)
-    local lines={{1,3,3},{5,1,8},{4,1,1},{6,2,7},{2,1,3},{3,1,6}}
+    local lines={
+        {"You watch reruns 24/7, even the remote needs a break!",1},
+        {"Your bars buffer on stage, the replay beat you here, watch the front row rise!",4},
+        {"Your cut draws a crowd, even combs laugh out loud!",3},
+        {"Your sneakers smell like trouble, even the breeze went home!",3},
+        {"That couch knows your name, your snacks got top billing!",5},
+        {"Tokyo neon cuts the night, your live stream ducked out of sight!",5,1},
+    }
     for i=1,6 do
         local n=({1,2,3,4,1,2})[i]
-        local v=R.venues[n]
         root.CFrame=R.frame(n,4)*CFrame.new(0,0,25)
         a.entry=i*2-1
         b.entry=i*2
@@ -35,12 +39,11 @@ local function tour()
         state("Walkout",R.intro*2,1)
         task.wait(R.intro*2+.05)
         local row=lines[i]
-        local line=G.options(row[1],row[2],row[3],"T")[1]
-        local spec=T.compile(line.text,line.tier,R.types[line.kind][4],"tour-"..i,spitter,3-spitter)
+        local spec=T.compile(row[1],row[2],"scheme","tour-"..i,spitter,3-spitter)
         local duration=R.lead+spec.durationMs/1000+1.86
         local side=i==3 and 0 or 1
         state("Drop",duration,side)
-        r:FireClient(p,"Bar",{spec=spec,at=workspace:GetServerTimeNow()+R.lead,side=spitter,bonus=true})
+        r:FireClient(p,"Bar",{spec=spec,at=workspace:GetServerTimeNow()+R.lead,side=spitter,bonus=true,culture=row[3]})
         task.wait(R.lead+1.51)
         r:FireClient(p,"WarmChant",i)
         task.wait(spec.durationMs/1000+.06-1.51)

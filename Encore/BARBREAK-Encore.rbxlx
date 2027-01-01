@@ -344715,8 +344715,22 @@ function A:expression(beat,fraction,progress)
         pace=inflection[2]-inflection[4]*before
         self.emphasis=math.min(1.39,self.emphasis*(1+inflection[3]*accent-.12*before))
     end
-    self.pitch.Pitch=2^((m[2]*.48-.65+arc)/12)/self.fit
-    self.voice.PlaybackSpeed=self.fit*math.clamp(pace*(1.012+(m[3]-1.13)*.22+.068*attack-.061*stress),.91,1.13)
+    -- Use the player's actual position. A slow inflection or a late synthesis
+    -- can otherwise leave the punchline playing underneath the crowd reply.
+    local rate=self.fit*math.clamp(pace*(1.012+(m[3]-1.13)*.22+.068*attack-.061*stress),.91,1.13)
+    local correction=1
+    if self.ready and self.spoken and self.voice.IsPlaying and progress then
+        local left=self.limit*(1-progress)
+        local audioLeft=self.voice.TimeLength-self.voice.TimePosition
+        local floorRate=audioLeft/math.max(.08,left-.08)
+        if floorRate>rate then
+            local adjusted=math.min(1.5,floorRate)
+            correction=adjusted/rate
+            rate=adjusted
+        end
+    end
+    self.pitch.Pitch=2^((m[2]*.48-.65+arc)/12)/(self.fit*correction)
+    self.voice.PlaybackSpeed=rate
 end
 function A:speak(t)
     if self.murmur and t>=self.murmur then
@@ -344727,7 +344741,12 @@ function A:speak(t)
     if self.ready then
         self.spoken=true
         if t<self.limit-.25 then
-            self.voice.TimePosition=math.min(self.voice.TimeLength,math.max(0,t-.2)*self.fit)
+            -- Keep the opening when it fits. Late spectators join the phrase
+            -- in progress instead of seeking to the end of a short clip.
+            local length=self.voice.TimeLength
+            local seek=math.max(0,length-(self.limit-t-.08)*1.46)
+            if t>.5 then seek=math.max(seek,length*t/self.limit) end
+            self.voice.TimePosition=seek
             self.voice:Play()
         end
     elseif not self.fallbackAt or t>=self.fallbackAt then
