@@ -1,6 +1,20 @@
 # Encore animation checks
 
-**Live Studio tour passed.** The [client report](LiveTour.json) comes from solo Play in the existing Encore window, using one local client and server and two animated performers. The tour uses scripted battle events and a spectator camera for the third run. No additional Studio windows were launched. The automated checks use the game's own audio meters. System output included unrelated audio, so these results cannot establish the subjective quality of the final device mix.
+**Two-client Studio playtest passed.** One local test server ran four six-round matches with exactly two independent player clients. Both clients dueled at the three public venues. In the private Dojo, the first client faced MC Circuit and the second accepted an invitation to watch, react and vote. The [client measurements](LivePair.json) came from the [two-client test](Multiplayer.md). The playable place excludes the test drivers.
+
+| Venue | Music | Voiced bars with music and crowd replies per client | Animation cues per client |
+|---|---|---:|---:|
+| Underground Club | Turnstile | 12/12 | 27/27 |
+| Neon Rooftop | Skyline | 12/12 | 27/27 |
+| FlipBlox Main Arena | RoundhouseMenu | 12/12 | 27/27 |
+| Practice Dojo | AfterHours | 12/12 | 26/26 |
+| **Total** | **4 tracks** | **48/48** | **107/107** |
+
+Both clients matched the scene order, performers, guide IDs and crowd response on every turn. Each venue included a full set, a stage shot, a crowd shot, a blooper and a legendary signature. The run covered 27 distinct guide IDs, with repeated selections across venues for comparison. The median difference between observed cue starts was 26 ms, the 95th percentile was 46 ms and the largest difference was 129 ms. These figures include local frame sampling delays.
+
+Both clients registered eight host introductions with matching captions, all six crowd reply types across the matches and the same verdicts. The Dojo spectator triggered the only boo on turn four and voted for side one. Both clients recorded the 1–0 vote. The final run had zero game script errors, sound-load or rate warnings, substitute lines or observed speech and shout overlap. The separate R07554 synthesis check succeeded on both clients.
+
+**Scope.** Client-side probes measured playback and RMS levels in Studio using the local preview files. The camera checks sampled actor positions, movement, active effects and stage return. These checks cannot establish speaker quality, perceived lip sync or continuous visibility between frames. The full catalogue was checked offline. The [earlier solo tour](LiveTour.json) used scripted events with two animated performers on one client.
 
 ## What shipped
 
@@ -38,8 +52,9 @@ Each entry runs a combination of reusable 3D shapes, scenery, prop paths, camera
 
 - Roblox Studio read only the first section of a split XML CDATA string and truncated the menu module. The achievement comparison is now safe to embed. Both the packer and place test reject that sequence.
 - Filtered host reads could leave incorrect subtitles. Shorter introductions now use the same alternate wording as the voice if the first read fails. The tour checks both captions on each stage.
-- A forced break in a continuous line caused an audio loading warning during C005. The Cool preset keeps the original phrasing. The repeat test played the line without a warning.
-
+- A forced break in C005 caused a speech loading warning. All six deliveries now keep the comma before its final clause.
+- During Dojo turn eight both clients received a speech rejection for R07554. The voiceover now refers to a film crew. The authored caption, shot ID and camera gag stay intact. A rejected line gets one clean call to the room before falling back to captions if speech remains unavailable.
+- A crowd reply could interrupt a late syllable or disappear as the choices opened. The reply now waits up to 260 ms for speech to finish, starts both crowd layers together, and can ring into the pick or vote screen. A new bar or stage exit cancels pending audio.
 - The rerun lounge could disappear at low tiers or leave an MC behind. It now stays up from the first word through the payoff and seats both performers.
 - Live music retained gain beyond the hard radius. The mixer now gates output while the playback clock continues.
 - The projection test initially detected 83 foreground intersections. A face visibility check now fades a blocking part for that frame. The repeated test detected zero.
@@ -62,6 +77,7 @@ python tests/AllShots.py
 python tests/MixClock.py
 python tests/BuildTour.py
 python tests/TourAudit.py
+python tests/CheckPair.py
 ```
 
 StudioFrames.py and StudioProjection.py each emit a self-contained command for Studio's Luau evaluator. AllShots.py uses the data behind the PDF in design. The audio preview installer is [Install-StudioAudio.ps1](../audio/Install-StudioAudio.ps1). No audio was uploaded to Roblox.
@@ -77,6 +93,6 @@ Open the separate [Studio tour](../BARBREAK-Encore-Studio-Tour.rbxlx) in a free 
 | FlipBlox Main Arena | C005 front row | Laughter |
 | Practice Dojo | C062 outtake | Oh snap |
 
-Inspect the BARBREAK_TOUR result in Output or the TourCheck string in PlayerGui. Each run checks both introductions, the selected track during speech, vocal pitch change, effects, the expected shout and audience response, performer motion, camera framing, return to stage and the ordered visual cues. The issues list identifies the affected run and missing evidence. A CHECK result also flags client errors, speech overlap or timeout. Listen separately for clipping, natural phrasing and loop seams. The scripted boo tests presentation. The simulated match tests majority voting. A real two-client match and physical-phone performance remain unverified.
+Inspect the BARBREAK_TOUR result in Output or the TourCheck string in PlayerGui. Each run checks both introductions, the selected track during speech, vocal pitch change, effects, the expected shout and audience response, performer motion, camera framing, return to stage and the ordered visual cues. The issues list identifies the affected run and missing evidence. A CHECK result also flags client errors, speech overlap or timeout. Listen separately for clipping, natural phrasing and loop seams. The scripted boo tests presentation. The [two-client test](Multiplayer.md) exercises an actual spectator reaction and vote in the Dojo. Physical-phone performance remains unverified.
 
 For the six-round match, run [QuickMatch.luau](QuickMatch.luau) in the client command bar during a fresh solo Play of the main place. Set `clickToJoin` to true to test the menu button. The helper chooses one card per category. The game server handles the bot, reaction selection, timing, scoring and progression. Inspect `PlayerGui.BARBREAK.QuickCheck` at the verdict. The match samples voice activity through the lip meter and checks the crowd player's playback state. The separate tour uses isolated meters for the voice and crowd buses.

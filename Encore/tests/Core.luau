@@ -6,9 +6,19 @@ local Topics=require("../src/shared/Topics")
 local G=require("../src/server/TopicRoastGenerator")
 local J=require("../src/server/AIJudgeService")
 local D=require("../src/shared/Delivery")
+local cameraLine=require("../src/server/Culture").line(7554,3)
+local camera=T.compile(cameraLine.text,3,"scheme","camera",2,1)
+for mood=1,#D.moods do
+    assert(D.reading(camera,mood):find("film crew needs a volunteer",1,true))
+    assert(camera.text==cameraLine.text)
+end
 local comb=T.compile("Your cut draws a crowd, even combs laugh out loud!",3,"scheme","tour-3",2,1)
-assert(D.reading(comb,1)==comb.text)
-assert(D.reading(comb,5):find("...",1,true))
+for mood=1,#D.moods do
+    assert(D.reading(comb,mood):find(", even combs",1,true))
+end
+local separate=T.compile("That couch knows your name, your snacks got top billing!",5,"scheme","tour-5",1,2)
+assert(D.reading(separate,5):find("...",1,true))
+assert(D.reading(separate,1)==separate.text)
 assert(R.announce({hostLine="Welcome to the stage!"})=="Welcome to the stage!")
 local cases={
     {"You smell like poo, and you will cry boohoo.",3,"scheme",{"smell","cry"},2},

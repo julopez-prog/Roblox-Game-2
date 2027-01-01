@@ -15,6 +15,7 @@ for item in xml.iter("Item"):
     name = props.find("*[@name='Name']").text
     source = props.find("*[@name='Source']").text
     assert ']]>' not in source, f"Studio would truncate {name} at a split CDATA boundary"
+    assert not any(marker in source for marker in ("PairCheck","StartReel","ExecuteMultiplayerTestAsync")), name
     filename = name + suffixes[kind] + ".luau"
     matches = [path for path in expected if path.name == filename]
     assert len(matches) == 1, filename

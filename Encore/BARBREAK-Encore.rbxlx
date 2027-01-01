@@ -344619,25 +344619,40 @@ function A:warmChant(i)
 end
 function A:chant(i)
     local v=self.chants[i]
-    -- Only the majority-vote path can trigger boos. No cheering layer there.
-    local layer=({"Roar","Cheers","Laugh","Roar","Cheers"})[i]
-    local hasRoom=layer and self:roomSound(layer,({1.1,1.15,.99,.94,1.05})[i],.91)
-    self:cue(i==6 and "scratch" or "crowd",.19)
-    v.Volume=if hasRoom then (i==3 and .14 or .41) else .94
-    v.PlaybackSpeed=({.88,1.08,1.07,1.01,1.06,.77})[i]
-    local token=self.token
-    task.delay(hasRoom and .135 or 0,function()
-        if token~=self.token then return end
+    -- The network reaction can arrive while a delayed voice still has a
+    -- syllable left. Let that finish before starting either crowd layer.
+    self.spoken=true
+    self.chantEpoch=(self.chantEpoch or 0)+1
+    local epoch=self.chantEpoch
+    local performer=self.voice
+    local function answer()
+        if self.chantEpoch~=epoch then return end
+        if performer and performer.IsPlaying then performer:Pause() end
+        -- Only the majority-vote path can trigger boos. No cheering layer there.
+        local layer=({"Roar","Cheers","Laugh","Roar","Cheers"})[i]
+        local hasRoom=layer and self:roomSound(layer,({1.1,1.15,.99,.94,1.05})[i],.91)
+        self:cue(i==6 and "scratch" or "crowd",.19)
+        v.Volume=if hasRoom then (i==3 and .14 or .41) else .94
+        v.PlaybackSpeed=({.88,1.08,1.07,1.01,1.06,.77})[i]
         v.TimePosition=0
         v:Play()
+    end
+    if not performer or not performer.IsPlaying then answer() return end
+    local cutoff=os.clock()+.26
+    task.spawn(function()
+        repeat task.wait() until self.chantEpoch~=epoch or not performer.IsPlaying or os.clock()>=cutoff
+        answer()
     end)
 end
-function A:cancel()
+function A:cancel(keepCrowd)
     self.token+=1
     self.murmur=nil
-    for _,o in pairs(self.audience) do if o.IsPlaying then o:Stop() end end
+    if not keepCrowd then
+        self.chantEpoch=(self.chantEpoch or 0)+1
+        for _,o in pairs(self.audience) do if o.IsPlaying then o:Stop() end end
+        for _,v in ipairs(self.chants) do if v.IsPlaying then v:Pause() end end
+    end
     for _,v in ipairs(self.hosts) do if v.IsPlaying then v:Pause() end end
-    for _,v in ipairs(self.chants) do if v.IsPlaying then v:Pause() end end
     self.hostReady=nil
     for _,v in ipairs(self.voices) do if v.IsPlaying then v:Pause() end end
     for _,o in ipairs(self.pool) do o:Stop() end
@@ -344667,6 +344682,7 @@ function A:prepare(d)
         self.murmur=math.min(self.limit-.98,d.spec.beats[1].durationMs/1000-.14)
     end
     self.voiceLine=D.reading(d.spec,self.plan.mood)
+    self.adLib=false
     voice.Speed=math.clamp(math.max(mood[3]-.11,words/(self.limit*3.05)),.96,1.23)
     voice.PlaybackSpeed=1
     self.pitch.Pitch=2^((.48*mood[2]-.65)/12)
@@ -344675,9 +344691,13 @@ function A:prepare(d)
             voice.Text=self.voiceLine
             return voice:LoadAsync()
         end)
-        if token==self.token and (not ok or status~=Enum.AssetFetchStatus.Success) and self.voiceLine~=d.spec.text then
+        -- If synthesis rejects a line, use a clean call to the room instead
+        -- of resubmitting the same words. Never start audio for a stale bar.
+        if token==self.token and not self.spoken and (not ok or status~=Enum.AssetFetchStatus.Success) then
+            self.adLib=true
+            self.voiceLine=({"One time for the front row!","Let me hear the whole room!"})[d.side]
             ok,status=pcall(function()
-                voice.Text=d.spec.text
+                voice.Text=self.voiceLine
                 return voice:LoadAsync()
             end)
         end
@@ -344903,7 +344923,11 @@ function B:state(s)
         end
         rig.mic.Color=Color3.fromHex(S.looks[f and f.look or 1][2])
     end
-    if s.phase~="Drop" then self.drop=nil self.audio:cancel() end
+    if s.phase~="Drop" then
+        self.drop=nil
+        -- A late reply may ring into the choice screen, never the next line.
+        self.audio:cancel(s.phase=="Pick" or s.phase=="Vote")
+    end
     if s.phase=="Coin" or s.phase=="Result" then self.audio:cue("coin") end
     if s.phase=="Walkout" then self.audio:cue("crowd") self.audio:intro(s.fighters,clock()-s.started) end
     if s.fighters[2] then
@@ -349053,14 +349077,14 @@ function D.vary(plan,previous,own,fallback)
     end
     return plan
 end
--- Punctuation is an instruction for the synthetic performance only. Captions,
--- scoring, the matched nouns and the original authored text remain identical.
+-- Spoken direction only. Never change the shot key, scoring or authored caption.
 function D.reading(spec,mood)
     local line=spec.text
     local last=spec.beats[#spec.beats].clause
-    -- Cool delivery keeps the authored comma. A forced sentence break can
-    -- interrupt a continuous read and caused a failed synthesis in the arena.
-    if mood~=1 and #spec.beats>1 and line:sub(-#last-1,-2)==last then
+    -- A continuation such as "even the remote needs a break" belongs to the
+    -- same breath, even when the previous verse changes the chosen mood.
+    local continuous=mood==1 or last:lower():match("^even%s")
+    if not continuous and #spec.beats>1 and line:sub(-#last-1,-2)==last then
         local head=line:sub(1,-#last-2)
         if head:match(",%s*$") then
             local rest=(mood==4 or mood==5) and "... " or ". "
@@ -349069,6 +349093,9 @@ function D.reading(spec,mood)
     end
     if mood==3 or mood==6 then line=line:gsub("%.$","!") end
     if mood==4 then line=line:gsub("!$",".") end
+    -- Keep the camera gag about making a movie. The original call for a
+    -- webcam volunteer was rejected by Studio on both clients (R07554).
+    line=line:gsub("([Yy])our webcam needs a volunteer","%1our film crew needs a volunteer")
     return (line:gsub("24/7","twenty four seven"):gsub("2004","two thousand four"))
 end
 return D

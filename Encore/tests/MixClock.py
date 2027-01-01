@@ -16,6 +16,8 @@ local D=require("../src/shared/Delivery")
 local Sheet=require("../src/shared/ShotList")
 local Enum={AssetFetchStatus={Success=1}}
 local task={spawn=function(f) f() end,delay=function(_,f) f() end}
+local now=0
+local os={clock=function() return now end}
 local Audio=(function()
 ''' + bed[bed.index('local A={}'):] + '\nend)()\n' + lines + '''
 local function clip(len)
@@ -76,6 +78,58 @@ end
 print("Modeled lines",count,"overlaps",overlaps,"unfinished",late,"lost openings on short delays",skipped)
 print("Late spectator joins",joins)
 assert(count==270 and overlaps==0 and late==0 and skipped==0 and joins==24)
+-- Exercise simultaneous network/audio events without time-based sleeps.
+for _,mode in {"immediate","tail","stalled","cancel","boo"} do
+    now=0
+    local v,shout=clip(1),clip(1)
+    local k=mode=="boo" and 6 or 1
+    local room=0
+    local a=setmetatable({voice=v,voices={v},token=0,hosts={},audience={},hits={},pool={},chants={shout},
+        cue=function() end,roomSound=function() assert(not v.IsPlaying) room+=1 return true end},{__index=Audio})
+    a.chants[k]=shout
+    if mode~="immediate" then v:Play() end
+    task.wait=function()
+        assert(not shout.IsPlaying and room==0 and now<.3)
+        now+=.03
+        if mode=="tail" and now>=.09 then v.IsPlaying=false end
+        if mode=="cancel" then a:cancel() end
+    end
+    a:chant(k)
+    assert(not v.IsPlaying and shout.IsPlaying==(mode~="cancel"))
+    assert(room==((mode=="boo" or mode=="cancel") and 0 or 1))
+    if mode=="stalled" then assert(now>=.26 and now<.3) end
+    if mode=="tail" then assert(now>=.09 and now<.2) end
+    a:cancel(true)
+    assert(shout.IsPlaying==(mode~="cancel"))
+    a:cancel()
+    assert(not shout.IsPlaying)
+end
+print("PASS instant, delayed, stalled, canceled and boo reactions")
+-- A blocked line gets one unrelated clean ad-lib. Cancellation must also
+-- invalidate an in-flight load, even if a later request succeeds.
+for _,mode in {"blocked","offline","cancel","interrupt"} do
+    local v=clip(1)
+    local a=setmetatable({pitch={},voices={v},token=0,hosts={},audience={},hits={},pool={},chants={}}, {__index=Audio})
+    local spec=T.compile("Lights on the stage, time to turn the page!",3,"scheme","load",1,2)
+    local spoken={}
+    v.LoadAsync=function(self)
+        table.insert(spoken,self.Text)
+        if mode=="cancel" or mode=="interrupt" and #spoken==2 then a:cancel() end
+        if mode=="offline" then error("offline") end
+        return #spoken==1 and 0 or 1
+    end
+    a:prepare({spec=spec,side=1,direction=D.plan(spec)})
+    assert(#spoken==(mode=="cancel" and 1 or 2))
+    if #spoken==2 then assert(spoken[2]~=spoken[1] and spoken[2]~=spec.text) end
+    assert(a.ready==(mode=="blocked"))
+    if a.ready then
+        a:speak(0)
+        assert(a.adLib and v.IsPlaying)
+    else
+        assert(not v.IsPlaying)
+    end
+end
+print("PASS alternate delivery, offline failure and cancellation on either load")
 '''
 with NamedTemporaryFile('w', dir=here, suffix='.luau', encoding='utf-8', delete=False) as f:
     f.write(src)

@@ -48,7 +48,7 @@ local event=game.ReplicatedStorage.BarBreak.Battle.OnClientEvent:Connect(functio
         data.expected+=#d.spec.beats
     elseif e=="Reaction" and run and d.id==run.id then
         run.reaction=d.index
-        if S.MC1.IsPlaying or S.MC2.IsPlaying then data.overlaps+=1 end
+        if S.MC1.IsPlaying or S.MC2.IsPlaying then run.lateVoice=true end
     elseif e=="Exit" then
         run=nil
         save()
@@ -103,6 +103,10 @@ local loop=R.RenderStepped:Connect(function()
     if run.reaction then
         local k=run.reaction
         if S["Shout"..k].IsPlaying then
+            if not run.overlap and (S.MC1.IsPlaying or S.MC2.IsPlaying) then
+                run.overlap=true
+                data.overlaps+=1
+            end
             if not run.shout then table.insert(data.replies,k) end
             run.shout=k
             peak("chant",probes["Shout"..k].RmsLevel)

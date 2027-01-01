@@ -2,7 +2,7 @@
 
 ![Microphone monument in the hub](../Media/Center.jpg)
 
-[Animation guide](../BARBREAK-Encore-Animation-Guide.pdf) · [Current checks and open Play tests](tests/Animation-checks.md) · [Watch the earlier Studio replay](../Media/Showcase.mp4) · [Earlier four-client verification](QA.md) · [Original choreography data](../Research/Culture/Choreography.csv)
+[Animation guide](../BARBREAK-Encore-Animation-Guide.pdf) · [Two-client playtest results](tests/Animation-checks.md) · [Watch the earlier Studio replay](../Media/Showcase.mp4) · [Earlier four-client verification](QA.md) · [Original choreography data](../Research/Culture/Choreography.csv)
 
 ## Play a round
 
@@ -11,7 +11,7 @@
 3. On your turn, tap **Remix** and pick a category to see six lines. Or try **Gaming & Tech → Lag / Ping**. Select a line on yellow. You have 16 seconds including navigation. A missed turn auto-plays a line with a penalty. While your rival picks, try three **Focus** taps to soften camera shake.
 4. After six rounds (12 turns), eligible audience members have 15 seconds to vote. With no eligible voters the rubric decides immediately. Ties in votes use the same rubric. A tied score is a draw. Choose **Rematch** within 12 seconds. Both human rivals must agree.
 5. In **Explore hub**, follow a crosswalk toward a public stage. Inside 39 studs, a live performance or an idle exhibition appears with captions, sound and gestures. At 44 studs the preview closes. **Take the mic** replaces the exhibition. **Join crowd** enters a real audience. A passerby has no ballot. The dojo stays private.
-6. For human play, start **Server & Clients** in Studio with three players. Have one pick **Find a rival**, a second **Challenge**, and the third **Watch live**. Stay in range for half the match to vote. Try **Cheer** or **Wack** in the first 1.5 seconds of a bar. Only one reaction counts per viewer and bar. Boos require more than half of the seated audience at the start of a bar to choose Wack. Check [QA](QA.md) before publishing.
+6. For two-player testing, start **Server & Clients** in Studio with **2 clients**. On a public stage, pick **Find a rival** on one client and **Challenge** on the other. In the Dojo, start a bot match, then use **Invite** to bring the second client into the audience. Have that player accept the invitation and watch at least half the match to vote. Tap **Cheer** or **Wack** in the first 1.5 seconds of a bar. Only one reaction counts per viewer and bar. Boos require a majority of the seated audience at the start of that bar. See the [two-client test steps](tests/Multiplayer.md).
 
 The comic menu includes a microphone locker, achievements, help and separate controls for camera effects, music, voice and sound effects. Use landscape orientation on phones.
 

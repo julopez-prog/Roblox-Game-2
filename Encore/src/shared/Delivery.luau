@@ -70,14 +70,14 @@ function D.vary(plan,previous,own,fallback)
     end
     return plan
 end
--- Punctuation is an instruction for the synthetic performance only. Captions,
--- scoring, the matched nouns and the original authored text remain identical.
+-- Spoken direction only. Never change the shot key, scoring or authored caption.
 function D.reading(spec,mood)
     local line=spec.text
     local last=spec.beats[#spec.beats].clause
-    -- Cool delivery keeps the authored comma. A forced sentence break can
-    -- interrupt a continuous read and caused a failed synthesis in the arena.
-    if mood~=1 and #spec.beats>1 and line:sub(-#last-1,-2)==last then
+    -- A continuation such as "even the remote needs a break" belongs to the
+    -- same breath, even when the previous verse changes the chosen mood.
+    local continuous=mood==1 or last:lower():match("^even%s")
+    if not continuous and #spec.beats>1 and line:sub(-#last-1,-2)==last then
         local head=line:sub(1,-#last-2)
         if head:match(",%s*$") then
             local rest=(mood==4 or mood==5) and "... " or ". "
@@ -86,6 +86,9 @@ function D.reading(spec,mood)
     end
     if mood==3 or mood==6 then line=line:gsub("%.$","!") end
     if mood==4 then line=line:gsub("!$",".") end
+    -- Keep the camera gag about making a movie. The original call for a
+    -- webcam volunteer was rejected by Studio on both clients (R07554).
+    line=line:gsub("([Yy])our webcam needs a volunteer","%1our film crew needs a volunteer")
     return (line:gsub("24/7","twenty four seven"):gsub("2004","two thousand four"))
 end
 return D

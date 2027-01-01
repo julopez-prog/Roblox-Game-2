@@ -61,7 +61,11 @@ function B:state(s)
         end
         rig.mic.Color=Color3.fromHex(S.looks[f and f.look or 1][2])
     end
-    if s.phase~="Drop" then self.drop=nil self.audio:cancel() end
+    if s.phase~="Drop" then
+        self.drop=nil
+        -- A late reply may ring into the choice screen, never the next line.
+        self.audio:cancel(s.phase=="Pick" or s.phase=="Vote")
+    end
     if s.phase=="Coin" or s.phase=="Result" then self.audio:cue("coin") end
     if s.phase=="Walkout" then self.audio:cue("crowd") self.audio:intro(s.fighters,clock()-s.started) end
     if s.fighters[2] then

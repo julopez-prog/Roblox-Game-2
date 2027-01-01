@@ -247,25 +247,40 @@ function A:warmChant(i)
 end
 function A:chant(i)
     local v=self.chants[i]
-    -- Only the majority-vote path can trigger boos. No cheering layer there.
-    local layer=({"Roar","Cheers","Laugh","Roar","Cheers"})[i]
-    local hasRoom=layer and self:roomSound(layer,({1.1,1.15,.99,.94,1.05})[i],.91)
-    self:cue(i==6 and "scratch" or "crowd",.19)
-    v.Volume=if hasRoom then (i==3 and .14 or .41) else .94
-    v.PlaybackSpeed=({.88,1.08,1.07,1.01,1.06,.77})[i]
-    local token=self.token
-    task.delay(hasRoom and .135 or 0,function()
-        if token~=self.token then return end
+    -- The network reaction can arrive while a delayed voice still has a
+    -- syllable left. Let that finish before starting either crowd layer.
+    self.spoken=true
+    self.chantEpoch=(self.chantEpoch or 0)+1
+    local epoch=self.chantEpoch
+    local performer=self.voice
+    local function answer()
+        if self.chantEpoch~=epoch then return end
+        if performer and performer.IsPlaying then performer:Pause() end
+        -- Only the majority-vote path can trigger boos. No cheering layer there.
+        local layer=({"Roar","Cheers","Laugh","Roar","Cheers"})[i]
+        local hasRoom=layer and self:roomSound(layer,({1.1,1.15,.99,.94,1.05})[i],.91)
+        self:cue(i==6 and "scratch" or "crowd",.19)
+        v.Volume=if hasRoom then (i==3 and .14 or .41) else .94
+        v.PlaybackSpeed=({.88,1.08,1.07,1.01,1.06,.77})[i]
         v.TimePosition=0
         v:Play()
+    end
+    if not performer or not performer.IsPlaying then answer() return end
+    local cutoff=os.clock()+.26
+    task.spawn(function()
+        repeat task.wait() until self.chantEpoch~=epoch or not performer.IsPlaying or os.clock()>=cutoff
+        answer()
     end)
 end
-function A:cancel()
+function A:cancel(keepCrowd)
     self.token+=1
     self.murmur=nil
-    for _,o in pairs(self.audience) do if o.IsPlaying then o:Stop() end end
+    if not keepCrowd then
+        self.chantEpoch=(self.chantEpoch or 0)+1
+        for _,o in pairs(self.audience) do if o.IsPlaying then o:Stop() end end
+        for _,v in ipairs(self.chants) do if v.IsPlaying then v:Pause() end end
+    end
     for _,v in ipairs(self.hosts) do if v.IsPlaying then v:Pause() end end
-    for _,v in ipairs(self.chants) do if v.IsPlaying then v:Pause() end end
     self.hostReady=nil
     for _,v in ipairs(self.voices) do if v.IsPlaying then v:Pause() end end
     for _,o in ipairs(self.pool) do o:Stop() end
@@ -295,6 +310,7 @@ function A:prepare(d)
         self.murmur=math.min(self.limit-.98,d.spec.beats[1].durationMs/1000-.14)
     end
     self.voiceLine=D.reading(d.spec,self.plan.mood)
+    self.adLib=false
     voice.Speed=math.clamp(math.max(mood[3]-.11,words/(self.limit*3.05)),.96,1.23)
     voice.PlaybackSpeed=1
     self.pitch.Pitch=2^((.48*mood[2]-.65)/12)
@@ -303,9 +319,13 @@ function A:prepare(d)
             voice.Text=self.voiceLine
             return voice:LoadAsync()
         end)
-        if token==self.token and (not ok or status~=Enum.AssetFetchStatus.Success) and self.voiceLine~=d.spec.text then
+        -- If synthesis rejects a line, use a clean call to the room instead
+        -- of resubmitting the same words. Never start audio for a stale bar.
+        if token==self.token and not self.spoken and (not ok or status~=Enum.AssetFetchStatus.Success) then
+            self.adLib=true
+            self.voiceLine=({"One time for the front row!","Let me hear the whole room!"})[d.side]
             ok,status=pcall(function()
-                voice.Text=d.spec.text
+                voice.Text=self.voiceLine
                 return voice:LoadAsync()
             end)
         end

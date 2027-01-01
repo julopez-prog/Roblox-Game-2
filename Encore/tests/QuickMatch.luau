@@ -46,7 +46,7 @@ local listener=r.OnClientEvent:Connect(function(e,d)
     task.delay(1.97,function() add("TTS "..tostring(s["MC"..d.side].IsPlaying).." pitch "..math.round(s.DeliveryPitch.Pitch*100)/100) end)
  elseif e=="Reaction" and active and d.id==active.id then
     active.reply=d.index
-    active.overlap=s.MC1.IsPlaying or s.MC2.IsPlaying
+    active.lateVoice=s.MC1.IsPlaying or s.MC2.IsPlaying
  elseif e=="Direction" then add("AI "..d.mood..":"..d.beats[1].move) end
 end)
 local a=Instance.new("StringValue",root) a.Name="Meter"
@@ -66,7 +66,10 @@ connection=game:GetService("RunService").RenderStepped:Connect(function(dt)
             if show:GetAttribute("Clause")==active.shown+1 then active.shown+=1 end
         end
         if s["MC"..active.side].IsPlaying and s.LipLevel.RmsLevel>.00001 then active.voice=true end
-        if active.reply and s["Shout"..active.reply].IsPlaying then active.chant=true end
+        if active.reply and s["Shout"..active.reply].IsPlaying then
+            active.chant=true
+            if s.MC1.IsPlaying or s.MC2.IsPlaying then active.overlap=true end
+        end
     end
     if frames%6==0 then
         local n=0

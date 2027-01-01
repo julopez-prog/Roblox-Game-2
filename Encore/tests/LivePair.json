@@ -1,0 +1,2326 @@
+{
+  "connected": 2,
+  "clients": [
+    {
+      "id": -1,
+      "venues": [
+        {
+          "track": "Turnstile",
+          "caption1": true,
+          "errors": 0,
+          "recheck": true,
+          "caption2": true,
+          "bars": [
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                38,
+                1168,
+                2304
+              ],
+              "crowd": true,
+              "voice": 44767,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "back.spin",
+                "clock.spin",
+                "remote.sleep"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 4,
+              "music": 77937,
+              "fx": 58097,
+              "guide": "C530"
+            },
+            {
+              "side": 1,
+              "mode": 3,
+              "ms": [
+                19,
+                1703
+              ],
+              "crowd": true,
+              "voice": 49407,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "comb.sweep",
+                "comb.laugh"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 77528,
+              "fx": 158585,
+              "guide": "C005"
+            },
+            {
+              "side": 2,
+              "mode": 4,
+              "ms": [
+                21,
+                1685
+              ],
+              "crowd": true,
+              "voice": 48747,
+              "back": true,
+              "chant": 6952,
+              "cues": [
+                "shoe.fume",
+                "wind.exit"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 43848,
+              "fx": 158585,
+              "guide": "C062"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                2,
+                1685
+              ],
+              "crowd": true,
+              "voice": 44352,
+              "back": true,
+              "chant": 40152,
+              "cues": [
+                "chair.rise",
+                "burger.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 2,
+              "music": 54256,
+              "fx": 46013,
+              "guide": "C531"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                38,
+                1502,
+                2769
+              ],
+              "crowd": true,
+              "voice": 36060,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "door.erase",
+                "bin.deny",
+                "crowd.rise"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 57921,
+              "fx": 115925,
+              "guide": "C342"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                19,
+                1786
+              ],
+              "crowd": true,
+              "voice": 45501,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "crown.rise",
+                "chess.slam"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 37723,
+              "fx": 158585,
+              "guide": "C146"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                54,
+                1252,
+                2386
+              ],
+              "crowd": true,
+              "voice": 50733,
+              "back": true,
+              "chant": 50656,
+              "cues": [
+                "weight.slam",
+                "fries.bounce",
+                "clock.spin"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 2,
+              "music": 52463,
+              "fx": 102211,
+              "guide": "C500"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                21,
+                1687
+              ],
+              "crowd": true,
+              "voice": 44204,
+              "back": true,
+              "chant": 34238,
+              "cues": [
+                "cash.stack",
+                "coin.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 78140,
+              "fx": 189216,
+              "guide": "C032"
+            },
+            {
+              "side": 2,
+              "mode": 2,
+              "ms": [
+                51,
+                1651
+              ],
+              "crowd": true,
+              "voice": 36441,
+              "back": true,
+              "chant": 50656,
+              "cues": [
+                "wifi.bounce",
+                "mic.slide"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 2,
+              "music": 54201,
+              "fx": 115919,
+              "guide": "R09985"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                19,
+                1686
+              ],
+              "crowd": true,
+              "voice": 53043,
+              "back": true,
+              "chant": 38970,
+              "cues": [
+                "city.rise",
+                "film.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 73549,
+              "fx": 72925,
+              "guide": "R00039"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                168,
+                2101
+              ],
+              "crowd": true,
+              "voice": 31071,
+              "back": true,
+              "chant": 8822,
+              "cues": [
+                "sun.back",
+                "film.split"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 46145,
+              "fx": 72925,
+              "guide": "R06142"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                53,
+                1786
+              ],
+              "crowd": true,
+              "voice": 54059,
+              "back": true,
+              "chant": 25697,
+              "cues": [
+                "paint.wave",
+                "cloud.erase"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 90680,
+              "fx": 252080,
+              "guide": "R05227"
+            }
+          ],
+          "intro1": 75614,
+          "votes": [
+            0,
+            0
+          ],
+          "warnings": 0,
+          "intro2": 62314,
+          "role": 1,
+          "winner": 1,
+          "stage": 1,
+          "side": 1
+        },
+        {
+          "track": "Skyline",
+          "caption1": true,
+          "intro1": 53060,
+          "errors": 0,
+          "caption2": true,
+          "bars": [
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                52,
+                1186,
+                2320
+              ],
+              "crowd": true,
+              "voice": 41396,
+              "back": true,
+              "chant": 25697,
+              "cues": [
+                "back.spin",
+                "clock.spin",
+                "remote.sleep"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 4,
+              "music": 73457,
+              "fx": 36549,
+              "guide": "C530"
+            },
+            {
+              "side": 1,
+              "mode": 3,
+              "ms": [
+                34,
+                1638
+              ],
+              "crowd": true,
+              "voice": 51491,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "comb.sweep",
+                "comb.laugh"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 97093,
+              "fx": 252080,
+              "guide": "C005"
+            },
+            {
+              "side": 2,
+              "mode": 4,
+              "ms": [
+                21,
+                1685
+              ],
+              "crowd": true,
+              "voice": 46351,
+              "back": true,
+              "chant": 8822,
+              "cues": [
+                "shoe.fume",
+                "wind.exit"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 50262,
+              "fx": 252080,
+              "guide": "C062"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                20,
+                1686
+              ],
+              "crowd": true,
+              "voice": 47768,
+              "back": true,
+              "chant": 50656,
+              "cues": [
+                "chair.rise",
+                "burger.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 2,
+              "music": 61719,
+              "fx": 73140,
+              "guide": "C531"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                36,
+                1502,
+                2769
+              ],
+              "crowd": true,
+              "voice": 33988,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "door.erase",
+                "bin.deny",
+                "crowd.rise"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 78001,
+              "fx": 72930,
+              "guide": "C342"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                35,
+                1837
+              ],
+              "crowd": true,
+              "voice": 57400,
+              "back": true,
+              "chant": 27134,
+              "cues": [
+                "crown.rise",
+                "chess.slam"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 44620,
+              "fx": 158585,
+              "guide": "C146"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                4,
+                1269,
+                2403
+              ],
+              "crowd": true,
+              "voice": 44388,
+              "back": true,
+              "chant": 51273,
+              "cues": [
+                "weight.slam",
+                "fries.bounce",
+                "clock.spin"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 2,
+              "music": 99245,
+              "fx": 189216,
+              "guide": "C500"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                20,
+                1636
+              ],
+              "crowd": true,
+              "voice": 44227,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "cash.stack",
+                "coin.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 72119,
+              "fx": 189216,
+              "guide": "C032"
+            },
+            {
+              "side": 2,
+              "mode": 2,
+              "ms": [
+                18,
+                2086
+              ],
+              "crowd": true,
+              "voice": 54848,
+              "back": true,
+              "chant": 31110,
+              "cues": [
+                "coin.spin",
+                "disc.fall"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 61715,
+              "fx": 115919,
+              "guide": "R03759"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                12,
+                1648
+              ],
+              "crowd": true,
+              "voice": 45517,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "sun.dance",
+                "crowd.slide"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 48926,
+              "fx": 115919,
+              "guide": "R02180"
+            },
+            {
+              "side": 2,
+              "mode": 4,
+              "ms": [
+                6,
+                1641
+              ],
+              "crowd": true,
+              "voice": 36857,
+              "back": true,
+              "chant": 11443,
+              "cues": [
+                "bolt.dance",
+                "back.bounce"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 71050,
+              "fx": 124314,
+              "guide": "R02269"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                7,
+                1783
+              ],
+              "crowd": true,
+              "voice": 70459,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "paw.launch",
+                "fire.fall"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 109152,
+              "fx": 176556,
+              "guide": "R01483"
+            }
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "warnings": 0,
+          "intro2": 105363,
+          "role": 1,
+          "winner": 1,
+          "stage": 2,
+          "side": 1
+        },
+        {
+          "track": "RoundhouseMenu",
+          "caption1": true,
+          "intro1": 124874,
+          "errors": 0,
+          "caption2": true,
+          "bars": [
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                3,
+                1202,
+                2337
+              ],
+              "crowd": true,
+              "voice": 40982,
+              "back": true,
+              "chant": 25697,
+              "cues": [
+                "back.spin",
+                "clock.spin",
+                "remote.sleep"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 4,
+              "music": 59953,
+              "fx": 58097,
+              "guide": "C530"
+            },
+            {
+              "side": 1,
+              "mode": 3,
+              "ms": [
+                21,
+                1685
+              ],
+              "crowd": true,
+              "voice": 54360,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "comb.sweep",
+                "comb.laugh"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 60330,
+              "fx": 158585,
+              "guide": "C005"
+            },
+            {
+              "side": 2,
+              "mode": 4,
+              "ms": [
+                4,
+                1669
+              ],
+              "crowd": true,
+              "voice": 47412,
+              "back": true,
+              "chant": 8822,
+              "cues": [
+                "shoe.fume",
+                "wind.exit"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 99215,
+              "fx": 252080,
+              "guide": "C062"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                51,
+                1651
+              ],
+              "crowd": true,
+              "voice": 44459,
+              "back": true,
+              "chant": 51273,
+              "cues": [
+                "chair.rise",
+                "burger.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 2,
+              "music": 58470,
+              "fx": 73140,
+              "guide": "C531"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                20,
+                1553,
+                2760
+              ],
+              "crowd": true,
+              "voice": 38733,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "door.erase",
+                "bin.deny",
+                "crowd.rise"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 51011,
+              "fx": 115921,
+              "guide": "C342"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                7,
+                1836
+              ],
+              "crowd": true,
+              "voice": 46536,
+              "back": true,
+              "chant": 27134,
+              "cues": [
+                "crown.rise",
+                "chess.slam"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 39095,
+              "fx": 158585,
+              "guide": "C146"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                24,
+                1288,
+                2421
+              ],
+              "crowd": true,
+              "voice": 49415,
+              "back": true,
+              "chant": 50656,
+              "cues": [
+                "weight.slam",
+                "fries.bounce",
+                "clock.spin"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 2,
+              "music": 58321,
+              "fx": 218161,
+              "guide": "C500"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                54,
+                1653
+              ],
+              "crowd": true,
+              "voice": 44626,
+              "back": true,
+              "chant": 32912,
+              "cues": [
+                "cash.stack",
+                "coin.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 106931,
+              "fx": 93312,
+              "guide": "C032"
+            },
+            {
+              "side": 2,
+              "mode": 2,
+              "ms": [
+                4,
+                1803
+              ],
+              "crowd": true,
+              "voice": 37102,
+              "back": true,
+              "chant": 25697,
+              "cues": [
+                "game.bounce",
+                "disc.fall"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 89734,
+              "fx": 115919,
+              "guide": "R09823"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                19,
+                2086
+              ],
+              "crowd": true,
+              "voice": 64555,
+              "back": true,
+              "chant": 43021,
+              "cues": [
+                "keys.spin",
+                "mic.buffer"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 52617,
+              "fx": 115919,
+              "guide": "R03320"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                55,
+                2385
+              ],
+              "crowd": true,
+              "voice": 32225,
+              "back": true,
+              "chant": 11443,
+              "cues": [
+                "octopus.wave",
+                "disc.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 48072,
+              "fx": 115919,
+              "guide": "R05434"
+            },
+            {
+              "side": 1,
+              "mode": 2,
+              "ms": [
+                54,
+                1655
+              ],
+              "crowd": true,
+              "voice": 55766,
+              "back": true,
+              "chant": 38970,
+              "cues": [
+                "bag.back",
+                "map.deny"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 56746,
+              "fx": 72925,
+              "guide": "R06616"
+            }
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "warnings": 0,
+          "intro2": 67490,
+          "role": 1,
+          "winner": 1,
+          "stage": 3,
+          "side": 1
+        },
+        {
+          "track": "AfterHours",
+          "caption1": true,
+          "intro1": 57590,
+          "errors": 0,
+          "caption2": true,
+          "bars": [
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                55,
+                1187,
+                2320
+              ],
+              "crowd": true,
+              "voice": 58405,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "back.spin",
+                "clock.spin",
+                "remote.sleep"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 52728,
+              "fx": 58097,
+              "guide": "C530"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                68,
+                1670
+              ],
+              "crowd": true,
+              "voice": 37241,
+              "back": true,
+              "chant": 32912,
+              "cues": [
+                "plate.slide",
+                "back.bow"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 67875,
+              "fx": 91807,
+              "guide": "V648"
+            },
+            {
+              "side": 1,
+              "mode": 3,
+              "ms": [
+                52,
+                1652
+              ],
+              "crowd": true,
+              "voice": 51799,
+              "back": true,
+              "chant": 43021,
+              "cues": [
+                "comb.sweep",
+                "comb.laugh"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 110510,
+              "fx": 158585,
+              "guide": "C005"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                20,
+                1687
+              ],
+              "crowd": true,
+              "voice": 51972,
+              "back": true,
+              "chant": 57277,
+              "cues": [
+                "cursor.back",
+                "cup.echo"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 6,
+              "music": 52443,
+              "fx": 121912,
+              "guide": "R06987"
+            },
+            {
+              "side": 1,
+              "mode": 4,
+              "ms": [
+                20,
+                1685
+              ],
+              "crowd": true,
+              "voice": 46923,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "shoe.fume",
+                "wind.exit"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 52301,
+              "fx": 110705,
+              "guide": "C062"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                20,
+                1820
+              ],
+              "crowd": true,
+              "voice": 48106,
+              "back": true,
+              "chant": 30249,
+              "cues": [
+                "score.grow",
+                "keys.shake"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 55676,
+              "fx": 145933,
+              "guide": "C589"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                19,
+                1685
+              ],
+              "crowd": true,
+              "voice": 52818,
+              "back": true,
+              "chant": 43021,
+              "cues": [
+                "chair.rise",
+                "burger.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 130194,
+              "fx": 73140,
+              "guide": "C531"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                19,
+                1685
+              ],
+              "crowd": true,
+              "voice": 43128,
+              "back": true,
+              "chant": 32912,
+              "cues": [
+                "city.rise",
+                "camera.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 72366,
+              "fx": 72925,
+              "guide": "R00059"
+            },
+            {
+              "side": 1,
+              "mode": 2,
+              "ms": [
+                20,
+                1706
+              ],
+              "crowd": true,
+              "voice": 62311,
+              "back": true,
+              "chant": 43021,
+              "cues": [
+                "wifi.bounce",
+                "mic.mute"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 76280,
+              "fx": 158585,
+              "guide": "R09990"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                34,
+                1634
+              ],
+              "crowd": true,
+              "voice": 43852,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "card.twist",
+                "card.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 77908,
+              "fx": 158585,
+              "guide": "C650"
+            },
+            {
+              "side": 1,
+              "mode": 5,
+              "ms": [
+                5,
+                1269,
+                2403
+              ],
+              "crowd": true,
+              "voice": 46413,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "weight.slam",
+                "fries.bounce",
+                "clock.spin"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 109334,
+              "fx": 78722,
+              "guide": "C500"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                74,
+                1668
+              ],
+              "crowd": true,
+              "voice": 37300,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "video.slam",
+                "heart.twist"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 79846,
+              "fx": 120414,
+              "guide": "R04884"
+            }
+          ],
+          "votes": [
+            1,
+            0
+          ],
+          "warnings": 0,
+          "intro2": 107244,
+          "role": 1,
+          "winner": 1,
+          "stage": 4,
+          "side": 1
+        }
+      ]
+    },
+    {
+      "id": -2,
+      "venues": [
+        {
+          "track": "Turnstile",
+          "caption1": true,
+          "errors": 0,
+          "recheck": true,
+          "caption2": true,
+          "bars": [
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                9,
+                1207,
+                2342
+              ],
+              "crowd": true,
+              "voice": 52930,
+              "back": true,
+              "chant": 25697,
+              "cues": [
+                "back.spin",
+                "clock.spin",
+                "remote.sleep"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 4,
+              "music": 104095,
+              "fx": 58097,
+              "guide": "C530"
+            },
+            {
+              "side": 1,
+              "mode": 3,
+              "ms": [
+                57,
+                1661
+              ],
+              "crowd": true,
+              "voice": 46527,
+              "back": true,
+              "chant": 43021,
+              "cues": [
+                "comb.sweep",
+                "comb.laugh"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 66527,
+              "fx": 158585,
+              "guide": "C005"
+            },
+            {
+              "side": 2,
+              "mode": 4,
+              "ms": [
+                57,
+                1657
+              ],
+              "crowd": true,
+              "voice": 47586,
+              "back": true,
+              "chant": 11443,
+              "cues": [
+                "shoe.fume",
+                "wind.exit"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 55435,
+              "fx": 43609,
+              "guide": "C062"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                41,
+                1673
+              ],
+              "crowd": true,
+              "voice": 44130,
+              "back": true,
+              "chant": 50656,
+              "cues": [
+                "chair.rise",
+                "burger.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 2,
+              "music": 50777,
+              "fx": 73140,
+              "guide": "C531"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                26,
+                1558,
+                2759
+              ],
+              "crowd": true,
+              "voice": 38822,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "door.erase",
+                "bin.deny",
+                "crowd.rise"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 57121,
+              "fx": 115921,
+              "guide": "C342"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                6,
+                1772
+              ],
+              "crowd": true,
+              "voice": 57205,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "crown.rise",
+                "chess.slam"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 43676,
+              "fx": 158585,
+              "guide": "C146"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                60,
+                1258,
+                2392
+              ],
+              "crowd": true,
+              "voice": 50448,
+              "back": true,
+              "chant": 50656,
+              "cues": [
+                "weight.slam",
+                "fries.bounce",
+                "clock.spin"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 2,
+              "music": 52379,
+              "fx": 102211,
+              "guide": "C500"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                26,
+                1694
+              ],
+              "crowd": true,
+              "voice": 44206,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "cash.stack",
+                "coin.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 88394,
+              "fx": 189216,
+              "guide": "C032"
+            },
+            {
+              "side": 2,
+              "mode": 2,
+              "ms": [
+                58,
+                1658
+              ],
+              "crowd": true,
+              "voice": 36754,
+              "back": true,
+              "chant": 45064,
+              "cues": [
+                "wifi.bounce",
+                "mic.slide"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 2,
+              "music": 63804,
+              "fx": 115919,
+              "guide": "R09985"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                26,
+                1691
+              ],
+              "crowd": true,
+              "voice": 61107,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "city.rise",
+                "film.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 77133,
+              "fx": 72925,
+              "guide": "R00039"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                39,
+                2106
+              ],
+              "crowd": true,
+              "voice": 28191,
+              "back": true,
+              "chant": 11443,
+              "cues": [
+                "sun.back",
+                "film.split"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 45918,
+              "fx": 72925,
+              "guide": "R06142"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                57,
+                1790
+              ],
+              "crowd": true,
+              "voice": 53958,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "paint.wave",
+                "cloud.erase"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 80785,
+              "fx": 72925,
+              "guide": "R05227"
+            }
+          ],
+          "intro1": 75614,
+          "votes": [
+            0,
+            0
+          ],
+          "warnings": 0,
+          "intro2": 62400,
+          "role": 2,
+          "winner": 1,
+          "stage": 1,
+          "side": 2
+        },
+        {
+          "track": "Skyline",
+          "caption1": true,
+          "intro1": 52986,
+          "errors": 0,
+          "caption2": true,
+          "bars": [
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                24,
+                1157,
+                2356
+              ],
+              "crowd": true,
+              "voice": 44009,
+              "back": true,
+              "chant": 27134,
+              "cues": [
+                "back.spin",
+                "clock.spin",
+                "remote.sleep"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 4,
+              "music": 86704,
+              "fx": 58097,
+              "guide": "C530"
+            },
+            {
+              "side": 1,
+              "mode": 3,
+              "ms": [
+                6,
+                1673
+              ],
+              "crowd": true,
+              "voice": 56483,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "comb.sweep",
+                "comb.laugh"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 71283,
+              "fx": 158585,
+              "guide": "C005"
+            },
+            {
+              "side": 2,
+              "mode": 4,
+              "ms": [
+                58,
+                1655
+              ],
+              "crowd": true,
+              "voice": 46107,
+              "back": true,
+              "chant": 5741,
+              "cues": [
+                "shoe.fume",
+                "wind.exit"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 43779,
+              "fx": 158585,
+              "guide": "C062"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                57,
+                1658
+              ],
+              "crowd": true,
+              "voice": 49132,
+              "back": true,
+              "chant": 50656,
+              "cues": [
+                "chair.rise",
+                "burger.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 2,
+              "music": 74997,
+              "fx": 46013,
+              "guide": "C531"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                9,
+                1540,
+                2740
+              ],
+              "crowd": true,
+              "voice": 36649,
+              "back": true,
+              "chant": 43021,
+              "cues": [
+                "door.erase",
+                "bin.deny",
+                "crowd.rise"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 71414,
+              "fx": 115921,
+              "guide": "C342"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                7,
+                1806
+              ],
+              "crowd": true,
+              "voice": 46141,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "crown.rise",
+                "chess.slam"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 82064,
+              "fx": 158585,
+              "guide": "C146"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                8,
+                1274,
+                2407
+              ],
+              "crowd": true,
+              "voice": 49470,
+              "back": true,
+              "chant": 51273,
+              "cues": [
+                "weight.slam",
+                "fries.bounce",
+                "clock.spin"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 2,
+              "music": 77583,
+              "fx": 189216,
+              "guide": "C500"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                29,
+                1640
+              ],
+              "crowd": true,
+              "voice": 44211,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "cash.stack",
+                "coin.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 64004,
+              "fx": 73140,
+              "guide": "C032"
+            },
+            {
+              "side": 2,
+              "mode": 2,
+              "ms": [
+                24,
+                2060
+              ],
+              "crowd": true,
+              "voice": 57401,
+              "back": true,
+              "chant": 24038,
+              "cues": [
+                "coin.spin",
+                "disc.fall"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 63484,
+              "fx": 72925,
+              "guide": "R03759"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                13,
+                1647
+              ],
+              "crowd": true,
+              "voice": 48642,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "sun.dance",
+                "crowd.slide"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 43849,
+              "fx": 115919,
+              "guide": "R02180"
+            },
+            {
+              "side": 2,
+              "mode": 4,
+              "ms": [
+                6,
+                1647
+              ],
+              "crowd": true,
+              "voice": 34652,
+              "back": true,
+              "chant": 9303,
+              "cues": [
+                "bolt.dance",
+                "back.bounce"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 75776,
+              "fx": 245864,
+              "guide": "R02269"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                11,
+                1788
+              ],
+              "crowd": true,
+              "voice": 63883,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "paw.launch",
+                "fire.fall"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 107928,
+              "fx": 176556,
+              "guide": "R01483"
+            }
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "warnings": 0,
+          "intro2": 105138,
+          "role": 2,
+          "winner": 1,
+          "stage": 2,
+          "side": 2
+        },
+        {
+          "track": "RoundhouseMenu",
+          "caption1": true,
+          "intro1": 125504,
+          "errors": 0,
+          "caption2": true,
+          "bars": [
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                24,
+                1156,
+                2357
+              ],
+              "crowd": true,
+              "voice": 44518,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "back.spin",
+                "clock.spin",
+                "remote.sleep"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 4,
+              "music": 59575,
+              "fx": 36549,
+              "guide": "C530"
+            },
+            {
+              "side": 1,
+              "mode": 3,
+              "ms": [
+                42,
+                1640
+              ],
+              "crowd": true,
+              "voice": 44914,
+              "back": true,
+              "chant": 43021,
+              "cues": [
+                "comb.sweep",
+                "comb.laugh"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 55575,
+              "fx": 158585,
+              "guide": "C005"
+            },
+            {
+              "side": 2,
+              "mode": 4,
+              "ms": [
+                25,
+                1690
+              ],
+              "crowd": true,
+              "voice": 46274,
+              "back": true,
+              "chant": 11443,
+              "cues": [
+                "shoe.fume",
+                "wind.exit"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 102427,
+              "fx": 158585,
+              "guide": "C062"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                7,
+                1673
+              ],
+              "crowd": true,
+              "voice": 43762,
+              "back": true,
+              "chant": 45064,
+              "cues": [
+                "chair.rise",
+                "burger.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 2,
+              "music": 55648,
+              "fx": 46013,
+              "guide": "C531"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                41,
+                1507,
+                2725
+              ],
+              "crowd": true,
+              "voice": 30503,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "door.erase",
+                "bin.deny",
+                "crowd.rise"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 48123,
+              "fx": 72925,
+              "guide": "C342"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                61,
+                1811
+              ],
+              "crowd": true,
+              "voice": 56213,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "crown.rise",
+                "chess.slam"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 56619,
+              "fx": 158585,
+              "guide": "C146"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                59,
+                1258,
+                2393
+              ],
+              "crowd": true,
+              "voice": 46767,
+              "back": true,
+              "chant": 50656,
+              "cues": [
+                "weight.slam",
+                "fries.bounce",
+                "clock.spin"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 2,
+              "music": 56569,
+              "fx": 189216,
+              "guide": "C500"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                41,
+                1641
+              ],
+              "crowd": true,
+              "voice": 43832,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "cash.stack",
+                "coin.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 79140,
+              "fx": 73433,
+              "guide": "C032"
+            },
+            {
+              "side": 2,
+              "mode": 2,
+              "ms": [
+                8,
+                1807
+              ],
+              "crowd": true,
+              "voice": 37680,
+              "back": true,
+              "chant": 34633,
+              "cues": [
+                "game.bounce",
+                "disc.fall"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 4,
+              "music": 89008,
+              "fx": 78206,
+              "guide": "R09823"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                24,
+                2091
+              ],
+              "crowd": true,
+              "voice": 65448,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "keys.spin",
+                "mic.buffer"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 53702,
+              "fx": 115919,
+              "guide": "R03320"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                8,
+                2343
+              ],
+              "crowd": true,
+              "voice": 28324,
+              "back": true,
+              "chant": 8822,
+              "cues": [
+                "octopus.wave",
+                "disc.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 3,
+              "music": 60138,
+              "fx": 115919,
+              "guide": "R05434"
+            },
+            {
+              "side": 1,
+              "mode": 2,
+              "ms": [
+                9,
+                1692
+              ],
+              "crowd": true,
+              "voice": 62230,
+              "back": true,
+              "chant": 34238,
+              "cues": [
+                "bag.back",
+                "map.deny"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 56443,
+              "fx": 87069,
+              "guide": "R06616"
+            }
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "warnings": 0,
+          "intro2": 62880,
+          "role": 2,
+          "winner": 1,
+          "stage": 3,
+          "side": 2
+        },
+        {
+          "track": "AfterHours",
+          "caption1": true,
+          "intro1": 57549,
+          "errors": 0,
+          "caption2": true,
+          "bars": [
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                41,
+                1174,
+                2307
+              ],
+              "crowd": true,
+              "voice": 55490,
+              "back": true,
+              "chant": 43021,
+              "cues": [
+                "back.spin",
+                "clock.spin",
+                "remote.sleep"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 48254,
+              "fx": 58097,
+              "guide": "C530"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                12,
+                1674
+              ],
+              "crowd": true,
+              "voice": 37718,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "plate.slide",
+                "back.bow"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 101119,
+              "fx": 91807,
+              "guide": "V648"
+            },
+            {
+              "side": 1,
+              "mode": 3,
+              "ms": [
+                7,
+                1673
+              ],
+              "crowd": true,
+              "voice": 47709,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "comb.sweep",
+                "comb.laugh"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 70259,
+              "fx": 158585,
+              "guide": "C005"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                43,
+                1641
+              ],
+              "crowd": true,
+              "voice": 47931,
+              "back": true,
+              "chant": 50851,
+              "cues": [
+                "cursor.back",
+                "cup.echo"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 6,
+              "music": 53732,
+              "fx": 91807,
+              "guide": "R06987"
+            },
+            {
+              "side": 1,
+              "mode": 4,
+              "ms": [
+                42,
+                1641
+              ],
+              "crowd": true,
+              "voice": 40935,
+              "back": true,
+              "chant": 39278,
+              "cues": [
+                "shoe.fume",
+                "wind.exit"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 49626,
+              "fx": 56247,
+              "guide": "C062"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                59,
+                1790
+              ],
+              "crowd": true,
+              "voice": 48582,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "score.grow",
+                "keys.shake"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 74891,
+              "fx": 102211,
+              "guide": "C589"
+            },
+            {
+              "side": 1,
+              "mode": 1,
+              "ms": [
+                58,
+                1657
+              ],
+              "crowd": true,
+              "voice": 55954,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "chair.rise",
+                "burger.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 112515,
+              "fx": 46013,
+              "guide": "C531"
+            },
+            {
+              "side": 2,
+              "mode": 1,
+              "ms": [
+                57,
+                1658
+              ],
+              "crowd": true,
+              "voice": 45583,
+              "back": true,
+              "chant": 40017,
+              "cues": [
+                "city.rise",
+                "camera.rise"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 68822,
+              "fx": 87069,
+              "guide": "R00059"
+            },
+            {
+              "side": 1,
+              "mode": 2,
+              "ms": [
+                8,
+                1688
+              ],
+              "crowd": true,
+              "voice": 63064,
+              "back": true,
+              "chant": 44686,
+              "cues": [
+                "wifi.bounce",
+                "mic.mute"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 1,
+              "music": 131283,
+              "fx": 252080,
+              "guide": "R09990"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                8,
+                1673
+              ],
+              "crowd": true,
+              "voice": 43425,
+              "back": true,
+              "chant": 20657,
+              "cues": [
+                "card.twist",
+                "card.back"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 62173,
+              "fx": 252080,
+              "guide": "C650"
+            },
+            {
+              "side": 1,
+              "mode": 5,
+              "ms": [
+                42,
+                1243,
+                2377
+              ],
+              "crowd": true,
+              "voice": 49228,
+              "back": true,
+              "chant": 39975,
+              "cues": [
+                "weight.slam",
+                "fries.bounce",
+                "clock.spin"
+              ],
+              "expected": 3,
+              "rendered": 7,
+              "reply": 1,
+              "music": 112624,
+              "fx": 189216,
+              "guide": "C500"
+            },
+            {
+              "side": 2,
+              "mode": 5,
+              "ms": [
+                41,
+                1639
+              ],
+              "crowd": true,
+              "voice": 36512,
+              "back": true,
+              "chant": 22388,
+              "cues": [
+                "video.slam",
+                "heart.twist"
+              ],
+              "expected": 2,
+              "rendered": 3,
+              "reply": 5,
+              "music": 79764,
+              "fx": 145933,
+              "guide": "R04884"
+            }
+          ],
+          "votes": [
+            1,
+            0
+          ],
+          "warnings": 0,
+          "intro2": 109497,
+          "role": 2,
+          "winner": 1,
+          "stage": 4,
+          "side": 0
+        }
+      ]
+    }
+  ],
+  "reason": "complete"
+}
