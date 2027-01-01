@@ -1,0 +1,72 @@
+{
+  "queries": 114,
+  "unique": 1752,
+  "eligible": 1041,
+  "stats": {
+    "all": {
+      "n": 500,
+      "channels": 25,
+      "medianViews": 1188641.0,
+      "million": 290,
+      "tenMillion": 32,
+      "medianSeconds": 1940.5,
+      "league": 444,
+      "under5min": 52,
+      "explicitLabel": 10,
+      "terms": 0,
+      "shortTitle": 272
+    },
+    "top50": {
+      "n": 50,
+      "channels": 9,
+      "medianViews": 32330662.5,
+      "million": 50,
+      "tenMillion": 32,
+      "medianSeconds": 234.5,
+      "league": 19,
+      "under5min": 29,
+      "explicitLabel": 7,
+      "terms": 0,
+      "shortTitle": 18
+    },
+    "other450": {
+      "n": 450,
+      "channels": 24,
+      "medianViews": 1065470.0,
+      "million": 240,
+      "tenMillion": 0,
+      "medianSeconds": 1997.0,
+      "league": 425,
+      "under5min": 23,
+      "explicitLabel": 3,
+      "terms": 0,
+      "shortTitle": 254
+    },
+    "league": {
+      "n": 444,
+      "channels": 19,
+      "medianViews": 1074388.0,
+      "million": 239,
+      "tenMillion": 4,
+      "medianSeconds": 2046.0,
+      "league": 444,
+      "under5min": 3,
+      "explicitLabel": 2,
+      "terms": 0,
+      "shortTitle": 258
+    },
+    "theatrical": {
+      "n": 56,
+      "channels": 6,
+      "medianViews": 10191606.5,
+      "million": 51,
+      "tenMillion": 28,
+      "medianSeconds": 200.0,
+      "league": 0,
+      "under5min": 49,
+      "explicitLabel": 8,
+      "terms": 0,
+      "shortTitle": 14
+    }
+  }
+}
